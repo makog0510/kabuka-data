@@ -37,13 +37,6 @@ jobs:
         with:
           path: prices
           key: prices-${{ github.run_id }}
-      - name: 確認用に株価を一時保存する（手動実行のときだけ・1日で消える）
-        if: github.event_name == 'workflow_dispatch'
-        uses: actions/upload-artifact@v4
-        with:
-          name: prices
-          path: prices
-          retention-days: 1
       - name: N波動と割合を計算する
         run: cd scripts && python stocks_nwave.py ../out/members.json ../out && cd ..
       - name: 結果を記録する
