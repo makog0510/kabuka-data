@@ -3,7 +3,7 @@
 出力:
   out/stocks_nwave.json  銘柄ごとの今の向き・向きが変わった日・次に向きが変わる値
   out/breadth.json       今の割合（日経225・S&P500）
-  out/breadth_hist.csv   月末ごとの割合（2016年から。今の構成銘柄で数えた値）
+  out/breadth_hist.csv   月末ごとの割合（2017年から。2015〜16年は向きを決めるための助走。今の構成銘柄で数えた値）
 """
 import json, sys
 import pandas as pd
@@ -85,8 +85,8 @@ def main(members_path, out_dir):
         breadth[key] = {'market': MK[key], 'date': D(last_all), 'members': len(lst), 'counted': cnt['m']['n'],
                         **{f'{tf}_up': cnt[tf]['up'] for tf in 'mwd'}, **{f'{tf}_n': cnt[tf]['n'] for tf in 'mwd'},
                         **{f'{tf}_pct': round(cnt[tf]['up'] / cnt[tf]['n'] * 100, 1) if cnt[tf]['n'] else None for tf in 'mwd'}}
-        # 月末ごとの割合（2016年から）
-        ends = pd.date_range('2016-01-31', last_all, freq='ME')
+        # 月末ごとの割合（2017年から。2015〜16年は向きを決めるための助走）
+        ends = pd.date_range('2017-01-31', last_all, freq='ME')
         for me in ends:
             mu = mn = wu = wn = 0
             for c, s in m_states.items():
