@@ -108,6 +108,7 @@ def trend(b, close_back=False, last_closed=True):
             out.update(n_start=(float(l[k]), k), waves=len(after) + 1, n_done=done,
                        n_line=(float(w1[1]), w1[2]) if (w1 and not done) else ((float(seg_hi), k + int(h[k:].argmax())) if not w1 else None))
     out['idx'] = idx
+    out['swings'] = swings
     return out
 
 

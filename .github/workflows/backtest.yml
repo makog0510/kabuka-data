@@ -1,0 +1,19 @@
+name: 検証（手動のみ）
+on:
+  workflow_dispatch:
+jobs:
+  bt:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q pandas numpy
+      - uses: actions/cache/restore@v4
+        with:
+          path: prices
+          key: prices-none
+          restore-keys: prices-
+      - run: cd scripts && python backtest.py stocks
