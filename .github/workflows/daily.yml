@@ -1,0 +1,48 @@
+name: 毎日の株価取得とN波動判定
+
+on:
+  schedule:
+    - cron: '40 21 * * 1-5'   # 日本時間 火〜土 6:40（米国の取引終了後）
+    - cron: '50 6 * * 1-5'    # 日本時間 月〜金 15:50（東京の取引終了後）
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: 部品を入れる
+        run: pip install -q yfinance pandas lxml requests
+      - name: 前回の株価を戻す
+        uses: actions/cache/restore@v4
+        with:
+          path: prices
+          key: prices-${{ github.run_id }}
+          restore-keys: prices-
+      - name: 株価を取る
+        run: python scripts/fetch_prices.py
+      - name: 株価を保存する
+        uses: actions/cache/save@v4
+        with:
+          path: prices
+          key: prices-${{ github.run_id }}
+      - name: N波動と割合を計算する
+        run: cd scripts && python stocks_nwave.py ../out/members.json ../out && cd ..
+      - name: 結果を記録する
+        run: |
+          git config user.name "kabuka-bot"
+          git config user.email "kabuka-bot@users.noreply.github.com"
+          git add out
+          git diff --cached --quiet || git commit -m "N波動 $(date -u +%Y-%m-%dT%H:%M)"
+          git push
