@@ -16,4 +16,4 @@ jobs:
           path: prices
           key: prices-none
           restore-keys: prices-
-      - run: cd scripts && python backtest.py stocks
+      - run: cd scripts && python backtest_mstate.py stocks
