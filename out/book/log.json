@@ -1,1 +1,86 @@
-[]
+[
+{
+"id": "sp_AMT",
+"name": "American Tower",
+"code": "AMT",
+"mkt": "sp",
+"buy": "2026-12-24",
+"price": 204.29,
+"line": 178.67,
+"last": 204.29,
+"last_date": "2026-12-24",
+"ret": 0.0
+},
+{
+"id": "sp_ANET",
+"name": "Arista Networks",
+"code": "ANET",
+"mkt": "sp",
+"buy": "2026-12-24",
+"price": 234.54,
+"line": 175.82,
+"last": 234.54,
+"last_date": "2026-12-24",
+"ret": 0.0
+},
+{
+"id": "sp_CSCO",
+"name": "Cisco",
+"code": "CSCO",
+"mkt": "sp",
+"buy": "2026-12-24",
+"price": 133.23,
+"line": 106.65,
+"last": 133.23,
+"last_date": "2026-12-24",
+"ret": 0.0
+},
+{
+"id": "sp_FTNT",
+"name": "Fortinet",
+"code": "FTNT",
+"mkt": "sp",
+"buy": "2026-12-24",
+"price": 202.14,
+"line": 141.8,
+"last": 202.14,
+"last_date": "2026-12-24",
+"ret": 0.0
+},
+{
+"id": "sp_FOXA",
+"name": "Fox Corporation (Class A)",
+"code": "FOXA",
+"mkt": "sp",
+"buy": "2026-12-24",
+"price": 74.13,
+"line": 63.1,
+"last": 74.13,
+"last_date": "2026-12-24",
+"ret": 0.0
+},
+{
+"id": "sp_FOX",
+"name": "Fox Corporation (Class B)",
+"code": "FOX",
+"mkt": "sp",
+"buy": "2026-12-24",
+"price": 66.17,
+"line": 56.53,
+"last": 66.17,
+"last_date": "2026-12-24",
+"ret": 0.0
+},
+{
+"id": "sp_RTX",
+"name": "RTX Corporation",
+"code": "RTX",
+"mkt": "sp",
+"buy": "2026-12-24",
+"price": 211.38,
+"line": 195.12,
+"last": 211.38,
+"last_date": "2026-12-24",
+"ret": 0.0
+}
+]
