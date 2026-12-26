@@ -5,7 +5,7 @@ import backtest_book as bb
 
 def jp_sector():
     """東証が公開している上場銘柄一覧の17業種区分"""
-    r = requests.get('https://www.jpx.co.jp/markets/statistics-equities/misc/tvdivq0000001vg2-att/data_j.xls', timeout=60)
+    r = requests.get('https://www.jpx.co.jp/markets/statistics-equities/misc/tvdivq0000001vg2-att/data_j.xlsx', timeout=60)
     print('JPX', r.status_code, len(r.content))
     t = pd.read_excel(io.BytesIO(r.content), dtype=str); print(list(t.columns))
     return {str(c).strip()[:4] + '.T': v for c, v in zip(t['コード'], t['17業種区分']) if v and v != '-'}
