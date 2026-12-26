@@ -48,7 +48,8 @@ ol{padding-left:1.4em;margin:8px 0}.g{display:grid;grid-template-columns:repeat(
 </style>
 <section><h2>使っているルール</h2><ol><li>株価＞25日線＞75日線＞200日線の順に並んでいる</li><li>終値が、直近60日の高値を超えた</li><li>日本株は日経平均、米国株はS&amp;P500が200日線より上にある</li><li>売りは、終値が200日線を割った時。損切りも利益確定も同じ線</li></ol>
 <p>1〜3がそろった日が「買い」です。指数の判定では3を使いません。</p>
-<h3 style="margin-top:18px">2026年12月26日に加えた目印</h3><ul><li><b>業種が強い：</b>業種の3か月の上昇率が上位3分の1。2022年以降の損益比は、日本株が3.00→4.22、米国株が2.58→3.35でした。2016〜2021年の米国株では、差が出ていません。</li><li><b>見送り候補（日本株だけ）：</b>業種が下位3分の1（損益比1.48）、または銘柄の月足が下落（同2.01）。買いの合図は出しますが、成績が悪かった形です。</li></ul></section>
+<h3 style="margin-top:18px">2026年12月26日に加えた目印</h3><ul><li><b>業種が強い：</b>業種の3か月の上昇率が上位3分の1。2022年以降の損益比は、日本株が3.00→4.22、米国株が2.58→3.35でした。2016〜2021年の米国株では、差が出ていません。</li><li><b>見送り候補（日本株だけ）：</b>業種が下位3分の1（損益比1.48）、または銘柄の月足が下落（同2.01）。買いの合図は出しますが、成績が悪かった形です。</li></ul>
+<h3 style="margin-top:18px">指数の月足の3つの状態</h3><ul><li><b>上昇トレンド：</b>高値を更新しながら上がっている状態。</li><li><b>上昇トレンド終了：</b>大事な安値を割ったが、まだ下落のN波動ではない状態。</li><li><b>下落のN波動：</b>安値をつけ、いったん戻り、その安値を割った状態。1日の値動きは、上昇トレンドの時の約1.4〜2.1倍になります。普段と同じ危険度で売買するなら、金額は約5〜7割が目安です。</li><li>2016年以降、日経平均とS&amp;P500が下落のN波動の間に、このルールの買いの合図は1回も出ていません。200日線の条件が、先に買いを止めています。</li></ul></section>
 <section><h2>過去の成績と限界</h2>
 <p>本の短期の売り方（前の足の安値割れで売る）は、日本株でも米国株でも損になりました。そこで、同じ本の66ページにある「200日線を割るまで持つ」を採用しています。</p>
 <div class="g"><div><h3>日本株（2022〜2026年・損益比）</h3><div class="bar x">前日の安値割れで売る　0.88<div style="width:22%"></div></div><div class="bar">200日線割れで売る　3.00<div style="width:75%"></div></div></div>
@@ -84,7 +85,7 @@ $('cs').textContent=q.close!=null?info(q)+`（${jd(q.date)}）`:`買い ${jd(q.b
 document.querySelectorAll('.r').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i===i));draw();if(go)$('cw').scrollIntoView({block:'start'})}
 function show(d){D=d;const M=Object.values(d.market),nb=M.reduce((a,m)=>a+m.buy.length,0)+d.index.filter(q=>q.new==='買い').length,ns=M.reduce((a,m)=>a+m.sell.length,0)+d.log.filter(e=>e.mkt==='ix'&&e.sell&&e.sell===e.last_date).length;
 $('made').textContent=`${d.made} に計算`;$('ttl').textContent=nb||ns?`買いの合図 ${nb}件、売りの合図 ${ns}件`:'新しい合図はありません';
-$('mk').innerHTML=M.map(m=>{const i=d.index.find(q=>q.name===m.index);return `<div><b>${esc(m.name)}：${m.ok?'地合いは上向き':'買いは休み'}</b>${esc(m.index)} ${yen(i.close,i)}は200日線 ${yen(i.ma200,i)}の${m.ok?'上':'下'}（${jd(m.date)}）<br>月足は${esc(m.month)}${m.month==='下落'?'（大きな下げに注意）':''}<br>3本の線がそろう銘柄 ${m.align_n}／${m.n}</div>`}).join('');
+$('mk').innerHTML=M.map(m=>{const i=d.index.find(q=>q.name===m.index);return `<div><b>${esc(m.name)}：${m.ok?'地合いは上向き':'買いは休み'}</b>${esc(m.index)} ${yen(i.close,i)}は200日線 ${yen(i.ma200,i)}の${m.ok?'上':'下'}（${jd(m.date)}）<br>月足は「${esc(m.month3||m.month)}」${m.month3==='下落のN波動'?'（値動きが荒い時期）':''}<br>3本の線がそろう銘柄 ${m.align_n}／${m.n}</div>`}).join('');
 const buy=[...M.flatMap(m=>m.buy),...d.index.filter(q=>q.new==='買い')];
 $('buy').innerHTML=buy.map(q=>row(q,`${yen(q.close,q)}`,`${jd(q.date)}　${q.newhigh?'<span class="tag up">2015年以降の最高値</span>':''}${q.big?'<span class="tag up">大陽線</span>':''}${tg(q)}<br>売りの線（200日線）${yen(q.ma200,q)}・今から${pct(q.gap200)}<br>${sc(q)}<br>${ac(q)}`)).join('')||none('今日はありません。');
 const sell=[...M.flatMap(m=>m.sell),...d.log.filter(e=>e.mkt==='ix'&&e.sell&&e.sell===e.last_date)];
@@ -92,7 +93,7 @@ $('sell').innerHTML=sell.map(e=>row(e,`<span class="${e.ret>=0?'up':'dn'}">${pct
 $('log').innerHTML=[...d.log].reverse().map(e=>row(e,`<span class="${e.ret>=0?'up':'dn'}">${pct(e.ret)}</span>`,`買い ${jd(e.buy)} ${yen(e.price,e)}　${e.sell?`売り ${jd(e.sell)} ${yen(e.sell_price,e)}`:`今 ${yen(e.last,e)}・売りの線 ${yen(e.line,e)}`}`)).join('')||none('まだ記録はありません。');
 $('ready').innerHTML=M.map(m=>`<h3 style="margin-top:18px">${esc(m.name)}</h3>${m.ok?'':`<p class="sub">${esc(m.index)}が200日線を回復するまで、超えても買いの合図は出ません。</p>`}${m.ready.map(q=>row(q,`${yen(q.trigger,q)}超え`,`今 ${yen(q.close,q)}・あと${pct((q.trigger/q.close-1)*100)}<br>${tg(q)}${sc(q)}<br>${ac(q)}`)).join('')||none('ありません。')}`).join('');
 $('sec').innerHTML=M.map(m=>{const x=Math.max(...m.sectors.map(s=>Math.abs(s.m3)));return `<h3 style="margin-top:18px">${esc(m.name)}</h3>`+m.sectors.map(s=>`<div class="sb"><span>${esc(s.name)}</span><div style="width:${Math.abs(s.m3)/x*100}%;background:${s.lv==='強い'?'var(--up)':s.lv==='弱い'?'var(--dn)':'var(--sub)'}"></div><b>${pct(s.m3)}</b></div>`).join('')}).join('');
-$('ix').innerHTML=d.index.map(q=>row(q,yen(q.close,q),`200日線 ${yen(q.ma200,q)}の${q.above200?'<b class="up" style="font-size:16px">上</b>':'<b class="dn" style="font-size:16px">下</b>'}・月足は${esc(q.month)}・3本の線は${q.align?'そろっている':'そろっていない'}・買いの線 ${yen(q.trigger,q)}<br>前年の高値 ${yen(q.py_high,q)}・前年の安値 ${yen(q.py_low,q)}`)).join('');
+$('ix').innerHTML=d.index.map(q=>row(q,yen(q.close,q),`200日線 ${yen(q.ma200,q)}の${q.above200?'<b class="up" style="font-size:16px">上</b>':'<b class="dn" style="font-size:16px">下</b>'}・月足は「${esc(q.month3||q.month)}」・3本の線は${q.align?'そろっている':'そろっていない'}・買いの線 ${yen(q.trigger,q)}<br>前年の高値 ${yen(q.py_high,q)}・前年の安値 ${yen(q.py_low,q)}`)).join('');
 document.querySelector('main').addEventListener('click',e=>{const b=e.target.closest('.r');if(b)pick(b.dataset.i,1)});
 pick((buy[0]||d.index[0]).id);const ro=new ResizeObserver(draw);ro.observe($('ch'))}
 fetch('data.json').then(r=>r.json()).then(show).catch(()=>{$('made').textContent='データを読み込めませんでした。開き直してください。'})}

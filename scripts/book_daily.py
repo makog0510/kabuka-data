@@ -93,7 +93,8 @@ def main():
         q = row(x.iloc[-3000:], on, i0, last); q.update(id=t, name=nm, above200=q['close'] > q['ma200'])
         yr = x.index.year; q['py_high'] = r2(x['high'][yr == yr[-1] - 1].max()); q['py_low'] = r2(x['low'][yr == yr[-1] - 1].min())   # 98ページの年足の線
         z = x[['open', 'high', 'low', 'close']]; closed = z.index[-1] >= z.index[-1] + pd.offsets.BMonthEnd(0)
-        q['month'] = trend(nbars(z, 'ME'), close_back=True, last_closed=closed)['trend']
+        mr = trend(nbars(z, 'ME'), close_back=True, last_closed=closed); q['month'] = mr['trend']
+        q['month3'] = '上昇トレンド' if mr['trend'] == '上昇' else '下落のN波動' if mr.get('n_done') else '上昇トレンド終了'
         idx.append(q); charts[t] = bars(x)
     rows, lastd, SR = [], {}, {}
     mt = {f"{e['mkt']}_{e['code']}": e['m'].get('t') for e in json.load(open('../out/stocks_nwave.json'))}
@@ -141,7 +142,7 @@ def main():
         ready = sorted([q for q in r if q['ready'] and q['to_high'] is not None and (q['trigger'] / q['close'] - 1) <= 0.03], key=lambda q: q['trigger'] / q['close'])
         sell = [e for e in log if e.get('sell') == lastd[key] and e['mkt'] == key]
         held = sorted([q for q in r if q['hold']], key=lambda q: q['since'], reverse=True)
-        out['market'][key] = {'name': MK[key][0], 'index': MK[key][2], 'date': lastd[key], 'ok': bool(ixq['close'] > ixq['ma200']), 'n': len(r), 'month': ixq['month'], 'sectors': list(SR[key].values()),
+        out['market'][key] = {'name': MK[key][0], 'index': MK[key][2], 'date': lastd[key], 'ok': bool(ixq['close'] > ixq['ma200']), 'n': len(r), 'month': ixq['month'], 'month3': ixq['month3'], 'sectors': list(SR[key].values()),
                               'align_n': sum(q['align'] for q in r), 'above200_n': sum(q['close'] > q['ma200'] for q in r),
                               'buy': buy, 'sell': sell, 'ready': ready[:15], 'ready_n': len(ready), 'recent': held[:12], 'held_n': len(held)}
         keep |= {q['id'] for q in buy[:20] + ready[:15] + held[:12]} | {e['id'] for e in log if e['mkt'] == key}
