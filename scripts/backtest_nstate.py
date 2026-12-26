@@ -25,7 +25,7 @@ for t, d in ix.groupby('ticker'):
     for lab, w in (('ずっと持つ', 1.), ('下落Nの間だけ現金', (s != '下落N').astype(float)), ('下落Nの間だけ6割', (s != '下落N') * .4 + .6), ('下落Nと上昇終了は現金', (s == '上昇').astype(float)), ('200日線の上だけ', a200.astype(float)), ('200日線の上だけ・下落Nは6割', a200 * ((s != '下落N') * .4 + .6))):
         w = pd.Series(w, index=df.index); x = r * w - w.diff().abs().fillna(0) * .001
         o[lab] = perf(x[v]) | {'2010年以降': perf(x[v]['2010':])}
-    o['今'] = NM.get(list(st.values())[-1]); o['前月末'] = s.iloc[-1]; out[t] = o; print(t, json.dumps(o, ensure_ascii=False))
+    o['今'] = NM.get(list(st.values())[-1]); o['前月末'] = s.iloc[-1]; out[t] = o; print(t, json.dumps(o, ensure_ascii=False, default=float))
 for key in ('nk', 'sp'):
     X = {t: indicators(d) for t, d in bb.load(key).items() if len(d) > 600}; tk = {'nk': '^N225', 'sp': '^GSPC'}[key]
     ic = clean(ix[ix.ticker == tk])['close']; ok = ic > ic.rolling(200).mean(); R = []
@@ -40,5 +40,5 @@ for key in ('nk', 'sp'):
             R.append((d[b], p / o[b] - 1 - bb.COST, k[b], x['low'].values[b:j2 + 1].min() / o[b] - 1))
     a = pd.DataFrame(R, columns=['d', 'r', 's', 'mae'])
     f = lambda z: {'回数': len(z)} if len(z) < 30 else {'回数': len(z), '勝率': round((z.r > 0).mean() * 100, 1), '平均': round(z.r.mean() * 100, 2), 'PF': round(z.r[z.r > 0].sum() / -z.r[z.r <= 0].sum(), 2), '途中の含み損の中央値': round(z.mae.median() * 100, 1), '年の数': int(z.d.dt.to_period('M').nunique())}
-    out[key] = {lab: {k: f(z[z.s == k]) for k in ('上昇', '上昇終了', '下落N')} for lab, z in (('2016〜2021', a[a.d < bb.SPLIT]), ('2022〜2026', a[a.d >= bb.SPLIT]))}; print(key, json.dumps(out[key], ensure_ascii=False))
-json.dump(out, open('../out/book/backtest_nstate.json', 'w'), ensure_ascii=False)
+    out[key] = {lab: {k: f(z[z.s == k]) for k in ('上昇', '上昇終了', '下落N')} for lab, z in (('2016〜2021', a[a.d < bb.SPLIT]), ('2022〜2026', a[a.d >= bb.SPLIT]))}; print(key, json.dumps(out[key], ensure_ascii=False, default=float))
+json.dump(out, open('../out/book/backtest_nstate.json', 'w'), ensure_ascii=False, default=float)
