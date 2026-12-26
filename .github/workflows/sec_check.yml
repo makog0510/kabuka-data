@@ -1,0 +1,10 @@
+name: SECの返事の確認（手動のみ）
+on:
+  workflow_dispatch:
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for u in https://www.sec.gov/files/company_tickers.json https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json; do
+          curl -s -o o.txt -w "%{http_code} %{size_download}\n" -A "kabuka-data research kabuka-bot@users.noreply.github.com" $u; head -c 1500 o.txt | sed 's/<[^>]*>//g' | tr -s '\n '; echo; done
