@@ -1,29 +1,23 @@
 """週間セクター分析レポートの考え方を、採用中のルールに足すと成績が良くなるかの検証（手動のみ）。out/book/backtest_sector.json"""
-import json, re, numpy as np, pandas as pd, requests
+import io, json, numpy as np, pandas as pd, requests
 from book_core import clean, indicators
 import backtest_book as bb
 
 def jp_sector():
-    h = requests.get('https://indexes.nikkei.co.jp/nkave/index/component?idx=nk225', headers={'User-Agent': 'Mozilla/5.0'}, timeout=60).text
-    t = re.sub(r'<script.*?</script>', '', h, flags=re.S)
-    IND = ['医薬品', '電気機器', '自動車', '精密機器', '通信', '銀行', 'その他金融', '証券', '保険', '水産', '食品', '小売業', 'サービス', '鉱業', '繊維', 'パルプ・紙', '化学', '石油', 'ゴム', '窯業', '鉄鋼', '非鉄・金属', '商社', '建設', '機械', '造船', 'その他製造', '不動産', '鉄道・バス', '陸運', '海運', '空運', '倉庫', '電力', 'ガス']
-    pat = re.compile(r'>\s*(' + '|'.join(map(re.escape, IND)) + r')\s*(?:（[^<]*|\([^<]*)?<|scode=([0-9A-Z]{4})')
-    out, cur = {}, None
-    for m in pat.finditer(t):
-        if m.group(1): cur = m.group(1)
-        else: out[m.group(2) + '.T'] = cur
-    if len({v for v in out.values() if v}) < 20:
-        i = t.find('scode='); print('見本', t[max(0, i - 1500):i + 300])
-    return out
+    """東証が公開している上場銘柄一覧の17業種区分"""
+    r = requests.get('https://www.jpx.co.jp/markets/statistics-equities/misc/tvdivq0000001vg2-att/data_j.xls', timeout=60)
+    print('JPX', r.status_code, len(r.content))
+    t = pd.read_excel(io.BytesIO(r.content), dtype=str); print(list(t.columns))
+    return {str(c).strip()[:4] + '.T': v for c, v in zip(t['コード'], t['17業種区分']) if v and v != '-'}
 
 def stat(z):
     if len(z) < 30: return {'回数': len(z)}
     g, q = z.r[z.r > 0].sum(), -z.r[z.r <= 0].sum()
     return {'回数': len(z), '勝率': round((z.r > 0).mean() * 100, 1), '平均': round(z.r.mean() * 100, 2), 'PF': round(g / q, 2), '超過': round((z.r - z.m).mean() * 100, 2)}
 
-mem = json.load(open('../out/members.json')); out = {}
+mem = json.load(open('../out/members.json')); out = {}; J = jp_sector()
 for key in ('nk', 'sp'):
-    sec = jp_sector() if key == 'nk' else {m['yf']: m.get('sector') for m in mem['sp']}
+    sec = {m['yf']: J.get(m['yf']) for m in mem['nk']} if key == 'nk' else {m['yf']: m.get('sector') for m in mem['sp']}
     print(key, '業種', pd.Series(sec).value_counts().to_dict())
     X = {t: indicators(d) for t, d in bb.load(key).items() if len(d) > 300}
     C = pd.DataFrame({t: x['close'] for t, x in X.items()}).sort_index(); C = C[C.notna().mean(axis=1) >= .4]
