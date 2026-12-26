@@ -5,10 +5,15 @@ import backtest_book as bb
 
 def jp_sector():
     h = requests.get('https://indexes.nikkei.co.jp/nkave/index/component?idx=nk225', headers={'User-Agent': 'Mozilla/5.0'}, timeout=60).text
+    t = re.sub(r'<script.*?</script>', '', h, flags=re.S)
+    IND = ['医薬品', '電気機器', '自動車', '精密機器', '通信', '銀行', 'その他金融', '証券', '保険', '水産', '食品', '小売業', 'サービス', '鉱業', '繊維', 'パルプ・紙', '化学', '石油', 'ゴム', '窯業', '鉄鋼', '非鉄・金属', '商社', '建設', '機械', '造船', 'その他製造', '不動産', '鉄道・バス', '陸運', '海運', '空運', '倉庫', '電力', 'ガス']
+    pat = re.compile(r'>\s*(' + '|'.join(map(re.escape, IND)) + r')\s*(?:（[^<]*|\([^<]*)?<|scode=([0-9A-Z]{4})')
     out, cur = {}, None
-    for m in re.finditer(r'<h[2-5][^>]*>\s*([^<]+?)\s*</h[2-5]>|scode=([0-9A-Z]{4})', h):
+    for m in pat.finditer(t):
         if m.group(1): cur = m.group(1)
-        else: out.setdefault(m.group(2) + '.T', cur)
+        else: out[m.group(2) + '.T'] = cur
+    if len({v for v in out.values() if v}) < 20:
+        i = t.find('scode='); print('見本', t[max(0, i - 1500):i + 300])
     return out
 
 def stat(z):
