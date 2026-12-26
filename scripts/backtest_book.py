@@ -69,8 +69,9 @@ def run(key):
     close = pd.DataFrame({t: d['close'] for t, d in ser.items()}).sort_index()
     close = close[close.notna().mean(axis=1) >= 0.4]                          # 大半の銘柄に値がある日だけ
     ew = (1 + close.pct_change(fill_method=None).clip(-0.5, 1).mean(axis=1).fillna(0)).cumprod()       # 全銘柄の平均
-    ma = ew.rolling(200).mean()
-    mkt_ok = (ew > ma)
+    ix = pd.read_csv('../prices/ix.csv.gz', parse_dates=['date'])          # 地合い＝日経平均／S&P500 が200日線の上（毎日の判定と同じ）
+    ixc = ix[ix.ticker == {'nk': '^N225', 'sp': '^GSPC'}[key]].set_index('date')['close']
+    mkt_ok = (ixc > ixc.rolling(200).mean()).reindex(close.index).ffill()
     pre = {}
     for t, d in ser.items():
         x = indicators(d); n = len(x)

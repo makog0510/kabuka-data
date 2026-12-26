@@ -3,7 +3,7 @@ import os
 import pandas as pd
 import yfinance as yf
 os.makedirs('prices', exist_ok=True)
-IX = ['^N225', '^GSPC', '^NDX', '^SOX', '^RUT', '1306.T']      # 1306.T = TOPIX連動ETF
+IX = ['^N225', '^GSPC', '^NDX', '^SOX', '^RUT']
 parts = []
 for t in IX:
     d = yf.download(t, start='1985-01-01', auto_adjust=False, actions=False, progress=False)
