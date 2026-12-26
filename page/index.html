@@ -79,9 +79,9 @@ $('cs').textContent=q.close!=null?info(q)+`（${jd(q.date)}）`:`買い ${jd(q.b
 document.querySelectorAll('.r').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i===i));draw();if(go)$('cw').scrollIntoView({block:'start'})}
 function show(d){D=d;const M=Object.values(d.market),nb=M.reduce((a,m)=>a+m.buy.length,0)+d.index.filter(q=>q.new==='買い').length,ns=M.reduce((a,m)=>a+m.sell.length,0)+d.log.filter(e=>e.mkt==='ix'&&e.sell&&e.sell===e.last_date).length;
 $('made').textContent=`${d.made} に計算`;$('ttl').textContent=nb||ns?`買いの合図 ${nb}件、売りの合図 ${ns}件`:'新しい合図はありません';
-$('mk').innerHTML=M.map(m=>{const i=d.index.find(q=>q.name===m.index);return `<div><b>${esc(m.name)}：${m.ok?'買ってよい地合い':'買いは休み'}</b>${esc(m.index)} ${yen(i.close,i)}は200日線 ${yen(i.ma200,i)}の${m.ok?'上':'下'}（${jd(m.date)}）<br>3本の線がそろう銘柄 ${m.align_n}／${m.n}</div>`}).join('');
+$('mk').innerHTML=M.map(m=>{const i=d.index.find(q=>q.name===m.index);return `<div><b>${esc(m.name)}：${m.ok?'地合いは上向き':'買いは休み'}</b>${esc(m.index)} ${yen(i.close,i)}は200日線 ${yen(i.ma200,i)}の${m.ok?'上':'下'}（${jd(m.date)}）<br>3本の線がそろう銘柄 ${m.align_n}／${m.n}</div>`}).join('');
 const buy=[...M.flatMap(m=>m.buy),...d.index.filter(q=>q.new==='買い')];
-$('buy').innerHTML=buy.map(q=>row(q,`${yen(q.close,q)}`,`${jd(q.date)}　${q.newhigh?'<span class="tag up">最高値を更新</span>':''}${q.big?'<span class="tag up">大陽線</span>':''}<br>売りの線（200日線）${yen(q.ma200,q)}・今から${pct(q.gap200)}<br>${ac(q)}`)).join('')||none('今日はありません。');
+$('buy').innerHTML=buy.map(q=>row(q,`${yen(q.close,q)}`,`${jd(q.date)}　${q.newhigh?'<span class="tag up">2015年以降の最高値</span>':''}${q.big?'<span class="tag up">大陽線</span>':''}<br>売りの線（200日線）${yen(q.ma200,q)}・今から${pct(q.gap200)}<br>${ac(q)}`)).join('')||none('今日はありません。');
 const sell=[...M.flatMap(m=>m.sell),...d.log.filter(e=>e.mkt==='ix'&&e.sell&&e.sell===e.last_date)];
 $('sell').innerHTML=sell.map(e=>row(e,`<span class="${e.ret>=0?'up':'dn'}">${pct(e.ret)}</span>`,`${jd(e.sell)}に200日線を割りました・終値 ${yen(e.sell_price,e)}`)).join('')||none('今日はありません。');
 $('log').innerHTML=[...d.log].reverse().map(e=>row(e,`<span class="${e.ret>=0?'up':'dn'}">${pct(e.ret)}</span>`,`買い ${jd(e.buy)} ${yen(e.price,e)}　${e.sell?`売り ${jd(e.sell)} ${yen(e.sell_price,e)}`:`今 ${yen(e.last,e)}・売りの線 ${yen(e.line,e)}`}`)).join('')||none('まだ記録はありません。');
