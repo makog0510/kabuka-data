@@ -13,7 +13,7 @@ import numpy as np
 import pandas as pd
 from book_core import clean, indicators
 
-O = '../out/book'; START = '2026-12-25'      # この日より後の終値から記録を始める
+O = '../out/book'; START = '2026-12-23'      # この日より後の終値から記録を始める
 MK = {'nk': ('日経225', '^N225', '日経平均'), 'sp': ('S&P500', '^GSPC', 'S&P500')}
 IXN = {'^N225': '日経平均', '^GSPC': 'S&P500', '^NDX': 'ナスダック100', '^SOX': '半導体（SOX）', '^RUT': 'ラッセル2000'}
 r2 = lambda v: None if v is None or not np.isfinite(v) else round(float(v), 2)
