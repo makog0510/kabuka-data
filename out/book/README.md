@@ -4,5 +4,6 @@
 - signals.json：今日の合図・候補・指数の状態　・log.json：運用開始後の買いの記録
 - charts.json：一覧に載せた銘柄の日足　・backtest.json：検証結果
 - backtest_sector.json・backtest_monthly.json：業種の強さと月足の検証。screen.csv の sec_lv は業種の強さ、sec_m3 は業種の3か月の上昇率、month は月足の向き
+- backtest_gpa.json・backtest_final.json・backtest_candle.json：GP/A、時価総額と決算日、ローソク足の検証。米国株の「採用後だけ」は、S&P500に入った日より後の買いだけの成績
 ルール：買い＝株価＞25日線＞75日線＞200日線、終値が60日高値超え、日経平均／S&P500が200日線の上。売り＝終値が200日線割れ。
 売買の推奨ではなく、決めたルールの判定結果。

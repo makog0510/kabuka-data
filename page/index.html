@@ -48,15 +48,16 @@ ol{padding-left:1.4em;margin:8px 0}.g{display:grid;grid-template-columns:repeat(
 </style>
 <section><h2>使っているルール</h2><ol><li>株価＞25日線＞75日線＞200日線の順に並んでいる</li><li>終値が、直近60日の高値を超えた</li><li>日本株は日経平均、米国株はS&amp;P500が200日線より上にある</li><li>売りは、終値が200日線を割った時。損切りも利益確定も同じ線</li></ol>
 <p>1〜3がそろった日が「買い」です。指数の判定では3を使いません。</p>
-<h3 style="margin-top:18px">2026年12月26日に加えた目印</h3><ul><li><b>業種が強い：</b>業種の3か月の上昇率が上位3分の1。2022年以降の損益比は、日本株が3.00→4.22、米国株が2.58→3.35でした。2016〜2021年の米国株では、差が出ていません。</li><li><b>見送り候補（日本株だけ）：</b>業種が下位3分の1（損益比1.48）、または銘柄の月足が下落（同2.01）。買いの合図は出しますが、成績が悪かった形です。</li></ul>
+<h3 style="margin-top:18px">2026年12月26日に加えた目印</h3><ul><li><b>業種が強い：</b>業種の3か月の上昇率が上位3分の1。2022年以降の損益比は、日本株が3.00→4.22、米国株が1.82→2.29でした。2016〜2021年の米国株では、差が出ていません。</li><li><b>見送り候補（日本株）：</b>業種が下位3分の1（損益比1.48）、または銘柄の月足が下落（同2.01）。買いの合図は出しますが、成績が悪かった形です。</li><li><b>見送り候補（米国株）：</b>決算まで5営業日以内。2022年以降の損益比は1.06で、6営業日以上ある時は1.92でした。日本株では、この差が出ていません。</li></ul>
+<h3 style="margin-top:18px">検証して、加えなかったもの</h3><ul><li><b>GP/A（売上総利益÷総資産）：</b>高い銘柄のほうが良い、という結果になりませんでした。決算の数字は約4年分しかなく、参考です。</li><li><b>時価総額が小さい銘柄：</b>米国株では、2022年以降に差が消えました。日本株は小さいほうが良い傾向ですが、偏りを除けないため見送りました。</li><li><b>決算の前に売る：</b>「利益10%未満なら売る」にすると、日本株も米国株も損益比が下がりました。</li><li><b>ローソク足の形：</b>16種類のうち、2つの期間で続けて効いた形はありませんでした。</li></ul>
 <h3 style="margin-top:18px">指数の月足の3つの状態</h3><ul><li><b>上昇トレンド：</b>高値を更新しながら上がっている状態。</li><li><b>上昇トレンド終了：</b>大事な安値を割ったが、まだ下落のN波動ではない状態。</li><li><b>下落のN波動：</b>安値をつけ、いったん戻り、その安値を割った状態。1日の値動きは、上昇トレンドの時の約1.4〜2.1倍になります。普段と同じ危険度で売買するなら、金額は約5〜7割が目安です。</li><li>2016年以降、日経平均とS&amp;P500が下落のN波動の間に、このルールの買いの合図は1回も出ていません。200日線の条件が、先に買いを止めています。</li></ul></section>
 <section><h2>過去の成績と限界</h2>
 <p>本の短期の売り方（前の足の安値割れで売る）は、日本株でも米国株でも損になりました。そこで、同じ本の66ページにある「200日線を割るまで持つ」を採用しています。</p>
 <div class="g"><div><h3>日本株（2022〜2026年・損益比）</h3><div class="bar x">前日の安値割れで売る　0.88<div style="width:22%"></div></div><div class="bar">200日線割れで売る　3.00<div style="width:75%"></div></div></div>
-<div><h3>米国株（2022〜2026年・損益比）</h3><div class="bar x">前日の安値割れで売る　0.76<div style="width:19%"></div></div><div class="bar">200日線割れで売る　2.58<div style="width:65%"></div></div></div>
+<div><h3>米国株（2022〜2026年・損益比）</h3><div class="bar x">前日の安値割れで売る　0.76<div style="width:19%"></div></div><div class="bar">200日線割れで売る　1.82<div style="width:46%"></div></div></div>
 <div><h3>日本株（2016年〜・10銘柄に分けた年率）</h3><div class="bar">このルール　8.0%<div style="width:40%"></div></div><div class="bar h">全銘柄を持ち続け　12.9%<div style="width:64%"></div></div></div>
-<div><h3>米国株（2016年〜・10銘柄に分けた年率）</h3><div class="bar">このルール　17.1%<div style="width:85%"></div></div><div class="bar h">全銘柄を持ち続け　16.1%<div style="width:80%"></div></div></div></div>
-<ul><li>勝率は約4割です。負けが多く、少数の大きな勝ちで取り返す方法です。</li><li>途中の最大の落ち込みは、日本株で−38%、米国株で−29%でした。「15%以内」という基準には届いていません。</li><li>今の構成銘柄で計算しているため、実際の成績はこれより悪くなります（途中で外れた会社が入っていません）。</li><li>往復0.2%の費用を引いています。税金は入っていません。</li></ul>
+<div><h3>米国株（2016年〜・10銘柄に分けた年率。良く出すぎた参考値）</h3><div class="bar">このルール　17.1%<div style="width:85%"></div></div><div class="bar h">全銘柄を持ち続け　16.1%<div style="width:80%"></div></div></div></div>
+<ul><li>勝率は約4割です。負けが多く、少数の大きな勝ちで取り返す方法です。</li><li>途中の最大の落ち込みは、日本株で−38%、米国株で−29%でした。「15%以内」という基準には届いていません。</li><li>今の構成銘柄で計算しているため、実際の成績はこれより悪くなります（途中で外れた会社が入っていません）。</li><li>米国株の損益比は、S&amp;P500に採用された後の買いだけで計算し直しました（2.58→1.82）。採用される前の値上がりが混ざっていたためです。前日の安値割れの0.76と年率は、直す前の計算です。日本株は採用日の一覧がなく、直せていません。</li><li>往復0.2%の費用を引いています。税金は入っていません。</li></ul>
 <p class="sub">売買の推奨ではなく、決めたルールの判定結果です。</p></section>
 </main>
 <script>
@@ -87,7 +88,7 @@ function show(d){D=d;const M=Object.values(d.market),nb=M.reduce((a,m)=>a+m.buy.
 $('made').textContent=`${d.made} に計算`;$('ttl').textContent=nb||ns?`買いの合図 ${nb}件、売りの合図 ${ns}件`:'新しい合図はありません';
 $('mk').innerHTML=M.map(m=>{const i=d.index.find(q=>q.name===m.index);return `<div><b>${esc(m.name)}：${m.ok?'地合いは上向き':'買いは休み'}</b>${esc(m.index)} ${yen(i.close,i)}は200日線 ${yen(i.ma200,i)}の${m.ok?'上':'下'}（${jd(m.date)}）<br>月足は「${esc(m.month3||m.month)}」${m.month3==='下落のN波動'?'（値動きが荒い時期）':''}<br>3本の線がそろう銘柄 ${m.align_n}／${m.n}</div>`}).join('');
 const buy=[...M.flatMap(m=>m.buy),...d.index.filter(q=>q.new==='買い')];
-$('buy').innerHTML=buy.map(q=>row(q,`${yen(q.close,q)}`,`${jd(q.date)}　${q.newhigh?'<span class="tag up">2015年以降の最高値</span>':''}${q.big?'<span class="tag up">大陽線</span>':''}${tg(q)}<br>売りの線（200日線）${yen(q.ma200,q)}・今から${pct(q.gap200)}<br>${sc(q)}<br>${ac(q)}`)).join('')||none('今日はありません。');
+$('buy').innerHTML=buy.map(q=>row(q,`${yen(q.close,q)}`,`${jd(q.date)}　${q.newhigh?'<span class="tag up">2015年以降の最高値</span>':''}${q.big?'<span class="tag up">大陽線</span>':''}${tg(q)}<br>売りの線（200日線）${yen(q.ma200,q)}・今から${pct(q.gap200)}<br>${sc(q)}<br>${ac(q)}${q.earn?`<br>次の決算 ${jd(q.earn)}ごろ`:''}`)).join('')||none('今日はありません。');
 const sell=[...M.flatMap(m=>m.sell),...d.log.filter(e=>e.mkt==='ix'&&e.sell&&e.sell===e.last_date)];
 $('sell').innerHTML=sell.map(e=>row(e,`<span class="${e.ret>=0?'up':'dn'}">${pct(e.ret)}</span>`,`${jd(e.sell)}に200日線を割りました・終値 ${yen(e.sell_price,e)}`)).join('')||none('今日はありません。');
 $('log').innerHTML=[...d.log].reverse().map(e=>row(e,`<span class="${e.ret>=0?'up':'dn'}">${pct(e.ret)}</span>`,`買い ${jd(e.buy)} ${yen(e.price,e)}　${e.sell?`売り ${jd(e.sell)} ${yen(e.sell_price,e)}`:`今 ${yen(e.last,e)}・売りの線 ${yen(e.line,e)}`}`)).join('')||none('まだ記録はありません。');
