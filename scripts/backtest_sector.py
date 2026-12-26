@@ -45,13 +45,18 @@ for key in ('nk', 'sp'):
             if b >= len(x) or b <= free or d[b] < pd.Timestamp(bb.BEGIN): continue
             j = nx[b + 1] if b + 1 <= len(x) - 1 else -1
             j2, p = (j, o[j]) if j >= 0 else (len(x) - 1, c[-1]); free = j2
-            r = {'d': d[b], 'r': p / o[b] - 1 - bb.COST, 'm': e[j2] / e[i] - 1}
+            r = {'t': t, 'd': d[b], 'r': p / o[b] - 1 - bb.COST, 'm': e[j2] / e[i] - 1}
             for k, f in F.items(): r[k] = bool(f.at[d[i], s[t]]) if t in s.index and d[i] in f.index else None
             for k, f in M.items(): r[k] = bool(f.get(d[i], False))
             r['業種'] = s.get(t); R.append(r)
     a = pd.DataFrame(R); res = {}
     for lab, z in (('2016〜2021', a[a.d < bb.SPLIT]), ('2022〜2026', a[a.d >= bb.SPLIT])):
         res[lab] = {'今のルール': stat(z)} | {k: stat(z[z[k] == True]) for k in [*F, *M]}
+    if key == 'sp':      # 指数に採用された日より後の買いだけ
+        w = pd.read_html(io.StringIO(requests.get('https://en.wikipedia.org/wiki/List_of_S%26P_500_companies', headers={'User-Agent': 'kabuka-data (github.com/makog0510/kabuka-data)'}, timeout=60).text))[0]
+        ad = dict(zip(w['Symbol'].str.replace('.', '-'), pd.to_datetime(w['Date added'], errors='coerce'))); B = a[[ad.get(q.t, pd.NaT) <= q.d for q in a.itertuples()]]
+        for lab, z in (('2016〜2021', B[B.d < bb.SPLIT]), ('2022〜2026', B[B.d >= bb.SPLIT])):
+            res[lab]['採用後だけ'] = {'今のルール': stat(z)} | {k: stat(z[z[k] == True]) for k in F}
     out[key] = res; print(key, json.dumps(res, ensure_ascii=False, indent=0))
     # 今週（最終日）の業種の状態
     last = pd.DataFrame({'新高値1週': (G(H).iloc[-5:].sum() * s.value_counts()).round(), '1週%': (si.pct_change(5).iloc[-1] * 100).round(1), '3か月%': (si.pct_change(63).iloc[-1] * 100).round(1)})

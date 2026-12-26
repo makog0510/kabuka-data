@@ -82,6 +82,19 @@ def sector_rank(close, sec):
     return {a: {'name': a, 'm3': r2(m3[a] * 100), 'w1': r2(w1[a] * 100), 'n': int((s == a).sum()), 'lv': '強い' if k[a] > 2 / 3 else '弱い' if k[a] <= 1 / 3 else '中くらい'} for a in m3.sort_values(ascending=False).index}
 
 
+def next_earnings(yf_code, day):
+    """次の決算発表日（Yahoo。予想日のことがある）と、合図の翌営業日から数えた営業日数。分からなければ None"""
+    try:
+        import yfinance as yf
+        e = [pd.Timestamp(v) for v in (yf.Ticker(yf_code).calendar or {}).get('Earnings Date', [])]
+        e = sorted(v for v in e if v > pd.Timestamp(day))
+        if not e: return None, None
+        buy = pd.Timestamp(day) + pd.offsets.BDay(1)
+        return ymd(e[0]), int(np.busday_count(buy.date(), e[0].date()))
+    except Exception as x:
+        print('決算日を読めない', yf_code, x); return None, None
+
+
 def main():
     os.makedirs(O, exist_ok=True)
     members = json.load(open('../out/members.json'))
@@ -138,7 +151,11 @@ def main():
     keep = set()
     for key in members:
         r = [q for q in rows if q['mkt'] == key]; ixq = next(q for q in idx if q['id'] == MK[key][1])
-        buy = sorted([q for q in r if q['new'] == '買い'], key=rank)
+        buy = [q for q in r if q['new'] == '買い']
+        for q in buy:                                    # 決算の直前の買いは、米国株だけ成績が悪い（backtest_final.py）
+            q['earn'], q['earn_days'] = next_earnings(next(m['yf'] for m in members[key] if m['code'] == q['code']), q['date'])
+            if key == 'sp' and q['earn_days'] is not None and q['earn_days'] <= 5: q['caution'].append('決算まで5営業日以内')
+        buy = sorted(buy, key=rank)
         ready = sorted([q for q in r if q['ready'] and q['to_high'] is not None and (q['trigger'] / q['close'] - 1) <= 0.03], key=lambda q: q['trigger'] / q['close'])
         sell = [e for e in log if e.get('sell') == lastd[key] and e['mkt'] == key]
         held = sorted([q for q in r if q['hold']], key=lambda q: q['since'], reverse=True)

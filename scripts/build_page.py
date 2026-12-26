@@ -23,7 +23,7 @@ for m in s['market'].values():
 for q in s['log']: deco(q)
 s['charts'] = ch
 json.dump(s, open(f'{dst}/data.json', 'w'), ensure_ascii=False, separators=(',', ':'))
-keep = ('id', 'code', 'label', 'date', 'close', 'ma200', 'gap200', 'big', 'newhigh', 'acc', 'sector', 'sec_lv', 'sec_m3', 'month', 'caution', 'buy', 'price', 'sell', 'sell_price', 'ret')
+keep = ('id', 'code', 'label', 'date', 'close', 'ma200', 'gap200', 'big', 'newhigh', 'acc', 'sector', 'sec_lv', 'sec_m3', 'month', 'caution', 'earn', 'earn_days', 'buy', 'price', 'sell', 'sell_price', 'ret')
 n = {'made': s['made'], 'index': [{k: q[k] for k in ('id', 'name', 'date', 'close', 'ma200', 'new', 'hold', 'align', 'hh60', 'month')} for q in s['index']],
      'market': {k: {'name': m['name'], 'index': m['index'], 'date': m['date'], 'ok': m['ok'], 'month': m['month'], 'buy': [{z: q[z] for z in keep if z in q} for q in m['buy']],
                     'sell': [{z: q[z] for z in keep if z in q} for q in m['sell']]} for k, m in s['market'].items()},
