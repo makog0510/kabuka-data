@@ -20,7 +20,7 @@ def tryf(f):
 def get(m):
     t = yf.Ticker(m['yf']); r = {'earn': [], 'sh': None, 'now': None}
     e = tryf(lambda: t.get_earnings_dates(limit=100))
-    if e is not None: r['earn'] = [(x.tz_localize(None).normalize(), x.hour + x.minute / 60) for x in e.index if x == x]
+    if e is not None: jp = m['yf'].endswith('.T'); r['earn'] = [(x.tz_localize(None).normalize(), 0 if jp else x.hour + x.minute / 60) for x in (e.index.tz_convert('Asia/Tokyo') if jp else e.index) if x == x]     # 日本株は時刻があいまいなので、発表日の前日までに売る
     s = tryf(lambda: t.get_shares_full(start='2015-06-01')); sp = None
     try: sp = t.splits
     except Exception: pass
@@ -55,7 +55,7 @@ def simulate(X, ok, ew, C, D, cap, avoid=0, exit10=None):
                 for k in react[(react > b) & (react <= j2)]:
                     if c[k - 1] / o[b] - 1 < exit10: j2, p, why = k - 1, c[k - 1], '決算前'; break
             free = j2; kk = react[(react > b) & (react <= j2)]
-            r = {'t': t, 'd': d[b], 'r': p / o[b] - 1 - bb.COST, 'm': e[j2] / e[i] - 1, 'dist': dist, 'cap': cap.at[d[i], t] if t in cap and d[i] in cap.index else np.nan, 'newhigh': bool(c[i] > x['hhall'].values[i]), 'why': why, 'n': j2 - b, 'er': [c[k] / c[k - 1] - 1 for k in kk], 'eg': [c[k - 1] / o[b] - 1 for k in kk], 'ea': [p / o[min(k, n - 1)] - 1 for k in kk]}
+            r = {'t': t, 'd': d[b], 'r': p / o[b] - 1 - bb.COST, 'm': e[j2] / e[i] - 1, 'dist': dist, 'cap': cap.at[d[i], t] if t in cap and d[i] in cap.index else np.nan, 'newhigh': bool(c[i] > x['hhall'].values[i]), 'why': why, 'n': j2 - b, 'er': [c[min(k + D['two'], n - 1)] / c[k - 1] - 1 for k in kk], 'eg': [c[k - 1] / o[b] - 1 for k in kk], 'ea': [p / o[min(k, n - 1)] - 1 for k in kk]}
             R.append(r)
     return pd.DataFrame(R)
 
@@ -70,9 +70,9 @@ def main():
     mem = json.load(open('../out/members.json')); out = {}
     for key in ('sp', 'nk'):
         with ThreadPoolExecutor(3) as p: D = dict(p.map(get, mem[key]))
-        D['close_h'] = 15.0 if key == 'nk' else 15.9
-        ne = [len(v['earn']) for k, v in D.items() if k != 'close_h']; print(key, '決算日の数', pd.Series(ne).describe().round(1).to_dict(), '株数あり', sum(v['now'] is not None for k, v in D.items() if k != 'close_h'))
-        print('決算の時刻', pd.Series([round(h) for k, v in D.items() if k != 'close_h' for _, h in v['earn']]).value_counts().head(8).to_dict())
+        D['close_h'] = 15.0 if key == 'nk' else 15.9; D['two'] = 1 if key == 'nk' else 0       # 日本株は発表日と翌日の2日分の値動き
+        ne = [len(v['earn']) for k, v in D.items() if k not in ('close_h', 'two')]; print(key, '決算日の数', pd.Series(ne).describe().round(1).to_dict(), '株数あり', sum(v['now'] is not None for k, v in D.items() if k not in ('close_h', 'two')))
+        print('決算の時刻', pd.Series([round(h) for k, v in D.items() if k not in ('close_h', 'two') for _, h in v['earn']]).value_counts().head(8).to_dict())
         X = {t: indicators(d) for t, d in bb.load(key).items() if len(d) > 300 and t in D}
         C = pd.DataFrame({t: x['close'] for t, x in X.items()}).sort_index(); C = C[C.notna().mean(axis=1) >= .4]
         ew = (1 + C.pct_change(fill_method=None).clip(-.5, 1).mean(axis=1).fillna(0)).cumprod()
@@ -100,6 +100,13 @@ def main():
                 for _ in range(1000): k = rng.integers(0, len(g), len(g)); w.append(pf(np.concatenate([g[i][0] for i in k])) > pf(np.concatenate([g[i][1] for i in k])))
                 return round(float(np.mean(w)), 3)
             res[lab]['良い確率'] = {'小さい3分の1＞大きい3分の1': prob(a[a.crk <= 1/3], a[a.crk > 2/3]), f'{u}未満＞以上': prob(a[a.cap < big], a[a.cap >= big]), '5日前から買わない＞今': prob(f(V['決算の5営業日前から買わない']), a), '決算まで6日以上＞5日以内': prob(a[a.dist > 5], a[a.dist <= 5]), '10%未満は決算前に売る＞今': prob(f(V['利益10%未満なら決算前に売る']), a), '最高値＞それ以外': prob(a[a.newhigh], a[~a.newhigh])}
+        if key == 'sp':      # 指数に入った日より後の買いだけで見る（後で大きくなって採用された会社の偏りを減らす）
+            import io, requests
+            w = pd.read_html(io.StringIO(requests.get('https://en.wikipedia.org/wiki/List_of_S%26P_500_companies', headers={'User-Agent': 'kabuka-data (github.com/makog0510/kabuka-data)'}, timeout=60).text))[0]
+            ad = dict(zip(w['Symbol'].str.replace('.', '-'), pd.to_datetime(w['Date added'], errors='coerce'))); print('採用日あり', sum(q == q for q in ad.values()))
+            B = A[[ad.get(q.t, pd.NaT) <= q.d for q in A.itertuples()]]
+            for lab, f in P:
+                a = f(B); res[lab]['採用後だけ'] = {'全体': st(a), '500億ドル未満': st(a[a.cap < big]), '500億ドル以上': st(a[a.cap >= big]), '小さい3分の1': st(a[a.crk <= 1/3]), '中くらい': st(a[(a.crk > 1/3) & (a.crk <= 2/3)]), '大きい3分の1': st(a[a.crk > 2/3]), '決算5日以内': st(a[a.dist <= 5]), '決算6日以上': st(a[a.dist > 5]), '最高値': st(a[a.newhigh])}
         res['時価総額の今'] = {'基準未満の銘柄数': int((cap.ffill().iloc[-1] < big).sum()), '全体': cap.shape[1]}
         out[key] = res
     json.dump(out, open('../out/book/backtest_final.json', 'w'), ensure_ascii=False, default=float)
