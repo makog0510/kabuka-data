@@ -64,6 +64,10 @@ for key in ('sp', 'nk'):
     a = pd.DataFrame(R); res = {}
     for lab, z in (('2022〜2023', a[a.d < '2024-01-01']), ('2024〜2026', a[a.d >= '2024-01-01']), ('全期間', a)):
         res[lab] = {'今のルール（GP/Aが分かる銘柄だけ）': stat(z)} | {k: stat(z[z[k] == True]) for k in F}
+    med = lambda q: {'回数': len(q), '中央値': round(q.r.median() * 100, 2), '大当たり上位1割を除くPF': round(pf0(q.r.sort_values().iloc[:int(len(q) * .9)]), 2)} if len(q) >= 30 else {'回数': len(q)}
+    pf0 = lambda q: q[q > 0].sum() / max(-q[q <= 0].sum(), 1e-9)
+    res['急騰株の影響を除く'] = {k: med(a[a[k] == True]) for k in F}
+    res['利益の大きい売買'] = [f"{q.t} {str(q.d.date())} {q.r * 100:.0f}% GP/A順位{rk.at[max(x for x in rk.index if x < q.d), q.t]:.2f}" for q in a.sort_values('r', ascending=False).head(12).itertuples()]
     # 差が偶然か：銘柄ごとにまとめて並べ替え（ブートストラップ）
     rng = np.random.default_rng(0); bs = {}
     pf = lambda q: q[q > 0].sum() / max(-q[q <= 0].sum(), 1e-9)
@@ -83,7 +87,7 @@ for key in ('sp', 'nk'):
         if not len(q) or w[-1] <= q[-1] or V.loc[q[-1]].notna().sum() < 60: continue
         P = C.ffill(); ret = (P.loc[w[-1]] / C.loc[q[-1]] - 1)[V.columns]; v, h = V.loc[q[-1]], H.loc[q[-1]]; r0, r1 = rk.loc[q[-1]], rs.loc[q[-1]]; u = ret.reindex(s.index); top = v[s.index].groupby(s).idxmax().dropna()
         yr.append({'始まり': str(q[-1].date()), '全体': ret[v.notna()].mean(), '上位3分の1': ret[r0 > 2/3].mean(), '下位3分の1': ret[r0 <= 1/3].mean(), '業種内上位': u[r1.reindex(u.index) > 2/3].mean(), '業種内下位': u[r1.reindex(u.index) <= 1/3].mean(),
-                   '上昇': ret[h > 0].mean(), '低下': ret[h < 0].mean(), '業種首位が業種の中央値より上': float(np.mean([ret[t] > ret[s.index[s == k]].median() for k, t in top.items()])), '業種首位が株価も首位': int(sum(ret[s.index[s == k]].idxmax() == t for k, t in top.items())), '業種の数': len(top)})
+                   '上位の中央値': ret[r0 > 2/3].median(), '下位の中央値': ret[r0 <= 1/3].median(), '業種内上位の中央値': u[r1.reindex(u.index) > 2/3].median(), '業種内下位の中央値': u[r1.reindex(u.index) <= 1/3].median(), '上昇の中央値': ret[h > 0].median(), '低下の中央値': ret[h < 0].median(), '上昇': ret[h > 0].mean(), '低下': ret[h < 0].mean(), '業種首位が業種の中央値より上': float(np.mean([ret[t] > ret[s.index[s == k]].median() for k, t in top.items()])), '業種首位が株価も首位': int(sum(ret[s.index[s == k]].idxmax() == t for k, t in top.items())), '業種の数': len(top)})
     res['1年ごと'] = [{k: v if isinstance(v, (str, int)) else round(float(v) * 100, 1) for k, v in q.items()} for q in yr]
     now = {}
     for t in V: 
