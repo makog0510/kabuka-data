@@ -1,0 +1,44 @@
+{
+ "margin_month": "2026-11",
+ "margin": 1360714.0,
+ "margin_hi12": 1502072.0,
+ "margin_hi12_month": "2026-06",
+ "margin_drop": 9.4,
+ "margin_drop_ge10": false,
+ "last_week": {
+  "week_end": "2026-12-18",
+  "ndx_pct": 5.75,
+  "sox_pct": 11.2,
+  "hit": false,
+  "margin_month": "2026-11",
+  "margin_drop": 9.4
+ },
+ "hits_26w": [
+  {
+   "week_end": "2026-07-03",
+   "ndx_pct": 0.72,
+   "sox_pct": -4.37,
+   "hit": true,
+   "margin_month": "2026-06",
+   "margin_drop": -0.0
+  },
+  {
+   "week_end": "2026-07-31",
+   "ndx_pct": 0.52,
+   "sox_pct": -4.3,
+   "hit": true,
+   "margin_month": "2026-06",
+   "margin_drop": -0.0
+  },
+  {
+   "week_end": "2026-10-09",
+   "ndx_pct": 0.24,
+   "sox_pct": -4.3,
+   "hit": true,
+   "margin_month": "2026-09",
+   "margin_drop": 1.5
+  }
+ ],
+ "danger": false,
+ "updated": "2026-12-27T14:19:43.230341+00:00"
+}
