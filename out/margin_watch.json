@@ -6,10 +6,10 @@
  "margin_drop": 9.4,
  "margin_drop_ge10": false,
  "last_week": {
-  "week_end": "2026-12-18",
-  "ndx_pct": 5.75,
-  "sox_pct": 11.2,
-  "hit": false,
+  "week_end": "2026-12-25",
+  "ndx_pct": 0.64,
+  "sox_pct": -4.43,
+  "hit": true,
   "margin_month": "2026-11",
   "margin_drop": 9.4
  },
@@ -37,8 +37,16 @@
    "hit": true,
    "margin_month": "2026-09",
    "margin_drop": 1.5
+  },
+  {
+   "week_end": "2026-12-25",
+   "ndx_pct": 0.64,
+   "sox_pct": -4.43,
+   "hit": true,
+   "margin_month": "2026-11",
+   "margin_drop": 9.4
   }
  ],
  "danger": false,
- "updated": "2026-12-27T14:19:43.230341+00:00"
+ "updated": "2026-12-27T14:23:36.117986+00:00"
 }
