@@ -1,6 +1,8 @@
 name: 検証（手動のみ）
 on:
   workflow_dispatch:
+permissions:
+  contents: write
 jobs:
   bt:
     runs-on: ubuntu-latest
@@ -10,10 +12,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install -q pandas numpy
-      - uses: actions/cache/restore@v4
-        with:
-          path: prices
-          key: prices-none
-          restore-keys: prices-
-      - run: cd scripts && python backtest_mstate.py stocks
+      - run: pip install -q pandas numpy yfinance openpyxl requests
+      - run: cd scripts && python art_check.py
+      - run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add out/art_check.json
+          git commit -m "記事の検証 $(date -u +%FT%H:%M)" || exit 0
+          git pull --rebase && git push
