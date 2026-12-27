@@ -157,7 +157,7 @@ def part_c(ndx, sox):
         ups = month_up_events(df)
         rows = []
         for y in range(df.index[0].year + 2, 2027):
-            cy = df[str(y)]
+            cy = df.loc[str(y)] if str(y) in df.index.year.astype(str) else df.iloc[0:0]
             if len(cy) < 200:
                 continue
             st, _ = mstate_at(mb, pd.Timestamp(f'{y - 1}-12-31'))
@@ -256,7 +256,12 @@ def part_d(name, df, start='1990-01-01'):
     OUT.setdefault('D', {})[name] = res
 
 
-if __name__ == '__main__':
+if __name__ == '__main__' and len(sys.argv) > 1 and sys.argv[1] == 'c':
+    OUT = json.load(open('../out/art_check.json'))
+    part_c(get('^NDX'), get('^SOX'))
+    json.dump(OUT, open('../out/art_check.json', 'w'), ensure_ascii=False, indent=1, default=str)
+    print(json.dumps(OUT['C'], ensure_ascii=False, indent=1, default=str))
+elif __name__ == '__main__':
     ndx = get('^NDX'); sox = get('^SOX'); nk = get('^N225')
     for f in (lambda: part_a(ndx, sox), lambda: part_b(nk), lambda: part_c(ndx, sox)):
         try:
