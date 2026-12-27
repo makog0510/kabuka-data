@@ -13,7 +13,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -q pandas numpy yfinance openpyxl requests
-      - run: cd scripts && python art_check.py c
+      - run: cd scripts && python art_check.py
       - run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"

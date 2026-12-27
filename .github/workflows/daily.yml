@@ -23,7 +23,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: 部品を入れる
-        run: pip install -q yfinance pandas lxml requests
+        run: pip install -q yfinance pandas lxml requests openpyxl
       - name: 前回の株価を戻す
         uses: actions/cache/restore@v4
         with:
@@ -39,6 +39,8 @@ jobs:
           key: prices-${{ github.run_id }}
       - name: N波動と割合を計算する
         run: cd scripts && python stocks_nwave.py ../out/members.json ../out && python to_board.py ../out && cd ..
+      - name: 信用残とSOXの見張り
+        run: cd scripts && python margin_watch.py ../out/margin_watch.json
       - name: 結果を記録する
         run: |
           git config user.name "kabuka-bot"
