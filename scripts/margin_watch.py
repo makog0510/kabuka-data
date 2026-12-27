@@ -44,7 +44,9 @@ def main(out):
     w['sr'] = w.s.pct_change() * 100
     last_day = min(nlast, slast)
     # 終わった週だけ（金曜まで。最後の週は、最新の日が金曜か、その週の後に日付がある時だけ）
-    if last_day.weekday() < 4 and (w.index[-1] - last_day).days > 0:
+    fri = w.index[-1]
+    now = pd.Timestamp.utcnow().tz_localize(None)
+    if not (last_day >= fri or now >= fri + pd.Timedelta(days=1)):
         w = w.iloc[:-1]
     rows = []
     for d, r in w.tail(30).iterrows():
