@@ -102,7 +102,10 @@ def summ(rows):
             '1回あたり%': round(float(a.mean()), 2)}
 
 
-if __name__ == '__main__':
+import sys
+if __name__ == '__main__' and len(sys.argv) > 1:
+    pass
+elif __name__ == '__main__':
     res = {'週足': {}, '日足': {}, '指数別': {}, '月足×週足': {}, '今': {}}
     allw = {s: [] for s in ORDER}; alld = {s: [] for s in ORDER}
     mw = {}
@@ -139,3 +142,18 @@ if __name__ == '__main__':
     res['月足×週足'] = {k: summ(v) for k, v in mw.items()}
     json.dump(res, open('../out/sell_check.json', 'w'), ensure_ascii=False, indent=1)
     print(json.dumps({k: res[k] for k in ('週足', '日足', '月足×週足', '今')}, ensure_ascii=False, indent=1))
+
+
+def lehman():
+    df = get('^GSPC'); mb = bars(df, 'ME')
+    out = {}
+    for m in mb.index[(mb.index >= '2007-06-01') & (mb.index <= '2010-01-31')]:
+        sub = mb[mb.index <= m]
+        r = trend(sub, close_back=True)
+        out[str(m.date())] = [classify(mb, m), r['trend'], r.get('n_done'), r.get('line'), [(str(sub.index[e['i']].date()), e['to'], round(e['line'], 1)) for e in r['events'][-2:]]]
+    json.dump(out, open('../out/sell_lehman.json', 'w'), ensure_ascii=False, indent=1)
+    print(json.dumps(out, ensure_ascii=False, indent=1))
+
+
+if __name__ == '__main__' and len(sys.argv) > 1:
+    lehman()
