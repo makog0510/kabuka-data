@@ -65,7 +65,7 @@ def classify(mb, upto):
     sub = mb[mb.index <= upto]
     if len(sub) < 13:
         return None
-    r = trend(sub, close_back=True)
+    r = trend(sub, close_back=False)   # 記事の分け方（月末の終値の戻しは使わない。リーマン時の日付が記事と一致）
     if r['trend'] == '下落':
         return '下落のN波動中' if r.get('n_done') else '上昇トレンド終了'
     if r['trend'] == '上昇':
