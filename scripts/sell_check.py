@@ -147,6 +147,12 @@ elif __name__ == '__main__':
 def lehman():
     df = get('^GSPC'); mb = bars(df, 'ME')
     out = {}
+    sub = mb[mb.index <= '2010-06-30']
+    for cb in (True, False):
+        r = trend(sub, close_back=cb)
+        out['swings_cb' + str(cb)] = [(s[0], round(float(s[1]), 1), str(sub.index[s[2]].date())) for s in r['swings'] if sub.index[s[2]] >= pd.Timestamp('2007-01-01')]
+        out['events_cb' + str(cb)] = [(str(sub.index[e['i']].date()), e['to'], round(e['line'], 1)) for e in r['events'] if sub.index[e['i']] >= pd.Timestamp('2007-01-01')]
+        out['ndone_cb' + str(cb)] = [r.get('n_done'), r.get('n_start'), r.get('waves')]
     for m in mb.index[(mb.index >= '2007-06-01') & (mb.index <= '2010-01-31')]:
         sub = mb[mb.index <= m]
         r = trend(sub, close_back=True)
