@@ -224,503 +224,503 @@ nk,9502,中部電,電力・ガス,中くらい,2.1,上昇,2026-12-29,2688.5,-0.3
 nk,9503,関西電,電力・ガス,中くらい,2.1,上昇,2026-12-29,2805.0,-0.67,2710.44,2723.48,2551.43,False,True,2824.0,2826.5,-9.04,False,False,False,,,,False
 nk,9531,東ガス,電力・ガス,中くらい,2.1,上昇,2026-12-29,7140.0,-0.32,7026.52,6553.11,6539.74,True,False,7552.0,7552.0,-8.41,False,False,False,,,,True
 nk,9532,大ガス,電力・ガス,中くらい,2.1,上昇,2026-12-29,6189.0,-0.11,6058.2,5898.04,5801.62,True,False,6364.0,6364.0,-6.26,False,False,False,,,,True
-sp,MMM,3M,資本財,中くらい,5.88,上昇,2026-12-28,189.33,1.25,186.8,176.82,165.7,True,True,196.9,196.9,-12.48,True,False,False,,,,True
-sp,AOS,A. O. Smith,資本財,中くらい,5.88,上昇,2026-12-28,61.66,0.03,63.76,61.39,61.32,False,False,68.25,68.25,-0.55,False,False,False,,,,False
-sp,ABT,Abbott Laboratories,ヘルスケア,強い,9.21,下落,2026-12-28,107.52,-0.47,105.27,104.34,100.58,True,False,117.07,117.07,-6.45,False,False,False,,,,True
-sp,ABBV,AbbVie,ヘルスケア,強い,9.21,上昇,2026-12-28,293.21,0.2,289.12,281.99,249.78,True,True,302.98,302.98,-14.81,False,False,True,2026-07-28,263.2,,False
-sp,ACN,Accenture,情報技術,弱い,-5.85,下落,2026-12-28,227.42,0.74,233.07,225.0,192.21,False,True,271.76,271.76,-15.48,False,False,True,2026-11-02,260.94,,False
-sp,ADBE,Adobe Inc.,情報技術,弱い,-5.85,下落,2026-12-28,207.25,-0.98,213.91,234.25,240.13,False,False,272.1,272.1,15.86,False,False,False,,,,False
-sp,AMD,Advanced Micro Devices,情報技術,弱い,-5.85,下落,2026-12-28,484.13,0.63,450.32,520.06,459.51,False,True,658.52,658.52,-5.09,False,False,False,,,,False
-sp,AFL,Aflac,金融,中くらい,2.01,上昇,2026-12-28,116.89,0.51,120.2,119.65,117.87,False,True,131.19,131.19,0.84,False,False,False,,,,False
-sp,A,Agilent Technologies,ヘルスケア,強い,9.21,上昇,2026-12-28,184.84,-0.28,181.3,174.18,146.14,True,True,188.99,188.99,-20.94,False,False,True,2026-08-19,155.41,,False
-sp,APD,Air Products,素材,弱い,-0.66,上昇,2026-12-28,296.69,0.18,302.85,298.65,296.08,False,True,325.29,325.29,-0.21,False,False,False,,,,False
-sp,ABNB,Airbnb,一般消費財,中くらい,6.7,上昇,2026-12-28,182.44,-1.18,181.89,173.73,156.93,True,True,197.87,197.87,-13.98,False,False,True,2026-04-20,143.59,,False
-sp,AKAM,Akamai Technologies,情報技術,弱い,-5.85,上昇,2026-12-28,117.29,-1.1,105.66,100.41,112.4,False,True,121.44,121.44,-4.17,False,False,False,,,,False
-sp,ALB,Albemarle Corporation,素材,弱い,-0.66,下落,2026-12-28,82.61,-0.12,81.66,94.14,132.91,False,False,107.59,107.59,60.89,False,False,False,,,,False
-sp,ALGN,Align Technology,ヘルスケア,強い,9.21,下落,2026-12-28,145.93,-0.88,152.19,152.34,164.73,False,False,177.04,177.04,12.88,False,False,False,,,,False
-sp,ALLE,Allegion,資本財,中くらい,5.88,上昇,2026-12-28,182.16,-0.33,186.01,173.71,155.06,False,True,195.51,195.51,-14.87,False,False,True,2026-10-23,178.98,,False
-sp,LNT,Alliant Energy,公益,強い,12.34,上昇,2026-12-28,71.22,-0.13,71.53,69.37,71.11,False,False,75.12,75.12,-0.16,False,False,False,,,,False
-sp,ALL,Allstate,金融,中くらい,2.01,上昇,2026-12-28,263.74,-0.2,261.5,252.01,239.65,True,True,281.11,281.11,-9.13,False,False,False,,,,True
-sp,GOOGL,Alphabet Inc. (Class A),通信サービス,強い,10.21,下落,2026-12-28,290.16,-0.94,281.77,309.77,333.83,False,False,359.4,359.4,15.05,False,False,False,,,,False
-sp,GOOG,Alphabet Inc. (Class C),通信サービス,強い,10.21,下落,2026-12-28,285.76,-1.19,278.23,306.55,331.24,False,False,355.25,355.25,15.92,False,False,False,,,,False
-sp,MO,Altria,生活必需品,中くらい,8.41,上昇,2026-12-28,77.56,0.18,76.49,74.08,71.07,True,True,80.31,80.31,-8.37,False,False,True,2026-10-22,76.07,,False
-sp,AMZN,Amazon,一般消費財,中くらい,6.7,上昇,2026-12-28,274.04,-0.06,258.67,256.38,251.21,True,True,275.6,275.6,-8.33,False,False,False,,,,True
-sp,AMCR,Amcor,素材,弱い,-0.66,下落,2026-12-28,41.24,-0.36,42.92,43.48,42.52,False,False,49.71,49.71,3.1,False,False,False,,,,False
-sp,AEE,Ameren,公益,強い,12.34,上昇,2026-12-28,109.47,-0.24,110.39,107.59,109.12,False,False,115.93,115.93,-0.32,False,False,False,,,,False
-sp,AEP,American Electric Power,公益,強い,12.34,下落,2026-12-28,126.9,0.13,125.94,125.11,128.34,False,False,132.17,132.17,1.13,False,False,False,,,,False
-sp,AXP,American Express,金融,中くらい,2.01,下落,2026-12-28,306.86,0.07,305.87,311.84,320.69,False,False,343.89,343.89,4.51,False,False,False,,,,False
-sp,AIG,American International Group,金融,中くらい,2.01,上昇,2026-12-28,77.83,0.52,77.95,78.31,77.27,False,False,83.91,83.91,-0.72,False,False,False,,,,False
-sp,AMT,American Tower,不動産,強い,9.31,上昇,2026-12-28,204.34,0.02,190.36,183.14,178.79,True,True,204.29,205.38,-12.5,False,False,True,2026-12-24,204.29,,False
-sp,AWK,American Water Works,公益,強い,12.34,上昇,2026-12-28,153.73,-0.04,154.04,143.69,136.51,False,True,160.49,160.49,-11.2,False,False,True,2026-11-04,149.63,,False
-sp,AMP,Ameriprise Financial,金融,中くらい,2.01,下落,2026-12-28,482.46,-0.52,484.54,499.46,493.43,False,True,539.78,539.78,2.27,False,False,False,,,,False
-sp,AME,Ametek,資本財,中くらい,5.88,下落,2026-12-28,242.33,0.36,234.82,240.42,235.7,False,True,255.41,255.41,-2.74,False,False,False,,,,False
-sp,AMGN,Amgen,ヘルスケア,強い,9.21,上昇,2026-12-28,474.83,-0.34,471.37,443.31,395.04,True,True,488.53,488.53,-16.8,False,False,True,2026-07-02,374.15,,False
-sp,APH,Amphenol,情報技術,弱い,-5.85,上昇,2026-12-28,79.0,0.68,76.75,79.4,76.38,False,True,89.93,89.93,-3.32,False,False,False,,,,False
-sp,ADI,Analog Devices,情報技術,弱い,-5.85,下落,2026-12-28,362.43,0.87,348.9,380.49,379.58,False,True,433.72,433.72,4.73,False,False,False,,,,False
-sp,AON,Aon plc,金融,中くらい,2.01,上昇,2026-12-28,330.26,0.44,330.05,311.74,325.84,False,True,351.34,351.34,-1.34,False,False,False,,,,False
-sp,APA,APA Corporation,エネルギー,弱い,-0.24,上昇,2026-12-28,42.4,1.17,43.17,45.29,40.82,False,True,52.96,52.96,-3.72,False,False,False,,,,False
-sp,APO,Apollo Global Management,金融,中くらい,2.01,上昇,2026-12-28,118.01,1.11,116.49,117.85,122.23,False,True,127.49,127.49,3.58,False,False,False,,,,False
-sp,AAPL,Apple Inc.,情報技術,弱い,-5.85,上昇,2026-12-28,343.76,-0.55,344.53,342.58,312.75,False,True,360.83,360.83,-9.02,False,False,True,2026-05-06,287.51,,False
-sp,AMAT,Applied Materials,情報技術,弱い,-5.85,上昇,2026-12-28,303.99,2.17,316.41,391.28,442.69,False,False,547.25,547.25,45.63,True,False,False,,,,False
-sp,APP,AppLovin,通信サービス,強い,10.21,下落,2026-12-28,499.06,-1.3,432.99,350.18,404.38,False,True,509.68,509.68,-18.97,False,False,False,,,,False
-sp,APTV,Aptiv,一般消費財,中くらい,6.7,下落,2026-12-28,37.73,0.4,36.88,40.88,51.93,False,False,46.08,46.08,37.63,False,False,False,,,,False
-sp,ACGL,Arch Capital Group,金融,中くらい,2.01,上昇,2026-12-28,103.71,0.38,104.19,101.99,98.57,False,True,113.63,113.63,-4.95,False,False,True,2026-11-02,109.31,,False
-sp,ADM,Archer Daniels Midland,生活必需品,中くらい,8.41,上昇,2026-12-28,62.74,1.37,64.09,73.68,76.21,False,False,84.28,84.28,21.47,False,False,False,,,,False
-sp,ARES,Ares Management,金融,中くらい,2.01,上昇,2026-12-28,131.13,-0.89,131.33,126.47,124.65,False,True,141.91,141.91,-4.94,False,False,False,,,,False
-sp,ANET,Arista Networks,情報技術,弱い,-5.85,上昇,2026-12-28,234.69,0.06,198.89,194.73,176.33,True,True,236.23,236.23,-24.87,False,False,True,2026-12-24,234.54,,False
-sp,AJG,Arthur J. Gallagher & Co.,金融,中くらい,2.01,上昇,2026-12-28,287.76,0.38,283.25,263.89,242.28,True,True,297.22,297.22,-15.8,False,False,True,2026-11-04,288.38,,False
-sp,AIZ,Assurant,金融,中くらい,2.01,上昇,2026-12-28,305.68,0.09,310.13,294.86,270.51,False,True,330.0,330.0,-11.51,False,False,True,2026-05-11,244.14,,False
-sp,T,AT&T,通信サービス,強い,10.21,上昇,2026-12-28,24.48,0.16,23.03,23.2,24.18,False,False,24.97,24.97,-1.23,False,False,False,,,,False
-sp,ATO,Atmos Energy,公益,強い,12.34,上昇,2026-12-28,166.8,-0.09,168.17,166.76,173.12,False,False,181.51,181.51,3.79,False,False,False,,,,False
-sp,ADSK,Autodesk,情報技術,弱い,-5.85,上昇,2026-12-28,216.89,-0.81,233.33,236.16,233.08,False,False,279.24,279.24,7.46,False,False,False,,,,False
-sp,ADP,Automatic Data Processing,資本財,中くらい,5.88,上昇,2026-12-28,319.25,0.52,312.94,293.9,256.05,True,True,327.22,327.22,-19.8,False,False,True,2026-08-24,283.01,,False
-sp,AZO,AutoZone,一般消費財,中くらい,6.7,下落,2026-12-28,3055.01,-0.0,3128.97,3074.78,3158.4,False,False,3426.13,3426.13,3.38,False,False,False,,,,False
-sp,AVY,Avery Dennison,素材,弱い,-0.66,上昇,2026-12-28,175.74,-0.17,180.94,178.55,170.95,False,False,195.34,195.34,-2.73,False,False,True,2026-11-02,187.01,,False
-sp,AXON,Axon Enterprise,資本財,中くらい,5.88,下落,2026-12-28,432.0,-1.94,383.89,396.13,450.38,False,False,458.67,458.67,4.25,False,False,False,,,,False
-sp,BKR,Baker Hughes,エネルギー,弱い,-0.24,下落,2026-12-28,48.69,-0.27,47.21,51.88,58.04,False,False,59.09,59.09,19.21,False,False,False,,,,False
-sp,BALL,Ball Corporation,素材,弱い,-0.66,上昇,2026-12-28,65.3,0.8,64.82,62.91,61.4,True,False,69.58,69.58,-5.97,False,False,False,,,,True
-sp,BAC,Bank of America,金融,中くらい,2.01,下落,2026-12-28,47.23,-0.46,46.9,50.97,54.17,False,False,54.93,54.93,14.69,False,False,False,,,,False
-sp,BAX,Baxter International,ヘルスケア,強い,9.21,上昇,2026-12-28,26.3,-0.49,26.11,25.11,22.5,True,True,27.59,27.59,-14.44,False,False,True,2026-07-28,24.37,,False
-sp,BDX,Becton Dickinson,ヘルスケア,強い,9.21,上昇,2026-12-28,213.05,0.3,212.62,200.04,174.46,True,True,222.78,222.78,-18.11,False,False,True,2026-10-15,193.76,,False
-sp,BRK.B,Berkshire Hathaway,金融,中くらい,2.01,上昇,2026-12-28,589.19,0.23,574.01,548.45,511.88,True,True,596.92,596.92,-13.12,False,False,True,2026-10-20,539.82,,False
-sp,BBY,Best Buy,一般消費財,中くらい,6.7,上昇,2026-12-28,94.98,2.51,98.24,95.79,81.78,False,True,107.54,107.54,-13.9,True,False,True,2026-07-28,89.47,,False
-sp,BIIB,Biogen,ヘルスケア,強い,9.21,上昇,2026-12-28,303.62,-0.27,287.22,253.19,218.58,True,True,310.84,310.84,-28.01,False,False,True,2025-11-12,161.48,,False
-sp,BLK,BlackRock,金融,中くらい,2.01,上昇,2026-12-28,1141.53,-0.04,1126.15,1122.03,1078.48,True,True,1242.12,1242.12,-5.52,False,False,False,,,,True
-sp,BX,Blackstone Inc.,金融,中くらい,2.01,下落,2026-12-28,115.25,-0.36,116.4,117.06,121.66,False,False,127.67,127.67,5.56,False,False,False,,,,False
-sp,XYZ,"Block, Inc.",金融,中くらい,2.01,上昇,2026-12-28,74.79,0.59,75.21,77.16,74.69,False,True,89.39,89.39,-0.13,False,False,False,,,,False
-sp,BE,Bloom Energy,資本財,中くらい,5.88,下落,2026-12-28,214.14,0.81,193.54,222.31,228.79,False,True,300.8,300.8,6.84,False,False,False,,,,False
-sp,BNY,BNY Mellon,金融,中くらい,2.01,下落,2026-12-28,142.05,0.01,142.98,146.4,144.46,False,True,155.05,155.05,1.69,False,False,False,,,,False
-sp,BA,Boeing,資本財,中くらい,5.88,下落,2026-12-28,161.74,-0.3,162.05,177.47,203.26,False,False,196.93,196.93,25.67,False,False,False,,,,False
-sp,BKNG,Booking Holdings,一般消費財,中くらい,6.7,下落,2026-12-28,151.58,-0.93,150.19,157.06,171.37,False,False,174.3,174.3,13.06,False,False,False,,,,False
-sp,BSX,Boston Scientific,ヘルスケア,強い,9.21,下落,2026-12-28,47.04,-0.02,44.75,44.16,49.59,False,False,47.14,47.21,5.43,False,False,False,,,,False
-sp,BMY,Bristol Myers Squibb,ヘルスケア,強い,9.21,下落,2026-12-28,56.93,0.71,59.22,60.77,60.24,False,False,65.54,65.54,5.81,False,False,False,,,,False
-sp,AVGO,Broadcom,情報技術,弱い,-5.85,下落,2026-12-28,404.12,1.44,345.67,344.47,369.72,False,True,403.0,404.65,-8.51,False,False,False,,,,False
-sp,BR,Broadridge Financial Solutions,資本財,中くらい,5.88,上昇,2026-12-28,197.42,-0.44,189.57,179.69,165.94,True,True,199.9,199.9,-15.95,False,False,True,2026-11-04,189.29,,False
-sp,BRO,Brown & Brown,金融,中くらい,2.01,上昇,2026-12-28,74.33,0.18,74.29,69.59,66.87,True,True,78.88,78.88,-10.03,False,False,False,,,,True
-sp,BF.B,Brown–Forman,生活必需品,中くらい,8.41,上昇,2026-12-28,27.51,-0.86,28.61,28.22,27.3,False,True,31.64,31.64,-0.78,False,False,False,,,,False
-sp,BG,Bunge Global,生活必需品,中くらい,8.41,下落,2026-12-28,89.09,1.46,88.92,99.64,112.19,False,False,110.0,110.0,25.93,False,False,False,,,,False
-sp,BXP,"BXP, Inc.",不動産,強い,9.31,下落,2026-12-28,64.28,0.67,62.86,62.35,62.47,False,True,67.02,67.02,-2.81,False,False,False,,,,False
-sp,CHRW,C.H. Robinson,資本財,中くらい,5.88,下落,2026-12-28,147.44,0.07,143.65,141.89,160.77,False,False,158.35,158.35,9.04,False,False,False,,,,False
-sp,CDNS,Cadence Design Systems,情報技術,弱い,-5.85,下落,2026-12-28,278.42,-0.43,300.45,315.11,329.32,False,True,361.91,361.91,18.28,False,False,False,,,,False
-sp,CPT,Camden Property Trust,不動産,強い,9.31,下落,2026-12-28,101.97,0.21,98.16,98.97,104.2,False,False,106.61,106.61,2.18,False,False,False,,,,False
-sp,COF,Capital One,金融,中くらい,2.01,下落,2026-12-28,171.33,-0.32,174.83,191.31,195.91,False,False,215.15,215.15,14.35,False,False,False,,,,False
-sp,CAH,Cardinal Health,ヘルスケア,強い,9.21,上昇,2026-12-28,279.77,0.33,271.65,255.34,232.45,True,True,286.29,286.29,-16.92,False,False,True,2026-06-24,233.01,,False
-sp,CCL,Carnival Corporation,一般消費財,中くらい,6.7,上昇,2026-12-28,29.92,-1.93,29.18,27.3,26.93,True,False,31.77,31.77,-9.98,False,False,False,,,,True
-sp,CARR,Carrier Global,資本財,中くらい,5.88,下落,2026-12-28,50.64,-0.67,51.99,53.95,60.14,False,False,57.99,57.99,18.75,False,False,False,,,,False
-sp,CVNA,Carvana,一般消費財,中くらい,6.7,下落,2026-12-28,79.92,-0.91,74.76,68.62,68.89,False,True,82.1,82.1,-13.8,False,False,False,,,,False
-sp,CASY,Casey's,生活必需品,中くらい,8.41,上昇,2026-12-28,775.77,-1.02,733.09,680.72,754.69,False,True,797.55,797.55,-2.72,False,False,False,,,,False
-sp,CAT,Caterpillar Inc.,資本財,中くらい,5.88,上昇,2026-12-28,586.31,-0.42,562.4,667.72,782.99,False,False,876.95,876.95,33.54,False,False,False,,,,False
-sp,CBOE,Cboe Global Markets,金融,中くらい,2.01,上昇,2026-12-28,375.5,0.57,368.64,330.16,308.95,True,True,391.37,391.37,-17.72,False,False,True,2026-11-02,349.22,,False
-sp,CBRE,CBRE Group,不動産,強い,9.31,下落,2026-12-28,139.98,0.13,135.38,133.78,137.84,False,False,144.5,144.5,-1.53,False,False,False,,,,False
-sp,CDW,CDW Corporation,情報技術,弱い,-5.85,上昇,2026-12-28,188.68,0.33,177.15,160.64,141.99,True,True,191.35,191.35,-24.74,False,False,True,2026-10-21,158.28,,False
-sp,COR,Cencora,ヘルスケア,強い,9.21,上昇,2026-12-28,365.36,0.57,354.01,337.41,315.72,True,False,365.51,367.04,-13.59,False,False,True,2026-11-04,354.0,,False
-sp,CNC,Centene Corporation,ヘルスケア,強い,9.21,上昇,2026-12-28,64.35,0.0,63.28,66.07,59.92,False,True,78.08,78.08,-6.88,False,False,False,,,,False
-sp,CNP,CenterPoint Energy,公益,強い,12.34,下落,2026-12-28,40.8,-0.1,40.42,39.83,41.4,False,False,42.76,42.76,1.47,False,False,False,,,,False
-sp,CF,CF Industries,素材,弱い,-0.66,上昇,2026-12-28,111.56,0.76,113.96,117.93,119.82,False,True,126.29,126.29,7.4,False,False,False,,,,False
-sp,CRL,Charles River Laboratories,ヘルスケア,強い,9.21,上昇,2026-12-28,361.4,0.31,342.31,324.25,251.6,True,True,379.63,379.63,-30.38,False,False,True,2026-07-28,240.43,,False
-sp,SCHW,Charles Schwab Corporation,金融,中くらい,2.01,上昇,2026-12-28,95.2,-0.36,92.6,94.6,96.36,False,False,98.78,98.78,1.22,False,False,False,,,,False
-sp,CHTR,Charter Communications,通信サービス,強い,10.21,上昇,2026-12-28,185.51,0.56,163.69,133.56,151.73,False,False,186.62,186.62,-18.21,False,False,False,,,,False
-sp,LNG,Cheniere Energy,エネルギー,弱い,-0.24,上昇,2026-12-28,314.16,-0.14,311.8,294.6,272.79,True,True,330.73,330.73,-13.17,False,False,True,2026-08-20,279.17,,False
-sp,CVX,Chevron Corporation,エネルギー,弱い,-0.24,上昇,2026-12-28,213.21,1.66,207.22,212.74,199.15,False,True,236.48,236.48,-6.59,False,False,False,,,,False
-sp,CMG,Chipotle Mexican Grill,一般消費財,中くらい,6.7,上昇,2026-12-28,36.84,-0.89,37.43,34.16,33.82,False,True,41.03,41.03,-8.2,False,False,True,2026-12-01,38.34,,False
-sp,CB,Chubb Limited,金融,中くらい,2.01,上昇,2026-12-28,363.79,0.22,366.79,356.79,343.0,False,True,384.26,384.26,-5.72,False,False,True,2026-11-04,374.17,,False
-sp,CHD,Church & Dwight,生活必需品,中くらい,8.41,上昇,2026-12-28,108.43,-2.09,111.35,105.58,100.17,False,True,115.5,115.5,-7.62,False,False,True,2026-11-04,112.03,,False
-sp,CIEN,Ciena,情報技術,弱い,-5.85,下落,2026-12-28,266.31,-0.39,267.52,314.23,400.28,False,False,454.73,454.73,50.31,False,False,False,,,,False
-sp,CI,Cigna,ヘルスケア,強い,9.21,下落,2026-12-28,265.45,0.28,264.68,280.39,280.82,False,False,318.05,318.05,5.79,False,False,False,,,,False
-sp,CINF,Cincinnati Financial,金融,中くらい,2.01,上昇,2026-12-28,181.18,0.35,183.18,177.17,172.29,False,True,195.72,195.72,-4.91,False,False,True,2026-11-04,190.48,,False
-sp,CTAS,Cintas,資本財,中くらい,5.88,上昇,2026-12-28,229.5,0.52,223.37,214.92,195.63,True,True,233.46,233.46,-14.76,False,False,True,2026-10-21,220.15,,False
-sp,CSCO,Cisco,情報技術,弱い,-5.85,上昇,2026-12-28,132.2,-0.77,113.87,109.08,106.92,True,True,133.97,133.97,-19.12,False,False,True,2026-12-24,133.23,,False
-sp,C,Citigroup,金融,中くらい,2.01,下落,2026-12-28,112.05,-0.15,112.27,121.63,126.88,False,True,133.5,133.5,13.23,False,False,False,,,,False
-sp,CFG,Citizens Financial Group,金融,中くらい,2.01,下落,2026-12-28,55.81,-0.2,57.61,62.43,65.01,False,False,67.6,67.6,16.48,False,False,False,,,,False
-sp,CLX,Clorox,生活必需品,中くらい,8.41,上昇,2026-12-28,103.88,-1.85,109.29,96.5,97.7,False,False,115.67,115.67,-5.95,False,False,False,,,,False
-sp,CME,CME Group,金融,中くらい,2.01,上昇,2026-12-28,321.86,-0.03,315.68,297.75,282.62,True,True,324.49,324.49,-12.19,False,False,True,2026-12-02,323.63,,False
-sp,CMS,CMS Energy,公益,強い,12.34,下落,2026-12-28,70.99,0.06,70.25,68.23,71.75,False,False,72.35,72.35,1.07,False,False,False,,,,False
-sp,KO,Coca-Cola Company (The),生活必需品,中くらい,8.41,上昇,2026-12-28,94.86,0.84,94.96,92.74,85.8,False,True,100.56,100.56,-9.55,False,False,True,2026-01-27,73.55,,False
-sp,CTSH,Cognizant,情報技術,弱い,-5.85,下落,2026-12-28,61.06,0.69,61.52,62.12,56.98,False,False,73.92,73.92,-6.68,False,False,False,,,,False
-sp,COHR,Coherent Corp.,情報技術,弱い,-5.85,下落,2026-12-28,252.0,-2.1,246.21,254.4,296.83,False,True,341.76,341.76,17.79,False,False,False,,,,False
-sp,COIN,Coinbase,金融,中くらい,2.01,下落,2026-12-28,98.08,-3.58,99.48,143.33,163.12,False,False,200.35,200.35,66.31,False,False,False,,,,False
-sp,CL,Colgate-Palmolive,生活必需品,中くらい,8.41,上昇,2026-12-28,95.72,-0.61,97.24,93.63,90.74,False,True,101.81,101.81,-5.2,False,False,True,2026-11-04,98.76,,False
-sp,CMCSA,Comcast,通信サービス,強い,10.21,上昇,2026-12-28,27.53,0.62,25.98,23.94,25.1,False,False,27.69,27.69,-8.81,False,False,False,,,,False
-sp,FIX,Comfort Systems USA,資本財,中くらい,5.88,上昇,2026-12-28,1186.03,-0.44,1157.75,1337.82,1578.0,False,False,1835.04,1835.04,33.05,False,False,False,,,,False
-sp,COP,ConocoPhillips,エネルギー,弱い,-0.24,上昇,2026-12-28,137.63,1.02,133.87,136.24,126.65,False,True,154.28,154.28,-7.98,False,False,False,,,,False
-sp,ED,Consolidated Edison,公益,強い,12.34,上昇,2026-12-28,117.78,-0.26,117.9,113.34,110.87,False,True,122.75,122.75,-5.87,False,False,False,,,,False
-sp,STZ,Constellation Brands,生活必需品,中くらい,8.41,下落,2026-12-28,130.92,-2.22,139.87,132.8,138.7,False,False,149.47,149.47,5.94,False,False,False,,,,False
-sp,CEG,Constellation Energy,公益,強い,12.34,下落,2026-12-28,275.06,-1.99,253.1,262.48,272.34,False,False,309.8,309.8,-0.99,False,False,False,,,,False
-sp,COO,Cooper Companies (The),ヘルスケア,強い,9.21,下落,2026-12-28,58.55,-0.88,59.74,58.76,64.91,False,False,65.53,65.53,10.87,False,False,False,,,,False
-sp,CPRT,Copart,資本財,中くらい,5.88,下落,2026-12-28,33.96,-0.53,31.77,30.14,31.03,False,False,34.22,34.22,-8.63,False,False,False,,,,False
-sp,GLW,Corning Inc.,情報技術,弱い,-5.85,上昇,2026-12-28,107.07,-0.04,107.2,127.07,152.86,False,False,170.63,170.63,42.77,False,False,False,,,,False
-sp,CPAY,Corpay,金融,中くらい,2.01,上昇,2026-12-28,470.14,-0.15,455.07,427.11,379.45,True,True,479.53,479.53,-19.29,False,False,True,2026-05-29,361.8,,False
-sp,CSGP,CoStar Group,不動産,強い,9.31,上昇,2026-12-28,31.84,-1.0,32.17,30.82,32.54,False,False,35.63,35.63,2.21,False,False,False,,,,False
-sp,COST,Costco,生活必需品,中くらい,8.41,上昇,2026-12-28,1053.08,0.12,1066.21,1010.59,987.16,False,True,1123.67,1123.67,-6.26,False,False,False,,,,False
-sp,CRH,CRH plc,素材,弱い,-0.66,下落,2026-12-28,88.75,0.28,91.07,88.68,98.69,False,False,100.17,100.17,11.2,False,False,False,,,,False
-sp,CRWD,CrowdStrike,情報技術,弱い,-5.85,上昇,2026-12-28,259.28,-0.14,240.53,244.57,192.95,False,True,286.99,286.99,-25.58,False,False,True,2026-07-14,210.73,,False
-sp,CCI,Crown Castle,不動産,強い,9.31,下落,2026-12-28,91.83,-0.07,86.31,81.58,82.21,False,False,93.5,93.5,-10.47,False,False,False,,,,False
-sp,CSX,CSX Corporation,資本財,中くらい,5.88,上昇,2026-12-28,49.82,0.63,49.73,49.35,47.62,True,True,53.31,53.31,-4.42,False,False,False,,,,True
-sp,CMI,Cummins,資本財,中くらい,5.88,下落,2026-12-28,453.15,-0.74,435.27,482.92,576.42,False,False,548.42,548.42,27.2,False,False,False,,,,False
-sp,CVS,CVS Health,ヘルスケア,強い,9.21,上昇,2026-12-28,79.99,-0.55,81.07,86.16,89.77,False,True,95.26,95.26,12.23,False,False,False,,,,False
-sp,DHR,Danaher Corporation,ヘルスケア,強い,9.21,上昇,2026-12-28,239.1,-0.16,230.16,226.31,203.99,True,True,240.42,240.42,-14.68,False,False,True,2026-10-15,231.5,,False
-sp,DRI,Darden Restaurants,一般消費財,中くらい,6.7,上昇,2026-12-28,245.98,0.46,238.52,222.25,210.89,True,True,250.53,250.53,-14.27,False,False,True,2026-12-02,244.79,,False
-sp,DDOG,Datadog,情報技術,弱い,-5.85,下落,2026-12-28,194.53,-1.17,182.62,220.58,210.27,False,True,300.68,300.68,8.09,False,False,False,,,,False
-sp,DVA,DaVita,ヘルスケア,強い,9.21,上昇,2026-12-28,165.46,0.18,161.72,174.84,183.26,False,True,196.97,196.97,10.76,False,False,False,,,,False
-sp,DECK,Deckers Brands,一般消費財,中くらい,6.7,下落,2026-12-28,74.92,-1.9,78.2,81.11,93.56,False,False,91.7,91.7,24.89,False,False,False,,,,False
-sp,DE,Deere & Company,資本財,中くらい,5.88,上昇,2026-12-28,639.28,-0.31,637.65,656.06,618.19,False,True,698.91,698.91,-3.3,False,False,False,,,,False
-sp,DELL,Dell Technologies,情報技術,弱い,-5.85,上昇,2026-12-28,357.63,-3.27,334.77,429.51,372.88,False,True,595.06,595.06,4.26,False,False,False,,,,False
-sp,DAL,Delta Air Lines,資本財,中くらい,5.88,上昇,2026-12-28,83.58,-0.8,82.44,82.4,79.92,True,True,92.52,92.52,-4.38,False,False,False,,,,True
-sp,DVN,Devon Energy,エネルギー,弱い,-0.24,下落,2026-12-28,43.41,-0.41,42.33,45.98,46.12,False,False,52.28,52.28,6.25,False,False,False,,,,False
-sp,DXCM,Dexcom,ヘルスケア,強い,9.21,下落,2026-12-28,81.76,0.17,79.76,82.59,76.42,False,True,90.25,90.25,-6.53,False,False,False,,,,False
-sp,FANG,Diamondback Energy,エネルギー,弱い,-0.24,下落,2026-12-28,175.01,0.03,175.87,186.37,191.72,False,True,212.54,212.54,9.55,False,False,False,,,,False
-sp,DLR,Digital Realty,不動産,強い,9.31,上昇,2026-12-28,175.67,0.58,168.35,175.32,183.34,False,False,186.13,186.13,4.37,False,False,False,,,,False
-sp,DG,Dollar General,生活必需品,中くらい,8.41,上昇,2026-12-28,144.42,3.52,137.71,131.82,123.52,True,False,144.61,145.08,-14.47,False,False,True,2026-11-04,141.64,,False
-sp,DLTR,Dollar Tree,生活必需品,中くらい,8.41,上昇,2026-12-28,153.58,4.26,147.39,132.27,120.64,True,True,156.99,156.99,-21.45,True,False,False,,,,True
-sp,D,Dominion Energy,公益,強い,12.34,上昇,2026-12-28,67.18,0.3,66.7,65.07,65.69,False,True,71.09,71.09,-2.22,False,False,False,,,,False
-sp,DPZ,Domino's,一般消費財,中くらい,6.7,上昇,2026-12-28,380.4,0.47,362.34,330.02,333.74,False,False,379.45,383.97,-12.27,False,False,False,,,,False
-sp,DASH,DoorDash,一般消費財,中くらい,6.7,上昇,2026-12-28,175.22,-1.2,170.35,180.2,180.17,False,True,199.09,199.09,2.83,False,False,False,,,,False
-sp,DOV,Dover Corporation,資本財,中くらい,5.88,下落,2026-12-28,197.18,0.5,201.0,198.66,207.01,False,False,217.74,217.74,4.98,False,False,False,,,,False
-sp,DOW,Dow Inc.,素材,弱い,-0.66,下落,2026-12-28,26.64,2.23,27.57,29.43,32.31,False,False,34.85,34.85,21.27,False,False,False,,,,False
-sp,DHI,D. R. Horton,一般消費財,中くらい,6.7,下落,2026-12-28,131.21,-0.21,142.13,142.11,145.42,False,False,161.66,161.66,10.83,False,False,False,,,,False
-sp,DTE,DTE Energy,公益,強い,12.34,下落,2026-12-28,137.42,-0.27,136.14,132.46,140.05,False,False,141.3,141.3,1.91,False,False,False,,,,False
-sp,DUK,Duke Energy,公益,強い,12.34,上昇,2026-12-28,129.1,-0.03,128.95,123.93,125.11,False,False,133.12,133.12,-3.09,False,False,False,,,,False
-sp,DD,DuPont,資本財,中くらい,5.88,上昇,2026-12-28,153.48,1.06,153.62,142.54,140.68,False,True,162.6,162.6,-8.34,False,False,False,,,,False
-sp,ETN,Eaton Corporation,資本財,中くらい,5.88,下落,2026-12-28,336.07,0.24,330.29,373.46,392.35,False,False,452.0,452.0,16.75,False,False,False,,,,False
-sp,EBAY,eBay Inc.,一般消費財,中くらい,6.7,下落,2026-12-28,97.47,-1.09,106.01,112.28,108.29,False,True,127.74,127.74,11.1,False,False,False,,,,False
-sp,ECHO,EchoStar,通信サービス,強い,10.21,下落,2026-12-28,99.92,-2.89,94.52,94.06,103.08,False,False,105.03,105.03,3.16,False,False,False,,,,False
-sp,ECL,Ecolab,素材,弱い,-0.66,上昇,2026-12-28,306.3,-0.17,305.25,294.17,278.79,True,True,318.93,318.93,-8.98,False,False,True,2026-10-29,300.86,,False
-sp,EIX,Edison International,公益,強い,12.34,上昇,2026-12-28,64.98,0.22,63.33,59.08,66.8,False,False,65.29,65.29,2.8,False,False,False,,,,False
-sp,EW,Edwards Lifesciences,ヘルスケア,強い,9.21,上昇,2026-12-28,105.39,-0.69,105.68,96.47,89.81,False,True,108.94,108.94,-14.78,False,False,True,2026-11-04,99.37,,False
-sp,ELV,Elevance Health,ヘルスケア,強い,9.21,上昇,2026-12-28,390.14,0.67,380.62,404.45,384.89,False,True,450.69,450.69,-1.35,False,False,False,,,,False
-sp,EME,Emcor,資本財,中くらい,5.88,下落,2026-12-28,692.28,0.32,660.15,696.15,765.01,False,False,834.23,834.23,10.51,False,False,False,,,,False
-sp,EMR,Emerson Electric,資本財,中くらい,5.88,上昇,2026-12-28,164.77,0.23,160.73,160.43,149.67,True,True,172.29,172.29,-9.16,False,False,True,2026-08-03,154.85,,False
-sp,ETR,Entergy,公益,強い,12.34,下落,2026-12-28,106.5,-0.22,105.61,105.44,108.78,False,True,112.99,112.99,2.14,False,False,False,,,,False
-sp,EOG,EOG Resources,エネルギー,弱い,-0.24,上昇,2026-12-28,148.39,0.45,146.12,149.05,142.91,False,True,165.93,165.93,-3.69,False,False,False,,,,False
-sp,EQT,EQT Corporation,エネルギー,弱い,-0.24,下落,2026-12-28,46.99,-3.61,49.31,51.32,54.07,False,False,57.3,57.3,15.07,False,False,False,,,,False
-sp,EFX,Equifax,資本財,中くらい,5.88,下落,2026-12-28,174.32,0.67,175.74,169.92,172.89,False,False,197.0,197.0,-0.82,False,False,False,,,,False
-sp,EQIX,Equinix,不動産,強い,9.31,下落,2026-12-28,1077.65,0.44,1015.53,1017.77,1037.4,False,True,1079.13,1079.13,-3.73,False,False,False,,,,False
-sp,ERIE,Erie Indemnity,金融,中くらい,2.01,上昇,2026-12-28,254.71,0.26,266.33,253.28,243.59,False,False,294.07,294.07,-4.36,False,False,False,,,,False
-sp,ESS,Essex Property Trust,不動産,強い,9.31,上昇,2026-12-28,282.03,-0.02,274.17,272.4,273.4,False,True,286.47,286.47,-3.06,False,False,False,,,,False
-sp,EL,Estée Lauder Companies (The),生活必需品,中くらい,8.41,上昇,2026-12-28,102.3,-1.7,108.86,104.39,91.72,False,True,118.58,118.58,-10.34,False,False,True,2026-12-01,116.46,,False
-sp,EG,Everest Group,金融,中くらい,2.01,上昇,2026-12-28,405.71,0.61,408.82,396.91,369.41,False,True,437.77,437.77,-8.95,False,False,True,2026-07-17,382.57,,False
-sp,EVRG,Evergy,公益,強い,12.34,上昇,2026-12-28,84.5,-0.14,84.92,83.62,83.26,False,True,89.7,89.7,-1.47,False,False,False,,,,False
-sp,P,Everpure,情報技術,弱い,-5.85,上昇,2026-12-28,137.76,-2.08,115.17,119.43,93.86,False,True,157.57,157.57,-31.86,False,False,True,2026-08-10,97.98,,False
-sp,ES,Eversource Energy,公益,強い,12.34,上昇,2026-12-28,70.41,0.14,70.7,68.52,69.83,False,False,73.39,73.39,-0.82,False,False,False,,,,False
-sp,EXC,Exelon,公益,強い,12.34,下落,2026-12-28,44.16,0.25,44.81,43.87,45.34,False,False,47.09,47.09,2.67,False,False,False,,,,False
-sp,EXE,Expand Energy,エネルギー,弱い,-0.24,下落,2026-12-28,82.36,-4.39,83.92,87.24,92.58,False,False,94.92,94.92,12.41,False,False,False,,,,False
-sp,EXPE,Expedia Group,一般消費財,中くらい,6.7,上昇,2026-12-28,233.35,-1.07,243.25,263.46,261.52,False,True,326.4,326.4,12.07,False,False,False,,,,False
-sp,EXPD,Expeditors International,資本財,中くらい,5.88,上昇,2026-12-28,203.71,0.39,200.94,195.73,175.61,True,True,209.38,209.38,-13.8,False,False,True,2025-11-04,135.73,,False
-sp,EXR,Extra Space Storage,不動産,強い,9.31,上昇,2026-12-28,159.0,-0.08,158.08,148.18,144.99,True,True,163.74,163.74,-8.81,False,False,False,,,,True
-sp,XOM,ExxonMobil,エネルギー,弱い,-0.24,上昇,2026-12-28,161.4,0.77,158.0,165.64,157.73,False,True,188.5,188.5,-2.27,False,False,False,,,,False
-sp,FFIV,"F5, Inc.",情報技術,弱い,-5.85,上昇,2026-12-28,448.74,-0.3,389.69,401.24,380.33,False,True,483.3,483.3,-15.24,False,False,False,,,,False
-sp,FDS,FactSet,金融,中くらい,2.01,上昇,2026-12-28,312.78,0.75,314.81,305.67,268.01,False,True,348.0,348.0,-14.31,False,False,True,2026-08-24,305.31,,False
-sp,FICO,Fair Isaac,情報技術,弱い,-5.85,下落,2026-12-28,640.4,0.82,656.34,729.75,980.44,False,False,828.95,828.95,53.1,False,False,False,,,,False
-sp,FAST,Fastenal,資本財,中くらい,5.88,上昇,2026-12-28,52.52,0.17,52.41,51.91,48.66,True,True,56.27,56.27,-7.35,False,False,True,2026-08-04,49.71,,False
-sp,FRT,Federal Realty Investment Trust,不動産,強い,9.31,上昇,2026-12-28,110.93,0.48,110.93,110.2,114.29,False,True,115.99,115.99,3.03,False,False,False,,,,False
-sp,FDX,FedEx,資本財,中くらい,5.88,下落,2026-12-28,315.96,1.43,307.99,304.64,309.92,False,True,332.0,332.0,-1.91,True,False,False,,,,False
-sp,FERG,Ferguson Enterprises,資本財,中くらい,5.88,上昇,2026-12-28,243.02,0.47,248.71,236.91,236.87,False,False,267.17,267.17,-2.53,False,False,False,,,,False
-sp,FIS,Fidelity National Information Services,金融,中くらい,2.01,下落,2026-12-28,25.16,0.6,25.29,31.09,38.72,False,False,40.79,40.79,53.89,False,False,False,,,,False
-sp,FITB,Fifth Third Bancorp,金融,中くらい,2.01,下落,2026-12-28,47.21,-0.13,48.43,51.12,51.91,False,False,56.39,56.39,9.95,False,False,False,,,,False
-sp,FSLR,First Solar,情報技術,弱い,-5.85,下落,2026-12-28,149.97,0.13,147.51,169.41,203.15,False,False,214.87,214.87,35.46,False,False,False,,,,False
-sp,FE,FirstEnergy,公益,強い,12.34,下落,2026-12-28,45.94,0.31,46.06,45.76,47.05,False,False,48.01,48.01,2.41,False,False,False,,,,False
-sp,FISV,Fiserv,金融,中くらい,2.01,上昇,2026-12-28,51.03,0.75,52.87,51.78,53.46,False,False,65.27,65.27,4.76,False,False,False,,,,False
-sp,FLEX,Flex Ltd.,情報技術,弱い,-5.85,上昇,2026-12-28,85.35,0.05,76.54,89.72,105.55,False,True,121.84,121.84,23.67,False,False,False,,,,False
-sp,F,Ford Motor Company,一般消費財,中くらい,6.7,下落,2026-12-28,12.55,-1.57,11.92,12.21,13.04,False,False,12.86,12.86,3.91,False,False,False,,,,False
-sp,FTNT,Fortinet,情報技術,弱い,-5.85,上昇,2026-12-28,202.79,0.32,167.84,164.02,142.39,True,True,204.5,204.5,-29.78,False,False,True,2026-12-24,202.14,,False
-sp,FTV,Fortive,資本財,中くらい,5.88,上昇,2026-12-28,65.04,-0.02,65.36,61.96,60.48,False,True,68.94,68.94,-7.01,False,False,True,2026-11-04,68.34,,False
-sp,FOXA,Fox Corporation (Class A),通信サービス,強い,10.21,上昇,2026-12-28,73.84,-0.39,68.97,66.29,63.18,True,True,74.21,74.41,-14.43,False,False,True,2026-12-24,74.13,,False
-sp,FOX,Fox Corporation (Class B),通信サービス,強い,10.21,上昇,2026-12-28,65.86,-0.47,61.71,59.24,56.6,True,True,66.23,66.4,-14.07,False,False,True,2026-12-24,66.17,,False
-sp,BEN,Franklin Resources,金融,中くらい,2.01,下落,2026-12-28,31.45,0.19,32.59,32.74,31.55,False,True,36.79,36.79,0.3,False,False,False,,,,False
-sp,FCX,Freeport-McMoRan,素材,弱い,-0.66,下落,2026-12-28,51.47,0.57,50.84,61.47,63.41,False,False,74.0,74.0,23.2,True,False,False,,,,False
-sp,GRMN,Garmin,一般消費財,中くらい,6.7,上昇,2026-12-28,286.43,0.25,281.31,282.28,265.21,False,True,297.79,297.79,-7.41,False,False,True,2026-07-29,294.83,,False
-sp,IT,Gartner,情報技術,弱い,-5.85,下落,2026-12-28,174.64,-0.35,178.91,191.3,170.29,False,True,237.54,237.54,-2.49,False,False,False,,,,False
-sp,GE,GE Aerospace,資本財,中くらい,5.88,上昇,2026-12-28,359.23,-0.25,335.97,321.54,325.22,False,True,361.61,361.61,-9.47,False,False,False,,,,False
-sp,GEHC,GE HealthCare,ヘルスケア,強い,9.21,上昇,2026-12-28,80.4,0.97,80.52,74.74,70.09,False,True,87.56,87.56,-12.82,False,False,False,,,,False
-sp,GEV,GE Vernova,資本財,中くらい,5.88,下落,2026-12-28,816.09,0.29,764.26,853.99,944.1,False,False,1052.78,1052.78,15.69,False,False,False,,,,False
-sp,GEN,Gen Digital,情報技術,弱い,-5.85,上昇,2026-12-28,32.56,-0.79,31.31,28.11,25.77,True,True,33.07,33.07,-20.85,False,False,False,,,,True
-sp,GNRC,Generac,資本財,中くらい,5.88,上昇,2026-12-28,242.21,1.11,218.59,205.64,220.4,False,False,241.9,244.25,-9.0,False,False,False,,,,False
-sp,GD,General Dynamics,資本財,中くらい,5.88,上昇,2026-12-28,380.61,-0.19,368.53,355.49,356.76,False,True,386.6,386.6,-6.27,False,False,False,,,,False
-sp,GIS,General Mills,生活必需品,中くらい,8.41,下落,2026-12-28,31.36,1.39,32.58,33.57,35.19,False,False,37.02,37.02,12.23,False,False,False,,,,False
-sp,GM,General Motors,一般消費財,中くらい,6.7,上昇,2026-12-28,90.83,-0.92,84.63,83.75,81.53,True,True,93.7,93.7,-10.24,False,False,False,,,,True
-sp,GPC,Genuine Parts Company,一般消費財,中くらい,6.7,下落,2026-12-28,118.69,-0.69,120.44,124.52,118.33,False,True,135.5,135.5,-0.31,False,False,False,,,,False
-sp,GILD,Gilead Sciences,ヘルスケア,強い,9.21,上昇,2026-12-28,165.6,1.39,167.21,160.27,144.45,False,True,179.68,179.68,-12.77,False,False,True,2026-10-15,157.37,,False
-sp,GPN,Global Payments,金融,中くらい,2.01,上昇,2026-12-28,89.97,-0.4,90.95,88.22,80.33,False,True,102.91,102.91,-10.71,False,False,False,,,,False
-sp,GL,Globe Life,金融,中くらい,2.01,上昇,2026-12-28,142.92,0.03,148.56,159.17,161.67,False,True,171.03,171.03,13.12,False,False,False,,,,False
-sp,GDDY,GoDaddy,情報技術,弱い,-5.85,上昇,2026-12-28,104.37,-0.75,101.9,104.2,94.1,False,True,123.29,123.29,-9.84,False,False,True,2026-10-22,114.73,,False
-sp,GS,Goldman Sachs,金融,中くらい,2.01,下落,2026-12-28,817.37,-0.22,811.87,876.76,945.12,False,False,939.38,939.38,15.63,False,False,False,,,,False
-sp,HAL,Halliburton,エネルギー,弱い,-0.24,下落,2026-12-28,31.17,0.52,30.47,32.34,35.23,False,False,36.54,36.54,13.02,False,False,False,,,,False
-sp,HIG,Hartford (The),金融,中くらい,2.01,下落,2026-12-28,129.88,0.46,131.49,132.2,134.56,False,False,141.33,141.33,3.6,False,False,False,,,,False
-sp,HAS,Hasbro,一般消費財,中くらい,6.7,上昇,2026-12-28,108.33,0.74,112.83,106.82,96.31,False,True,124.62,124.62,-11.09,False,False,True,2026-10-22,117.23,,False
-sp,HCA,HCA Healthcare,ヘルスケア,強い,9.21,上昇,2026-12-28,513.82,-0.32,483.67,467.07,439.39,True,False,521.48,521.48,-14.49,False,False,False,,,,True
-sp,DOC,Healthpeak Properties,不動産,強い,9.31,上昇,2026-12-28,20.93,-0.29,20.31,19.84,19.7,True,True,21.03,21.11,-5.89,False,False,False,,,,True
-sp,HSIC,Henry Schein,ヘルスケア,強い,9.21,上昇,2026-12-28,86.0,-0.61,85.56,85.59,82.5,False,True,89.83,89.83,-4.07,False,False,True,2026-06-24,82.82,,False
-sp,HSY,Hershey Company (The),生活必需品,中くらい,8.41,下落,2026-12-28,180.25,3.15,176.04,170.9,181.09,False,False,184.5,184.5,0.47,True,False,False,,,,False
-sp,HPE,Hewlett Packard Enterprise,情報技術,弱い,-5.85,上昇,2026-12-28,49.92,-1.96,45.61,53.93,45.59,False,True,73.56,73.56,-8.67,False,False,False,,,,False
-sp,HLT,Hilton Worldwide,一般消費財,中くらい,6.7,上昇,2026-12-28,358.35,0.3,362.32,347.47,332.38,False,True,381.34,381.34,-7.25,False,False,True,2026-10-20,359.29,,False
-sp,HD,Home Depot (The),一般消費財,中くらい,6.7,上昇,2026-12-28,331.55,-0.26,343.89,324.2,328.09,False,False,363.65,363.65,-1.04,False,False,False,,,,False
-sp,HON,Honeywell Technologies,資本財,中くらい,5.88,下落,2026-12-28,234.9,0.18,228.0,219.13,226.89,False,False,238.45,238.45,-3.41,False,False,False,,,,False
-sp,HRL,Hormel Foods,生活必需品,中くらい,8.41,下落,2026-12-28,18.93,1.07,20.15,20.61,22.13,False,False,23.94,23.94,16.93,False,False,False,,,,False
-sp,HST,Host Hotels & Resorts,不動産,強い,9.31,上昇,2026-12-28,24.21,0.92,24.78,24.14,23.05,False,True,26.21,26.21,-4.81,False,False,True,2025-12-12,18.36,,False
-sp,HWM,Howmet Aerospace,資本財,中くらい,5.88,上昇,2026-12-28,249.42,-0.17,230.89,222.48,246.57,False,False,250.37,250.37,-1.14,False,False,False,,,,False
-sp,HPQ,HP Inc.,情報技術,弱い,-5.85,上昇,2026-12-28,32.7,-0.73,30.32,30.84,26.6,False,True,34.27,34.27,-18.67,False,False,True,2026-08-07,30.05,,False
-sp,HUBB,Hubbell Incorporated,資本財,中くらい,5.88,下落,2026-12-28,447.48,0.6,433.82,445.65,475.45,False,False,492.63,492.63,6.25,False,False,False,,,,False
-sp,HUM,Humana,ヘルスケア,強い,9.21,上昇,2026-12-28,439.91,1.1,420.14,413.36,351.59,True,True,462.87,462.87,-20.08,False,False,True,2026-06-26,383.84,,False
-sp,HBAN,Huntington Bancshares,金融,中くらい,2.01,下落,2026-12-28,13.48,-0.81,13.86,15.03,16.11,False,False,16.48,16.48,19.5,False,False,False,,,,False
-sp,HII,Huntington Ingalls Industries,資本財,中くらい,5.88,上昇,2026-12-28,319.86,-0.72,305.59,289.38,312.62,False,False,327.75,327.75,-2.26,False,False,False,,,,False
-sp,IBM,IBM,情報技術,弱い,-5.85,上昇,2026-12-28,281.79,-0.96,265.04,246.83,246.3,True,True,290.34,290.34,-12.6,False,False,False,,,,True
-sp,IEX,IDEX Corporation,資本財,中くらい,5.88,下落,2026-12-28,230.97,-0.19,229.81,231.08,221.65,False,True,242.05,242.05,-4.04,False,False,True,2026-01-16,196.93,,False
-sp,IDXX,Idexx Laboratories,ヘルスケア,強い,9.21,上昇,2026-12-28,730.1,-0.28,711.44,621.44,583.38,True,True,734.13,735.0,-20.1,False,False,False,,,,True
-sp,ITW,Illinois Tool Works,資本財,中くらい,5.88,上昇,2026-12-28,282.54,0.51,279.31,276.04,271.03,True,False,297.17,297.17,-4.07,False,False,False,,,,True
-sp,ILMN,"Illumina, Inc.",ヘルスケア,強い,9.21,上昇,2026-12-28,234.18,0.61,215.37,237.48,192.38,False,True,309.35,309.35,-17.85,False,False,True,2025-11-25,129.64,,False
-sp,INCY,Incyte,ヘルスケア,強い,9.21,上昇,2026-12-28,114.06,-0.77,117.93,118.4,111.48,False,True,125.41,125.41,-2.26,False,False,True,2026-06-26,113.75,,False
-sp,IR,Ingersoll Rand,資本財,中くらい,5.88,下落,2026-12-28,85.31,-0.12,84.76,80.39,79.75,True,False,89.66,89.66,-6.52,False,False,False,,,,True
-sp,PODD,Insulet Corporation,ヘルスケア,強い,9.21,下落,2026-12-28,143.86,-0.03,138.04,140.85,157.15,False,False,168.47,168.47,9.24,False,False,False,,,,False
-sp,INTC,Intel,情報技術,弱い,-5.85,下落,2026-12-28,58.44,2.4,56.87,79.79,88.87,False,True,126.0,126.0,52.07,True,False,False,,,,False
-sp,IBKR,Interactive Brokers,金融,中くらい,2.01,上昇,2026-12-28,81.82,-1.27,77.99,81.98,83.92,False,True,91.85,91.85,2.56,False,False,False,,,,False
-sp,ICE,Intercontinental Exchange,金融,中くらい,2.01,上昇,2026-12-28,182.04,0.09,177.8,166.97,156.86,True,True,184.95,184.95,-13.83,False,False,True,2026-10-30,168.85,,False
-sp,IFF,International Flavors & Fragrances,素材,弱い,-0.66,上昇,2026-12-28,78.64,-0.22,81.82,84.75,79.87,False,True,95.27,95.27,1.56,False,False,False,,,,False
-sp,IP,International Paper,素材,弱い,-0.66,下落,2026-12-28,30.55,1.5,30.72,32.8,35.08,False,False,37.18,37.18,14.82,False,False,False,,,,False
-sp,INTU,Intuit,情報技術,弱い,-5.85,下落,2026-12-28,279.92,-1.58,276.22,304.01,330.34,False,False,366.47,366.47,18.01,False,False,False,,,,False
-sp,ISRG,Intuitive Surgical,ヘルスケア,強い,9.21,上昇,2026-12-28,436.4,-0.43,419.45,421.76,418.77,False,False,485.85,485.85,-4.04,False,False,False,,,,False
-sp,IVZ,Invesco,金融,中くらい,2.01,上昇,2026-12-28,28.1,-0.71,28.16,28.97,28.31,False,True,31.29,31.29,0.75,False,False,False,,,,False
-sp,INVH,Invitation Homes,不動産,強い,9.31,下落,2026-12-28,28.13,-0.57,27.41,27.04,27.96,False,True,28.29,28.37,-0.6,False,False,False,,,,False
-sp,IQV,IQVIA,ヘルスケア,強い,9.21,上昇,2026-12-28,275.4,-0.46,261.28,265.23,222.86,False,True,284.5,284.5,-19.08,False,False,True,2026-08-20,256.05,,False
-sp,IRM,Iron Mountain,不動産,強い,9.31,上昇,2026-12-28,115.87,0.27,107.58,111.33,116.81,False,False,119.64,119.64,0.81,False,False,False,,,,False
-sp,JBHT,J.B. Hunt,資本財,中くらい,5.88,上昇,2026-12-28,226.34,0.9,225.95,229.15,247.62,False,True,242.06,242.06,9.4,False,False,False,,,,False
-sp,JBL,Jabil,情報技術,弱い,-5.85,上昇,2026-12-28,297.9,-1.01,259.61,276.02,308.47,False,True,319.6,319.6,3.55,False,False,False,,,,False
-sp,JKHY,Jack Henry & Associates,金融,中くらい,2.01,上昇,2026-12-28,159.53,0.46,164.33,160.61,153.87,False,False,185.02,185.02,-3.55,False,False,False,,,,False
-sp,J,Jacobs Solutions,資本財,中くらい,5.88,上昇,2026-12-28,146.8,-0.52,148.73,147.04,136.48,False,True,162.0,162.0,-7.03,False,False,True,2026-11-02,160.24,,False
-sp,JNJ,Johnson & Johnson,ヘルスケア,強い,9.21,上昇,2026-12-28,259.13,0.53,263.16,265.94,253.15,False,True,290.25,290.25,-2.31,False,False,True,2025-08-04,171.04,,False
-sp,JCI,Johnson Controls,資本財,中くらい,5.88,下落,2026-12-28,142.03,-0.24,138.98,144.16,142.62,False,True,160.41,160.41,0.41,False,False,False,,,,False
-sp,JPM,JPMorgan Chase,金融,中くらい,2.01,上昇,2026-12-28,311.42,-0.03,310.65,329.06,326.24,False,True,359.8,359.8,4.76,False,False,False,,,,False
-sp,KDP,Keurig Dr Pepper,生活必需品,中くらい,8.41,上昇,2026-12-28,33.35,-0.18,33.98,33.7,31.21,False,True,38.29,38.29,-6.42,False,False,True,2026-06-03,30.55,,False
-sp,KEY,KeyCorp,金融,中くらい,2.01,下落,2026-12-28,18.15,-0.11,18.83,20.1,21.21,False,False,22.12,22.12,16.88,False,False,False,,,,False
-sp,KEYS,Keysight Technologies,情報技術,弱い,-5.85,下落,2026-12-28,307.32,-0.1,299.09,320.65,325.84,False,True,389.93,389.93,6.03,False,False,False,,,,False
-sp,KMB,Kimberly-Clark,生活必需品,中くらい,8.41,下落,2026-12-28,102.89,-0.45,105.81,104.11,103.47,False,False,112.91,112.91,0.56,False,False,False,,,,False
-sp,KIM,Kimco Realty,不動産,強い,9.31,上昇,2026-12-28,25.15,0.44,25.12,24.06,24.13,False,True,26.37,26.37,-4.06,False,False,False,,,,False
-sp,KMI,Kinder Morgan,エネルギー,弱い,-0.24,上昇,2026-12-28,33.76,-0.88,32.3,32.11,32.19,False,False,34.75,34.75,-4.66,False,False,False,,,,False
-sp,KKR,KKR & Co.,金融,中くらい,2.01,下落,2026-12-28,93.94,-0.25,92.36,93.61,96.83,False,False,103.84,103.84,3.08,False,False,False,,,,False
-sp,KLAC,KLA Corporation,情報技術,弱い,-5.85,上昇,2026-12-28,141.76,2.28,141.93,160.51,181.37,False,False,208.68,208.68,27.94,True,False,False,,,,False
-sp,KHC,Kraft Heinz,生活必需品,中くらい,8.41,上昇,2026-12-28,24.61,0.16,24.78,24.21,24.03,False,True,26.69,26.69,-2.35,False,False,False,,,,False
-sp,KR,Kroger,生活必需品,中くらい,8.41,上昇,2026-12-28,69.5,0.48,68.25,65.27,63.88,True,False,72.31,72.31,-8.08,False,False,False,,,,True
-sp,LHX,L3Harris,資本財,中くらい,5.88,下落,2026-12-28,273.31,-0.52,265.18,256.19,287.69,False,False,283.71,283.71,5.26,False,False,False,,,,False
-sp,LH,Labcorp,ヘルスケア,強い,9.21,上昇,2026-12-28,382.61,0.35,377.68,348.32,306.63,True,True,388.81,388.81,-19.86,False,False,True,2026-08-06,316.53,,False
-sp,LRCX,Lam Research,情報技術,弱い,-5.85,下落,2026-12-28,185.93,3.84,190.19,243.1,278.73,False,False,352.56,352.56,49.91,True,False,False,,,,False
-sp,LVS,Las Vegas Sands,一般消費財,中くらい,6.7,下落,2026-12-28,36.73,0.33,37.09,38.05,45.3,False,False,41.73,41.73,23.33,False,False,False,,,,False
-sp,LDOS,Leidos,資本財,中くらい,5.88,下落,2026-12-28,138.5,-0.81,135.86,130.99,132.0,False,False,145.99,145.99,-4.7,False,False,False,,,,False
-sp,LEN,Lennar,一般消費財,中くらい,6.7,下落,2026-12-28,63.96,1.27,74.7,79.37,84.72,False,False,95.22,95.22,32.46,False,False,False,,,,False
-sp,LII,Lennox International,資本財,中くらい,5.88,下落,2026-12-28,356.07,-0.14,352.06,355.38,436.92,False,False,382.99,382.99,22.71,False,False,False,,,,False
-sp,LLY,Lilly (Eli),ヘルスケア,強い,9.21,上昇,2026-12-28,1346.24,-0.26,1369.97,1298.18,1159.89,False,True,1475.25,1475.25,-13.84,False,False,True,2026-05-27,1082.92,,False
-sp,LIN,Linde plc,素材,弱い,-0.66,上昇,2026-12-28,510.27,0.4,511.58,499.82,500.98,False,True,533.94,533.94,-1.82,False,False,False,,,,False
-sp,LYV,Live Nation Entertainment,通信サービス,強い,10.21,上昇,2026-12-28,195.33,-1.1,189.87,178.87,173.2,True,True,198.03,198.03,-11.33,False,False,True,2026-06-15,175.85,,False
-sp,LMT,Lockheed Martin,資本財,中くらい,5.88,上昇,2026-12-28,623.61,-0.19,605.47,573.65,562.46,True,False,657.0,657.0,-9.81,False,False,False,,,,True
-sp,L,Loews Corporation,金融,中くらい,2.01,下落,2026-12-28,106.27,-0.08,107.15,108.37,109.53,False,False,114.52,114.52,3.07,False,False,False,,,,False
-sp,LOW,Lowe's,一般消費財,中くらい,6.7,下落,2026-12-28,219.73,0.15,226.97,210.06,217.4,False,False,243.48,243.48,-1.06,False,False,False,,,,False
-sp,LULU,Lululemon Athletica,一般消費財,中くらい,6.7,下落,2026-12-28,99.08,3.02,98.23,100.39,118.68,False,False,114.73,114.73,19.78,False,False,False,,,,False
-sp,LITE,Lumentum,情報技術,弱い,-5.85,下落,2026-12-28,633.54,0.19,584.98,751.92,810.15,False,False,1143.0,1143.0,27.88,False,False,False,,,,False
-sp,LYB,LyondellBasell,素材,弱い,-0.66,下落,2026-12-28,47.48,0.74,51.45,58.51,63.57,False,False,68.79,68.79,33.89,False,False,False,,,,False
-sp,MTB,M&T Bank,金融,中くらい,2.01,下落,2026-12-28,191.84,-0.12,199.89,213.95,222.29,False,False,229.97,229.97,15.87,False,False,False,,,,False
-sp,MPC,Marathon Petroleum,エネルギー,弱い,-0.24,上昇,2026-12-28,365.38,-0.21,361.25,402.53,325.15,False,True,493.98,493.98,-11.01,False,False,True,2026-03-03,211.98,,False
-sp,MAR,Marriott International,一般消費財,中くらい,6.7,上昇,2026-12-28,406.12,0.66,413.44,392.52,372.31,False,True,435.5,435.5,-8.32,False,False,True,2026-10-20,397.31,,False
-sp,MRSH,Marsh McLennan,金融,中くらい,2.01,上昇,2026-12-28,214.74,0.21,211.42,195.53,182.78,True,True,219.9,219.9,-14.88,False,False,True,2026-11-04,210.38,,False
-sp,MLM,Martin Marietta Materials,素材,弱い,-0.66,下落,2026-12-28,566.5,0.08,544.99,517.38,552.23,False,False,571.63,571.63,-2.52,False,False,False,,,,False
-sp,MRVL,Marvell Technology,情報技術,弱い,-5.85,下落,2026-12-28,161.91,0.81,152.34,199.15,197.21,False,True,301.27,301.27,21.8,False,False,False,,,,False
-sp,MAS,Masco,資本財,中くらい,5.88,上昇,2026-12-28,77.1,-0.67,82.34,77.25,73.37,False,True,88.6,88.6,-4.83,False,False,True,2026-11-04,86.82,,False
-sp,MA,Mastercard,金融,中くらい,2.01,上昇,2026-12-28,682.01,-0.51,661.22,624.37,561.39,True,True,685.49,686.0,-17.69,False,False,True,2026-10-13,604.8,,False
-sp,MKC,McCormick & Company,生活必需品,中くらい,8.41,下落,2026-12-28,48.18,0.19,48.13,47.59,49.79,False,False,51.41,51.41,3.33,False,False,False,,,,False
-sp,MCD,McDonald's,一般消費財,中くらい,6.7,下落,2026-12-28,287.81,0.27,281.78,261.81,274.59,False,False,288.88,289.63,-4.59,False,False,False,,,,False
-sp,MCK,McKesson,ヘルスケア,強い,9.21,上昇,2026-12-28,1098.5,0.52,1067.46,1002.86,893.73,True,True,1121.5,1121.5,-18.64,False,False,True,2026-10-09,938.84,,False
-sp,MDT,Medtronic,ヘルスケア,強い,9.21,上昇,2026-12-28,93.56,-0.74,94.21,94.37,87.92,False,False,106.2,106.2,-6.02,False,False,True,2026-10-15,95.45,,False
-sp,MRK,Merck & Co.,ヘルスケア,強い,9.21,上昇,2026-12-28,138.22,-0.46,139.34,143.43,131.58,False,True,154.02,154.02,-4.8,False,False,True,2025-11-12,91.45,,False
-sp,META,Meta Platforms,通信サービス,強い,10.21,上昇,2026-12-28,729.11,-1.06,661.16,672.65,630.12,False,True,771.27,771.27,-13.58,False,False,False,,,,False
-sp,MET,MetLife,金融,中くらい,2.01,上昇,2026-12-28,92.76,0.63,94.74,97.61,89.83,False,True,106.72,106.72,-3.15,False,False,False,,,,False
-sp,MTD,Mettler Toledo,ヘルスケア,強い,9.21,上昇,2026-12-28,1686.86,-0.33,1682.48,1623.11,1402.79,True,True,1806.58,1806.58,-16.84,False,False,True,2026-09-22,1490.76,,False
-sp,MGM,MGM Resorts,一般消費財,中くらい,6.7,下落,2026-12-28,33.33,0.21,33.44,32.64,38.62,False,False,35.5,35.5,15.88,False,False,False,,,,False
-sp,MCHP,Microchip Technology,情報技術,弱い,-5.85,下落,2026-12-28,68.04,1.1,61.58,68.93,77.35,False,False,83.4,83.4,13.68,False,False,False,,,,False
-sp,MU,Micron Technology,情報技術,弱い,-5.85,下落,2026-12-28,746.26,-1.83,726.44,855.4,811.74,False,True,1108.0,1108.0,8.77,False,False,False,,,,False
-sp,MSFT,Microsoft,情報技術,弱い,-5.85,下落,2026-12-28,463.73,-0.62,462.38,500.83,450.78,False,True,559.15,559.15,-2.79,False,False,False,,,,False
-sp,MAA,Mid-America Apartment Communities,不動産,強い,9.31,下落,2026-12-28,123.13,-0.33,117.35,117.93,125.95,False,False,124.51,124.51,2.29,False,False,False,,,,False
-sp,MRNA,Moderna,ヘルスケア,強い,9.21,上昇,2026-12-28,234.82,-6.39,237.59,217.11,123.23,False,True,282.5,282.5,-47.52,False,False,True,2026-01-13,39.6,,False
-sp,MDLZ,Mondelez International,生活必需品,中くらい,8.41,上昇,2026-12-28,64.32,0.67,65.19,63.68,61.69,False,True,68.92,68.92,-4.09,False,False,True,2026-11-04,67.38,,False
-sp,MPWR,Monolithic Power Systems,情報技術,弱い,-5.85,上昇,2026-12-28,1444.68,0.66,1358.45,1314.88,1358.33,False,True,1545.93,1545.93,-5.98,False,False,False,,,,False
-sp,MNST,Monster Beverage,生活必需品,中くらい,8.41,上昇,2026-12-28,44.35,-0.38,43.58,44.44,43.86,False,True,49.5,49.5,-1.1,False,False,False,,,,False
-sp,MCO,Moody's Corporation,金融,中くらい,2.01,上昇,2026-12-28,486.1,0.12,480.86,479.54,469.88,True,True,533.0,533.0,-3.34,False,False,False,,,,True
-sp,MS,Morgan Stanley,金融,中くらい,2.01,上昇,2026-12-28,167.95,-0.42,167.83,182.6,194.26,False,False,196.97,196.97,15.66,False,False,False,,,,False
-sp,MSI,Motorola Solutions,情報技術,弱い,-5.85,上昇,2026-12-28,569.8,0.19,551.35,502.29,459.57,True,True,574.52,574.52,-19.35,False,False,True,2026-08-04,442.85,,False
-sp,MSCI,MSCI,金融,中くらい,2.01,上昇,2026-12-28,652.29,-0.27,642.96,608.17,588.84,True,True,681.04,681.04,-9.73,False,False,False,,,,True
-sp,NDAQ,"Nasdaq, Inc.",金融,中くらい,2.01,上昇,2026-12-28,114.51,-0.52,111.0,102.74,94.67,True,True,117.92,117.92,-17.33,False,False,True,2026-10-28,105.55,,False
-sp,NTAP,NetApp,情報技術,弱い,-5.85,上昇,2026-12-28,200.73,-2.64,178.8,194.82,165.37,False,True,240.87,240.87,-17.61,False,False,True,2026-08-10,198.72,,False
-sp,NFLX,Netflix,通信サービス,強い,10.21,下落,2026-12-28,64.6,-1.51,60.63,65.42,76.82,False,False,73.07,73.07,18.92,False,False,False,,,,False
-sp,NEM,Newmont,素材,弱い,-0.66,上昇,2026-12-28,107.98,-0.65,106.42,113.05,110.16,False,False,127.28,127.28,2.02,False,False,False,,,,False
-sp,NWSA,News Corp (Class A),通信サービス,強い,10.21,下落,2026-12-28,26.8,-0.26,26.15,27.95,27.27,False,True,31.13,31.13,1.76,False,False,False,,,,False
-sp,NWS,News Corp (Class B),通信サービス,強い,10.21,下落,2026-12-28,30.35,-0.23,29.32,30.97,30.75,False,True,34.18,34.18,1.31,False,False,False,,,,False
-sp,NEE,NextEra Energy,公益,強い,12.34,下落,2026-12-28,84.14,0.23,83.81,81.89,86.27,False,False,90.04,90.04,2.53,False,False,False,,,,False
-sp,NKE,"Nike, Inc.",一般消費財,中くらい,6.7,下落,2026-12-28,33.69,1.2,34.36,35.97,40.89,False,False,41.1,41.1,21.38,True,False,False,,,,False
-sp,NI,NiSource,公益,強い,12.34,上昇,2026-12-28,43.73,0.18,43.86,42.82,44.69,False,False,46.34,46.34,2.19,False,False,False,,,,False
-sp,NDSN,Nordson Corporation,資本財,中くらい,5.88,上昇,2026-12-28,323.58,-0.88,325.59,324.22,303.21,False,True,340.68,340.68,-6.29,False,False,True,2025-10-21,237.73,,False
-sp,NSC,Norfolk Southern,資本財,中くらい,5.88,上昇,2026-12-28,334.63,0.66,324.87,324.18,319.6,True,True,347.67,347.67,-4.49,False,False,False,,,,True
-sp,NTRS,Northern Trust,金融,中くらい,2.01,下落,2026-12-28,156.51,-0.02,161.09,168.59,169.32,False,True,183.35,183.35,8.19,False,False,False,,,,False
-sp,NOC,Northrop Grumman,資本財,中くらい,5.88,上昇,2026-12-28,580.26,-0.34,565.19,536.99,561.95,False,False,596.03,596.03,-3.16,False,False,False,,,,False
-sp,NCLH,Norwegian Cruise Line Holdings,一般消費財,中くらい,6.7,下落,2026-12-28,17.9,-2.98,18.19,16.68,17.89,False,False,19.65,19.65,-0.04,False,False,False,,,,False
-sp,NRG,NRG Energy,公益,強い,12.34,下落,2026-12-28,107.72,-1.58,100.67,99.46,123.12,False,False,110.5,110.5,14.3,False,False,False,,,,False
-sp,NUE,Nucor,素材,弱い,-0.66,上昇,2026-12-28,278.66,1.05,259.15,256.13,239.35,True,True,287.7,287.7,-14.11,False,False,True,2025-11-25,156.25,,False
-sp,NVDA,Nvidia,情報技術,弱い,-5.85,下落,2026-12-28,141.85,0.01,139.55,185.75,197.86,False,False,243.37,243.37,39.49,False,False,False,,,,False
-sp,NVR,"NVR, Inc.",一般消費財,中くらい,6.7,下落,2026-12-28,4845.34,-0.24,5357.88,5803.83,6162.33,False,False,6554.36,6554.36,27.18,False,False,False,,,,False
-sp,NXPI,NXP Semiconductors,情報技術,弱い,-5.85,上昇,2026-12-28,271.95,1.66,259.21,247.87,252.7,False,True,287.14,287.14,-7.08,False,False,False,,,,False
-sp,ORLY,O'Reilly Automotive,一般消費財,中くらい,6.7,上昇,2026-12-28,90.63,1.07,90.83,89.03,89.69,False,False,97.37,97.37,-1.04,False,False,False,,,,False
-sp,OXY,Occidental Petroleum,エネルギー,弱い,-0.24,下落,2026-12-28,53.06,0.99,52.66,57.1,57.2,False,True,64.96,64.96,7.81,False,False,False,,,,False
-sp,OKTA,"Okta, Inc.",情報技術,弱い,-5.85,上昇,2026-12-28,230.97,0.22,212.91,204.01,147.82,True,True,244.99,244.99,-36.0,False,False,True,2026-07-06,148.6,,False
-sp,ODFL,Old Dominion,資本財,中くらい,5.88,下落,2026-12-28,172.61,0.24,172.81,176.23,198.25,False,False,194.01,194.01,14.85,False,False,False,,,,False
-sp,OMC,Omnicom Group,通信サービス,強い,10.21,上昇,2026-12-28,90.6,-0.71,90.15,83.65,80.42,True,True,96.6,96.6,-11.24,False,False,True,2026-12-02,93.04,,False
-sp,ON,ON Semiconductor,情報技術,弱い,-5.85,下落,2026-12-28,69.19,0.29,66.31,71.24,82.97,False,True,86.92,86.92,19.92,False,False,False,,,,False
-sp,OKE,Oneok,エネルギー,弱い,-0.24,下落,2026-12-28,94.57,-0.35,89.65,90.5,90.11,False,True,97.65,97.65,-4.71,False,False,False,,,,False
-sp,ORCL,Oracle Corporation,情報技術,弱い,-5.85,下落,2026-12-28,117.71,-1.94,108.29,124.84,147.83,False,False,148.48,148.48,25.59,False,False,False,,,,False
-sp,OTIS,Otis Worldwide,資本財,中くらい,5.88,上昇,2026-12-28,71.36,0.03,73.99,72.4,73.5,False,False,81.18,81.18,3.0,False,False,False,,,,False
-sp,PCAR,Paccar,資本財,中くらい,5.88,下落,2026-12-28,107.46,-0.07,107.26,108.46,116.68,False,False,115.7,115.7,8.58,False,False,False,,,,False
-sp,PKG,Packaging Corporation of America,素材,弱い,-0.66,上昇,2026-12-28,232.74,-0.06,239.12,240.21,232.2,False,True,262.59,262.59,-0.23,False,False,False,,,,False
-sp,PLTR,Palantir Technologies,情報技術,弱い,-5.85,上昇,2026-12-28,206.82,-0.64,182.99,183.49,159.18,False,True,212.94,212.94,-23.03,False,False,False,,,,False
-sp,PANW,Palo Alto Networks,情報技術,弱い,-5.85,上昇,2026-12-28,500.11,-0.17,437.22,390.52,315.38,True,True,506.91,506.91,-36.94,False,False,True,2026-06-26,304.2,,False
-sp,PH,Parker Hannifin,資本財,中くらい,5.88,上昇,2026-12-28,958.17,0.26,934.55,940.29,942.46,False,False,992.0,992.0,-1.64,False,False,False,,,,False
-sp,PAYX,Paychex,資本財,中くらい,5.88,上昇,2026-12-28,113.92,0.89,112.78,111.41,106.46,True,True,122.72,122.72,-6.55,False,False,False,,,,True
-sp,PYPL,PayPal,金融,中くらい,2.01,上昇,2026-12-28,56.81,-0.63,56.36,56.09,51.94,True,True,60.87,60.87,-8.58,False,False,False,,,,True
-sp,PNR,Pentair,資本財,中くらい,5.88,下落,2026-12-28,66.58,0.02,68.61,62.26,70.03,False,False,74.14,74.14,5.18,False,False,False,,,,False
-sp,PEP,PepsiCo,生活必需品,中くらい,8.41,下落,2026-12-28,141.34,-0.42,139.24,135.77,142.16,False,False,148.25,148.25,0.58,False,False,False,,,,False
-sp,PFE,Pfizer,ヘルスケア,強い,9.21,上昇,2026-12-28,26.72,0.04,27.56,28.4,27.08,False,True,31.44,31.44,1.34,False,False,False,,,,False
-sp,PCG,PG&E Corporation,公益,強い,12.34,下落,2026-12-28,14.98,-0.2,14.45,13.49,15.66,False,False,15.01,15.03,4.53,False,False,False,,,,False
-sp,PM,Philip Morris International,生活必需品,中くらい,8.41,下落,2026-12-28,185.7,0.72,183.7,192.46,183.81,False,True,214.35,214.35,-1.02,False,False,False,,,,False
-sp,PSX,Phillips 66,エネルギー,弱い,-0.24,上昇,2026-12-28,253.96,0.45,244.77,260.48,217.57,False,True,299.39,299.39,-14.33,False,False,True,2025-09-24,136.59,,False
-sp,PNW,Pinnacle West Capital,公益,強い,12.34,上昇,2026-12-28,100.0,0.23,100.94,100.62,101.51,False,True,109.0,109.0,1.51,False,False,False,,,,False
-sp,PNC,PNC Financial Services,金融,中くらい,2.01,下落,2026-12-28,203.13,0.06,207.27,219.8,227.37,False,False,239.59,239.59,11.93,False,False,False,,,,False
-sp,PPG,PPG Industries,素材,弱い,-0.66,上昇,2026-12-28,117.24,0.22,119.78,114.6,112.92,False,True,128.87,128.87,-3.69,False,False,False,,,,False
-sp,PPL,PPL Corporation,公益,強い,12.34,上昇,2026-12-28,33.5,0.12,34.17,34.29,35.62,False,False,36.51,36.51,6.32,False,False,False,,,,False
-sp,PFG,Principal Financial Group,金融,中くらい,2.01,上昇,2026-12-28,99.38,-0.1,102.43,108.91,106.15,False,True,119.12,119.12,6.81,False,False,False,,,,False
-sp,PG,Procter & Gamble,生活必需品,中くらい,8.41,上昇,2026-12-28,175.35,-0.65,173.7,162.14,152.02,True,True,178.24,178.24,-13.31,False,False,True,2026-11-04,167.32,,False
-sp,PGR,Progressive Corporation,金融,中くらい,2.01,上昇,2026-12-28,231.1,0.28,228.77,223.78,213.89,True,True,241.02,241.02,-7.45,False,False,True,2026-10-30,231.28,,False
-sp,PLD,Prologis,不動産,強い,9.31,下落,2026-12-28,133.21,0.13,127.81,129.12,136.36,False,False,136.31,136.31,2.37,False,False,False,,,,False
-sp,PRU,Prudential Financial,金融,中くらい,2.01,下落,2026-12-28,111.96,0.59,113.92,116.32,111.18,False,True,128.78,128.78,-0.69,False,False,False,,,,False
-sp,PTC,PTC Inc.,情報技術,弱い,-5.85,上昇,2026-12-28,196.95,0.01,196.4,183.02,154.43,True,True,197.15,197.15,-21.59,False,False,True,2026-11-10,196.55,,False
-sp,PEG,Public Service Enterprise Group,公益,強い,12.34,下落,2026-12-28,75.5,-0.11,74.53,72.5,76.45,False,False,77.34,77.34,1.25,False,False,False,,,,False
-sp,PSA,Public Storage,不動産,強い,9.31,上昇,2026-12-28,325.63,-0.47,329.62,313.9,310.14,False,True,345.89,345.89,-4.76,False,False,False,,,,False
-sp,PHM,PulteGroup,一般消費財,中くらい,6.7,下落,2026-12-28,113.81,-0.11,122.51,121.13,122.64,False,False,139.87,139.87,7.76,False,False,False,,,,False
-sp,Q,Qnity Electronics,情報技術,弱い,-5.85,—,2026-12-28,109.7,1.89,110.98,117.55,130.45,False,False,133.87,133.87,18.91,False,False,False,,,,False
-sp,QCOM,Qualcomm,情報技術,弱い,-5.85,上昇,2026-12-28,164.41,-0.27,162.29,172.73,173.31,False,True,188.95,188.95,5.41,False,False,False,,,,False
-sp,PWR,Quanta Services,資本財,中くらい,5.88,上昇,2026-12-28,669.14,0.19,626.19,625.48,644.84,False,True,722.21,722.21,-3.63,False,False,False,,,,False
-sp,DGX,Quest Diagnostics,ヘルスケア,強い,9.21,上昇,2026-12-28,271.42,0.08,267.1,251.21,225.05,True,True,274.88,274.88,-17.08,False,False,True,2026-06-26,209.88,,False
-sp,RL,Ralph Lauren Corporation,一般消費財,中くらい,6.7,上昇,2026-12-28,383.96,0.82,389.23,377.79,372.8,False,True,413.6,413.6,-2.91,False,False,False,,,,False
-sp,RJF,Raymond James Financial,金融,中くらい,2.01,下落,2026-12-28,154.22,-0.43,156.6,159.81,159.8,False,True,172.87,172.87,3.62,False,False,False,,,,False
-sp,RDDT,Reddit,通信サービス,強い,10.21,下落,2026-12-28,112.08,-2.77,99.24,122.79,146.69,False,False,164.94,164.94,30.88,False,False,False,,,,False
-sp,O,Realty Income,不動産,強い,9.31,下落,2026-12-28,60.1,0.28,59.16,57.51,60.69,False,False,60.83,60.83,0.99,False,False,False,,,,False
-sp,REG,Regency Centers,不動産,強い,9.31,上昇,2026-12-28,73.84,0.37,74.13,73.85,76.56,False,False,77.99,77.99,3.68,False,False,False,,,,False
-sp,REGN,Regeneron Pharmaceuticals,ヘルスケア,強い,9.21,上昇,2026-12-28,1040.0,-0.91,1013.23,889.06,780.09,True,True,1068.0,1068.0,-24.99,False,False,True,2026-10-30,927.89,,False
-sp,RF,Regions Financial Corporation,金融,中くらい,2.01,下落,2026-12-28,24.56,0.04,25.6,27.23,28.28,False,False,29.76,29.76,15.16,False,False,False,,,,False
-sp,RSG,Republic Services,資本財,中くらい,5.88,上昇,2026-12-28,250.81,0.95,247.46,235.79,222.01,True,True,256.79,256.79,-11.48,False,False,True,2026-10-22,241.9,,False
-sp,RMD,ResMed,ヘルスケア,強い,9.21,上昇,2026-12-28,241.24,-0.81,239.04,235.34,221.39,True,False,255.57,255.57,-8.23,False,False,False,,,,True
-sp,RVTY,Revvity,ヘルスケア,強い,9.21,上昇,2026-12-28,158.08,-0.3,153.67,152.8,122.05,True,True,171.74,171.74,-22.79,False,False,True,2026-08-12,117.88,,False
-sp,HOOD,Robinhood Markets,金融,中くらい,2.01,下落,2026-12-28,73.83,-3.67,70.26,89.74,90.1,False,False,119.38,119.38,22.04,False,False,False,,,,False
-sp,RKT,Rocket Companies,金融,中くらい,2.01,下落,2026-12-28,15.63,-0.06,15.17,13.37,13.91,False,False,16.09,16.09,-10.98,False,False,False,,,,False
-sp,ROK,Rockwell Automation,資本財,中くらい,5.88,下落,2026-12-28,404.94,0.15,392.12,413.2,425.59,False,True,460.2,460.2,5.1,False,False,False,,,,False
-sp,ROIV,Roivant Sciences,ヘルスケア,強い,9.21,上昇,2026-12-28,43.85,0.53,43.64,39.36,34.63,True,True,47.64,47.64,-21.02,False,False,True,2025-08-13,11.96,,False
-sp,ROL,"Rollins, Inc.",資本財,中くらい,5.88,下落,2026-12-28,38.71,0.1,37.6,35.29,42.33,False,False,39.51,39.51,9.36,False,False,False,,,,False
-sp,ROP,Roper Technologies,情報技術,弱い,-5.85,上昇,2026-12-28,454.75,0.58,468.01,429.8,386.54,False,True,507.24,507.24,-15.0,False,False,True,2026-11-02,479.54,,False
-sp,ROST,Ross Stores,一般消費財,中くらい,6.7,上昇,2026-12-28,196.77,1.56,203.13,221.87,225.55,False,False,249.3,249.3,14.63,False,False,False,,,,False
-sp,RCL,Royal Caribbean Group,一般消費財,中くらい,6.7,上昇,2026-12-28,302.33,-2.3,318.3,296.35,288.96,False,True,345.81,345.81,-4.42,False,False,False,,,,False
-sp,RTX,RTX Corporation,資本財,中くらい,5.88,上昇,2026-12-28,210.25,-0.53,202.23,195.79,195.16,True,False,211.56,213.3,-7.18,False,False,True,2026-12-24,211.38,,False
-sp,SPGI,S&P Global,金融,中くらい,2.01,上昇,2026-12-28,470.6,0.1,461.21,440.93,422.18,True,True,485.99,485.99,-10.29,False,False,True,2026-11-02,475.17,,False
-sp,CRM,Salesforce,情報技術,弱い,-5.85,下落,2026-12-28,156.03,-0.41,173.86,211.97,195.57,False,False,252.42,252.42,25.34,False,False,False,,,,False
-sp,SNDK,Sandisk,情報技術,弱い,-5.85,下落,2026-12-28,87.7,0.27,88.64,143.34,162.27,False,True,225.25,221.78,85.03,True,False,False,,,,False
-sp,SBAC,SBA Communications,不動産,強い,9.31,下落,2026-12-28,192.88,0.16,181.26,179.73,188.6,False,False,200.73,200.73,-2.22,False,False,False,,,,False
-sp,SLB,Schlumberger,エネルギー,弱い,-0.24,下落,2026-12-28,47.4,0.79,46.63,49.43,51.18,False,False,54.6,54.6,7.97,False,False,False,,,,False
-sp,STX,Seagate Technology,情報技術,弱い,-5.85,下落,2026-12-28,606.51,0.91,549.56,657.44,721.55,False,True,946.36,903.0,18.97,True,False,False,,,,False
-sp,SRE,Sempra,公益,強い,12.34,下落,2026-12-28,79.17,-0.21,79.1,80.35,87.21,False,False,87.08,87.08,10.16,False,False,False,,,,False
-sp,NOW,ServiceNow,情報技術,弱い,-5.85,下落,2026-12-28,79.62,-0.8,83.76,113.77,110.18,False,False,159.5,159.5,38.38,False,False,False,,,,False
-sp,SN,SharkNinja,一般消費財,中くらい,6.7,上昇,2026-12-28,248.53,1.06,244.02,211.07,165.01,True,True,269.33,269.33,-33.6,False,False,True,2026-06-09,128.48,,False
-sp,SHW,Sherwin-Williams,素材,弱い,-0.66,上昇,2026-12-28,344.77,-0.59,349.65,338.63,331.98,False,False,371.22,371.22,-3.71,False,False,False,,,,False
-sp,SPG,Simon Property Group,不動産,強い,9.31,上昇,2026-12-28,224.09,0.21,227.08,216.98,212.53,False,True,237.27,237.27,-5.16,False,False,False,,,,False
-sp,SKYD,Skydance,通信サービス,強い,10.21,下落,2026-12-28,8.92,1.71,7.24,8.2,9.33,False,False,10.26,9.87,4.62,False,False,False,,,,False
-sp,SWKS,Skyworks Solutions,情報技術,弱い,-5.85,上昇,2026-12-28,79.02,0.74,79.32,82.71,72.03,False,True,93.24,93.24,-8.84,False,False,True,2026-09-10,84.03,,False
-sp,SJM,J.M. Smucker Company (The),生活必需品,中くらい,8.41,上昇,2026-12-28,130.72,0.61,129.8,126.98,115.62,True,True,138.68,138.68,-11.55,False,False,True,2026-07-22,118.05,,False
-sp,SW,Smurfit Westrock,素材,弱い,-0.66,上昇,2026-12-28,39.32,0.38,39.82,41.91,42.68,False,False,46.2,46.2,8.55,False,False,False,,,,False
-sp,SNA,Snap-on,資本財,中くらい,5.88,下落,2026-12-28,353.64,0.38,350.96,360.97,376.48,False,False,378.04,378.04,6.46,False,False,False,,,,False
-sp,SOLV,Solventum,ヘルスケア,強い,9.21,上昇,2026-12-28,89.23,-1.11,86.75,87.1,80.7,False,True,93.1,93.1,-9.56,False,False,True,2026-07-28,86.17,,False
-sp,SO,Southern Company,公益,強い,12.34,上昇,2026-12-28,94.43,0.05,93.75,90.68,92.66,False,False,97.02,97.02,-1.88,False,False,False,,,,False
-sp,LUV,Southwest Airlines,資本財,中くらい,5.88,上昇,2026-12-28,43.27,-0.87,44.06,42.99,42.86,False,False,47.7,47.7,-0.95,False,False,False,,,,False
-sp,SWK,Stanley Black & Decker,資本財,中くらい,5.88,上昇,2026-12-28,102.49,0.31,104.74,100.22,90.19,False,True,122.68,122.68,-12.0,False,False,True,2026-06-11,83.13,,False
-sp,SBUX,Starbucks,一般消費財,中くらい,6.7,上昇,2026-12-28,107.89,1.15,106.26,101.97,101.81,True,True,112.12,112.12,-5.63,False,False,False,,,,True
-sp,STT,State Street Corporation,金融,中くらい,2.01,上昇,2026-12-28,158.75,-0.04,158.83,168.89,165.6,False,True,177.14,177.14,4.31,False,False,False,,,,False
-sp,STLD,Steel Dynamics,素材,弱い,-0.66,下落,2026-12-28,225.33,1.15,217.65,230.2,230.59,False,True,259.24,259.24,2.34,False,False,False,,,,False
-sp,STE,Steris,ヘルスケア,強い,9.21,上昇,2026-12-28,251.19,-0.48,254.14,235.74,225.52,False,True,267.38,267.38,-10.22,False,False,True,2026-11-13,264.32,,False
-sp,SYK,Stryker Corporation,ヘルスケア,強い,9.21,下落,2026-12-28,299.24,0.09,306.51,298.8,312.98,False,False,349.48,349.48,4.59,False,False,False,,,,False
-sp,SMCI,Supermicro,情報技術,弱い,-5.85,下落,2026-12-28,26.73,-3.43,24.23,31.65,31.47,False,False,45.77,45.77,17.74,False,False,False,,,,False
-sp,SYF,Synchrony Financial,金融,中くらい,2.01,下落,2026-12-28,63.78,-0.51,64.92,70.53,72.7,False,False,77.76,77.76,13.99,False,False,False,,,,False
-sp,SNPS,Synopsys,情報技術,弱い,-5.85,下落,2026-12-28,420.43,-1.24,432.44,443.13,441.09,False,True,512.49,512.49,4.91,False,False,False,,,,False
-sp,SYY,Sysco,生活必需品,中くらい,8.41,上昇,2026-12-28,79.43,1.08,79.65,79.36,79.23,False,False,84.69,84.69,-0.25,False,False,False,,,,False
-sp,TMUS,T-Mobile US,通信サービス,強い,10.21,下落,2026-12-28,171.25,-0.95,165.72,163.59,179.18,False,False,175.0,175.0,4.63,False,False,False,,,,False
-sp,TROW,T. Rowe Price,金融,中くらい,2.01,下落,2026-12-28,94.89,-0.24,99.18,103.14,104.68,False,True,114.38,114.38,10.32,False,False,False,,,,False
-sp,TTWO,Take-Two Interactive,通信サービス,強い,10.21,上昇,2026-12-28,210.2,-0.5,221.4,212.19,220.37,False,True,244.81,244.81,4.84,False,False,False,,,,False
-sp,TPR,"Tapestry, Inc.",一般消費財,中くらい,6.7,下落,2026-12-28,130.84,0.75,125.22,121.34,133.87,False,False,144.23,144.23,2.32,False,False,False,,,,False
-sp,TRGP,Targa Resources,エネルギー,弱い,-0.24,上昇,2026-12-28,315.61,-0.29,299.91,292.43,274.9,True,True,318.2,318.63,-12.9,False,False,True,2026-01-21,190.06,,False
-sp,TGT,Target Corporation,生活必需品,中くらい,8.41,上昇,2026-12-28,162.17,2.67,167.73,160.33,144.21,False,True,180.86,180.86,-11.07,False,False,True,2026-02-04,114.13,,False
-sp,TEL,TE Connectivity,情報技術,弱い,-5.85,上昇,2026-12-28,221.27,0.41,211.87,213.23,210.63,False,False,230.0,230.0,-4.81,False,False,False,,,,False
-sp,TDY,Teledyne Technologies,情報技術,弱い,-5.85,下落,2026-12-28,666.7,-0.08,654.05,633.87,634.39,False,False,687.45,687.45,-4.85,False,False,False,,,,False
-sp,TER,Teradyne,情報技術,弱い,-5.85,上昇,2026-12-28,228.06,3.5,229.28,297.44,339.62,False,False,451.86,451.86,48.92,True,False,False,,,,False
-sp,TSLA,"Tesla, Inc.",一般消費財,中くらい,6.7,上昇,2026-12-28,385.83,-1.95,383.68,378.58,378.87,False,False,430.5,430.5,-1.8,False,False,False,,,,False
-sp,TXN,Texas Instruments,情報技術,弱い,-5.85,下落,2026-12-28,295.19,0.51,281.82,284.93,274.86,False,True,317.2,317.2,-6.89,False,False,False,,,,False
-sp,TPL,Texas Pacific Land Corporation,エネルギー,弱い,-0.24,下落,2026-12-28,282.13,1.06,269.17,309.93,371.93,False,False,370.0,370.0,31.83,False,False,False,,,,False
-sp,TXT,Textron,資本財,中くらい,5.88,下落,2026-12-28,82.36,-0.06,81.19,80.16,85.82,False,False,89.9,89.9,4.21,False,False,False,,,,False
-sp,TMO,Thermo Fisher Scientific,ヘルスケア,強い,9.21,上昇,2026-12-28,727.25,-0.14,697.1,683.9,580.46,True,True,728.27,729.68,-20.18,False,False,True,2026-09-16,648.43,,False
-sp,TJX,TJX Companies,一般消費財,中くらい,6.7,上昇,2026-12-28,140.74,0.83,138.68,137.33,147.8,False,False,148.57,148.57,5.02,False,False,False,,,,False
-sp,TKO,TKO Group Holdings,通信サービス,強い,10.21,上昇,2026-12-28,225.37,-0.74,208.69,191.94,192.29,False,True,227.64,227.64,-14.68,False,False,False,,,,False
-sp,TSCO,Tractor Supply,一般消費財,中くらい,6.7,上昇,2026-12-28,36.98,1.23,36.59,34.81,35.0,False,False,40.53,40.53,-5.35,False,False,False,,,,False
-sp,TT,Trane Technologies,資本財,中くらい,5.88,下落,2026-12-28,393.79,-0.89,403.35,428.05,449.29,False,False,484.13,484.13,14.09,False,False,False,,,,False
-sp,TDG,TransDigm Group,資本財,中くらい,5.88,下落,2026-12-28,1304.19,0.45,1226.97,1168.36,1202.97,False,False,1304.02,1307.31,-7.76,False,False,False,,,,False
-sp,TRV,Travelers Companies (The),金融,中くらい,2.01,上昇,2026-12-28,386.66,0.18,392.58,386.34,349.39,False,True,418.0,418.0,-9.64,False,False,True,2026-02-20,304.93,,False
-sp,TRMB,Trimble Inc.,情報技術,弱い,-5.85,下落,2026-12-28,57.77,-0.89,54.93,57.56,58.28,False,False,67.27,67.27,0.89,False,False,False,,,,False
-sp,TFC,Truist Financial,金融,中くらい,2.01,下落,2026-12-28,42.79,-0.14,44.41,46.87,48.61,False,False,52.26,52.26,13.61,False,False,False,,,,False
-sp,TWLO,Twilio,情報技術,弱い,-5.85,上昇,2026-12-28,174.23,-1.13,179.58,226.16,202.21,False,True,308.4,308.4,16.06,False,False,False,,,,False
-sp,TYL,Tyler Technologies,情報技術,弱い,-5.85,下落,2026-12-28,412.16,0.71,412.81,382.72,345.93,False,True,437.36,437.36,-16.07,False,False,True,2026-11-02,403.94,,False
-sp,TSN,Tyson Foods,生活必需品,中くらい,8.41,上昇,2026-12-28,64.08,0.63,63.11,57.93,59.44,False,True,65.75,65.75,-7.25,False,False,False,,,,False
-sp,USB,U.S. Bancorp,金融,中くらい,2.01,下落,2026-12-28,53.47,-0.17,54.96,57.78,58.16,False,False,62.56,62.56,8.78,False,False,False,,,,False
-sp,UBER,Uber,資本財,中くらい,5.88,下落,2026-12-28,60.86,-1.31,62.47,66.91,71.08,False,False,72.5,72.5,16.79,False,False,False,,,,False
-sp,UDR,"UDR, Inc.",不動産,強い,9.31,下落,2026-12-28,38.62,-0.23,36.92,35.58,36.66,False,False,38.71,38.83,-5.07,False,False,False,,,,False
-sp,ULTA,Ulta Beauty,一般消費財,中くらい,6.7,上昇,2026-12-28,604.03,-1.38,633.05,607.81,546.78,False,False,687.52,687.52,-9.48,False,False,True,2026-11-04,660.7,,False
-sp,UNP,Union Pacific Corporation,資本財,中くらい,5.88,上昇,2026-12-28,292.92,0.97,290.79,289.03,278.97,True,True,309.86,309.86,-4.76,False,False,False,,,,True
-sp,UAL,United Airlines Holdings,資本財,中くらい,5.88,上昇,2026-12-28,108.1,-0.18,106.42,107.52,108.33,False,True,122.08,122.08,0.21,False,False,False,,,,False
-sp,UPS,United Parcel Service,資本財,中くらい,5.88,上昇,2026-12-28,115.39,0.23,112.41,105.08,104.75,True,True,121.3,121.3,-9.22,False,False,False,,,,True
-sp,URI,United Rentals,資本財,中くらい,5.88,下落,2026-12-28,1137.0,-0.2,1086.2,1076.64,1016.5,True,True,1202.12,1202.12,-10.6,False,False,False,,,,True
-sp,UNH,UnitedHealth Group,ヘルスケア,強い,9.21,下落,2026-12-28,355.21,1.39,349.23,376.07,376.29,False,True,426.55,426.55,5.93,False,False,False,,,,False
-sp,UHS,Universal Health Services,ヘルスケア,強い,9.21,下落,2026-12-28,198.41,0.18,183.79,182.87,172.34,True,False,204.75,204.75,-13.14,False,False,False,,,,True
-sp,VLO,Valero Energy,エネルギー,弱い,-0.24,上昇,2026-12-28,366.07,0.15,345.84,380.43,315.26,False,True,461.52,461.52,-13.88,False,False,True,2025-09-03,155.38,,False
-sp,VEEV,Veeva Systems,ヘルスケア,強い,9.21,上昇,2026-12-28,277.66,1.2,270.61,285.37,226.19,False,True,325.99,325.99,-18.54,False,False,True,2026-10-13,301.63,,False
-sp,VTR,Ventas,不動産,強い,9.31,上昇,2026-12-28,92.41,-0.77,89.11,87.2,87.81,False,True,93.13,93.48,-4.98,False,False,False,,,,False
-sp,VLTO,Veralto,資本財,中くらい,5.88,上昇,2026-12-28,117.88,0.2,117.44,108.39,97.19,True,True,122.0,122.0,-17.56,False,False,True,2026-10-22,104.9,,False
-sp,VRSN,Verisign,情報技術,弱い,-5.85,上昇,2026-12-28,343.37,0.29,327.51,310.35,288.62,True,True,343.88,343.88,-15.95,False,False,True,2026-09-21,308.18,,False
-sp,VRSK,Verisk Analytics,資本財,中くらい,5.88,下落,2026-12-28,215.0,-0.21,206.64,193.12,187.32,True,True,216.42,216.42,-12.88,False,False,False,,,,True
-sp,VZ,Verizon,通信サービス,強い,10.21,上昇,2026-12-28,51.33,0.08,48.46,46.76,47.04,False,False,51.42,51.68,-8.35,False,False,False,,,,False
-sp,VRTX,Vertex Pharmaceuticals,ヘルスケア,強い,9.21,上昇,2026-12-28,522.51,-0.55,531.12,525.53,491.5,False,True,571.75,571.75,-5.93,False,False,True,2026-06-24,475.2,,False
-sp,VRT,Vertiv,資本財,中くらい,5.88,上昇,2026-12-28,187.58,1.09,183.57,211.08,264.29,False,False,258.1,258.1,40.9,False,False,False,,,,False
-sp,VTRS,Viatris,ヘルスケア,強い,9.21,上昇,2026-12-28,19.38,-1.02,19.73,18.85,16.94,False,True,21.2,21.2,-12.59,False,False,True,2025-11-11,11.2,,False
-sp,VICI,Vici Properties,不動産,強い,9.31,下落,2026-12-28,24.25,0.66,24.18,23.99,26.04,False,False,25.73,25.73,7.39,False,False,False,,,,False
-sp,V,Visa Inc.,金融,中くらい,2.01,上昇,2026-12-28,447.08,-0.07,428.96,405.66,362.57,True,True,447.54,448.63,-18.9,False,False,True,2026-07-28,366.59,,False
-sp,VST,Vistra Corp.,公益,強い,12.34,下落,2026-12-28,147.99,-0.5,132.7,138.48,147.41,False,False,168.75,168.75,-0.39,False,False,False,,,,False
-sp,VMRK,Vivmark Residential,不動産,強い,9.31,下落,2026-12-28,68.47,-0.36,65.83,63.57,64.52,False,True,68.72,68.79,-5.77,False,False,False,,,,False
-sp,VMC,Vulcan Materials Company,素材,弱い,-0.66,下落,2026-12-28,288.13,0.66,283.85,268.33,276.52,False,False,303.11,303.11,-4.03,False,False,False,,,,False
-sp,WRB,W. R. Berkley Corporation,金融,中くらい,2.01,上昇,2026-12-28,74.9,0.05,75.6,73.65,70.46,False,True,79.78,79.78,-5.93,False,False,True,2026-11-04,76.71,,False
-sp,GWW,W. W. Grainger,資本財,中くらい,5.88,上昇,2026-12-28,1423.18,-0.7,1425.46,1370.54,1298.67,False,True,1521.41,1521.41,-8.75,False,False,True,2026-05-07,1234.1,,False
-sp,WAB,Wabtec,資本財,中くらい,5.88,上昇,2026-12-28,290.06,-0.26,287.9,287.1,276.35,True,True,307.96,307.96,-4.73,False,False,False,,,,True
-sp,WMT,Walmart,生活必需品,中くらい,8.41,上昇,2026-12-28,124.33,-0.3,125.6,119.35,118.82,False,False,133.19,133.19,-4.43,False,False,False,,,,False
-sp,DIS,Walt Disney Company (The),通信サービス,強い,10.21,上昇,2026-12-28,135.3,-0.71,129.63,116.78,107.13,True,True,136.64,136.64,-20.82,False,False,True,2026-10-22,113.13,,False
-sp,WM,Waste Management,資本財,中くらい,5.88,上昇,2026-12-28,242.98,0.6,241.2,229.34,226.91,True,True,249.92,249.92,-6.61,False,False,False,,,,True
-sp,WAT,Waters Corporation,ヘルスケア,強い,9.21,上昇,2026-12-28,485.06,-0.22,472.31,453.67,393.53,True,True,492.17,492.17,-18.87,False,False,True,2026-08-04,396.08,,False
-sp,WEC,WEC Energy Group,公益,強い,12.34,上昇,2026-12-28,117.9,0.03,117.03,111.55,112.31,False,True,121.5,121.5,-4.74,False,False,False,,,,False
-sp,WFC,Wells Fargo,金融,中くらい,2.01,下落,2026-12-28,79.61,-0.29,78.91,82.07,82.47,False,False,89.58,89.58,3.59,False,False,False,,,,False
-sp,WELL,Welltower,不動産,強い,9.31,上昇,2026-12-28,265.3,-0.57,251.94,240.82,228.33,True,True,266.83,267.67,-13.94,False,False,True,2023-04-28,79.22,,False
-sp,WST,West Pharmaceutical Services,ヘルスケア,強い,9.21,上昇,2026-12-28,380.36,-0.83,373.85,381.72,340.98,False,True,438.27,438.27,-10.35,False,False,True,2026-06-09,334.66,,False
-sp,WDC,Western Digital,情報技術,弱い,-5.85,上昇,2026-12-28,358.47,-0.36,322.31,358.73,428.47,False,True,463.55,447.71,19.53,False,False,False,,,,False
-sp,WY,Weyerhaeuser,不動産,強い,9.31,下落,2026-12-28,19.49,0.67,19.93,20.05,22.58,False,False,22.25,22.25,15.87,False,False,False,,,,False
-sp,WSM,"Williams-Sonoma, Inc.",一般消費財,中くらい,6.7,下落,2026-12-28,175.39,-0.95,190.64,225.79,215.9,False,False,274.45,274.45,23.1,False,False,False,,,,False
-sp,WMB,Williams Companies,エネルギー,弱い,-0.24,下落,2026-12-28,74.21,-0.8,70.6,70.56,72.37,False,False,76.0,76.0,-2.48,False,False,False,,,,False
-sp,WTW,Willis Towers Watson,金融,中くらい,2.01,上昇,2026-12-28,356.28,0.17,349.13,325.56,303.65,True,True,361.84,361.84,-14.77,False,False,False,,,,True
-sp,WDAY,"Workday, Inc.",情報技術,弱い,-5.85,下落,2026-12-28,166.35,-0.41,170.06,185.22,159.65,False,True,212.91,212.91,-4.03,False,False,False,,,,False
-sp,WYNN,Wynn Resorts,一般消費財,中くらい,6.7,下落,2026-12-28,81.13,0.32,82.89,80.53,93.09,False,False,89.63,89.63,14.74,False,False,False,,,,False
-sp,XEL,Xcel Energy,公益,強い,12.34,上昇,2026-12-28,79.64,-0.72,79.5,77.02,78.38,False,False,82.96,82.96,-1.58,False,False,False,,,,False
-sp,XYL,Xylem Inc.,資本財,中くらい,5.88,下落,2026-12-28,98.36,-0.15,96.61,99.75,110.22,False,False,110.29,110.29,12.06,False,False,False,,,,False
-sp,YUM,Yum! Brands,一般消費財,中くらい,6.7,上昇,2026-12-28,165.72,-1.29,166.21,154.57,154.38,False,True,171.65,171.65,-6.85,False,False,False,,,,False
-sp,ZBRA,Zebra Technologies,情報技術,弱い,-5.85,上昇,2026-12-28,334.51,2.64,321.2,346.34,296.2,False,True,392.78,392.78,-11.45,True,False,True,2026-07-31,293.82,,False
-sp,ZBH,Zimmer Biomet,ヘルスケア,強い,9.21,上昇,2026-12-28,106.03,-0.56,106.19,99.63,94.15,False,True,112.55,112.55,-11.2,False,False,False,,,,False
-sp,ZTS,Zoetis,ヘルスケア,強い,9.21,下落,2026-12-28,84.33,-0.02,81.09,78.41,85.06,False,False,89.29,89.29,0.86,False,False,False,,,,False
+sp,MMM,3M,資本財,中くらい,5.61,上昇,2026-12-29,189.55,0.12,187.27,177.15,165.9,True,True,196.9,196.9,-12.48,False,False,False,,,,True
+sp,AOS,A. O. Smith,資本財,中くらい,5.61,上昇,2026-12-29,61.24,-0.68,63.68,61.44,61.29,False,False,68.25,68.25,0.09,False,False,False,,,,False
+sp,ABT,Abbott Laboratories,ヘルスケア,強い,9.04,下落,2026-12-29,106.75,-0.72,105.42,104.4,100.57,True,False,117.07,117.07,-5.78,False,False,False,,,,True
+sp,ABBV,AbbVie,ヘルスケア,強い,9.04,上昇,2026-12-29,293.65,0.15,289.42,282.47,250.15,True,True,302.98,302.98,-14.81,False,False,True,2026-07-28,263.2,,False
+sp,ACN,Accenture,情報技術,弱い,-6.1,下落,2026-12-29,228.61,0.52,233.37,225.6,192.37,False,True,271.76,271.76,-15.85,False,False,True,2026-11-02,260.94,,False
+sp,ADBE,Adobe Inc.,情報技術,弱い,-6.1,下落,2026-12-29,204.12,-1.51,213.36,233.61,239.9,False,False,272.1,272.1,17.53,False,False,False,,,,False
+sp,AMD,Advanced Micro Devices,情報技術,弱い,-6.1,下落,2026-12-29,481.76,-0.49,452.61,519.6,460.95,False,True,658.52,658.52,-4.32,False,False,False,,,,False
+sp,AFL,Aflac,金融,中くらい,2.06,上昇,2026-12-29,117.04,0.13,119.91,119.68,117.92,False,True,131.19,131.19,0.75,False,False,False,,,,False
+sp,A,Agilent Technologies,ヘルスケア,強い,9.04,上昇,2026-12-29,185.11,0.15,181.89,174.69,146.51,True,True,188.99,188.99,-20.86,False,False,True,2026-08-19,155.41,,False
+sp,APD,Air Products,素材,弱い,0.37,上昇,2026-12-29,296.43,-0.09,302.82,298.72,296.12,False,True,325.29,325.29,-0.1,False,False,False,,,,False
+sp,ABNB,Airbnb,一般消費財,中くらい,5.91,上昇,2026-12-29,181.57,-0.48,182.34,173.88,157.2,False,True,197.87,197.87,-13.42,False,False,True,2026-04-20,143.59,,False
+sp,AKAM,Akamai Technologies,情報技術,弱い,-6.1,上昇,2026-12-29,120.58,2.81,107.08,100.6,112.47,False,True,121.44,121.44,-6.73,False,False,False,,,,False
+sp,ALB,Albemarle Corporation,素材,弱い,0.37,下落,2026-12-29,81.97,-0.77,81.75,93.66,132.53,False,False,107.59,107.59,61.67,False,False,False,,,,False
+sp,ALGN,Align Technology,ヘルスケア,強い,9.04,下落,2026-12-29,145.47,-0.32,151.81,152.27,164.64,False,False,177.04,177.04,13.18,False,False,False,,,,False
+sp,ALLE,Allegion,資本財,中くらい,5.61,上昇,2026-12-29,182.37,0.12,185.96,174.09,155.25,False,True,195.51,195.51,-14.87,False,False,True,2026-10-23,178.98,,False
+sp,LNT,Alliant Energy,公益,強い,10.28,上昇,2026-12-29,70.54,-0.95,71.49,69.41,71.09,False,False,75.12,75.12,0.79,False,False,False,,,,False
+sp,ALL,Allstate,金融,中くらい,2.06,上昇,2026-12-29,264.14,0.15,261.38,252.15,239.94,True,True,281.11,281.11,-9.16,False,False,False,,,,True
+sp,GOOGL,Alphabet Inc. (Class A),通信サービス,強い,10.49,下落,2026-12-29,287.81,-0.81,282.67,309.09,333.76,False,False,359.4,359.4,15.96,False,False,False,,,,False
+sp,GOOG,Alphabet Inc. (Class C),通信サービス,強い,10.49,下落,2026-12-29,283.9,-0.65,279.03,305.86,331.16,False,False,355.25,355.25,16.64,False,False,False,,,,False
+sp,MO,Altria,生活必需品,中くらい,8.21,上昇,2026-12-29,77.36,-0.25,76.59,74.19,71.11,True,True,80.31,80.31,-8.08,False,False,True,2026-10-22,76.07,,False
+sp,AMZN,Amazon,一般消費財,中くらい,5.91,上昇,2026-12-29,273.22,-0.3,259.73,256.6,251.54,True,True,275.6,275.6,-7.94,False,False,False,,,,True
+sp,AMCR,Amcor,素材,弱い,0.37,下落,2026-12-29,41.29,0.12,42.88,43.47,42.52,False,False,49.71,49.71,2.98,False,False,False,,,,False
+sp,AEE,Ameren,公益,強い,10.28,上昇,2026-12-29,108.63,-0.77,110.26,107.64,109.11,False,False,115.93,115.93,0.44,False,False,False,,,,False
+sp,AEP,American Electric Power,公益,強い,10.28,下落,2026-12-29,125.63,-1.0,125.96,125.14,128.3,False,False,132.17,132.17,2.12,False,False,False,,,,False
+sp,AXP,American Express,金融,中くらい,2.06,下落,2026-12-29,306.92,0.02,306.07,311.6,320.73,False,False,343.89,343.89,4.5,False,False,False,,,,False
+sp,AIG,American International Group,金融,中くらい,2.06,上昇,2026-12-29,77.81,-0.03,77.88,78.35,77.27,False,False,83.91,83.91,-0.69,False,False,False,,,,False
+sp,AMT,American Tower,不動産,強い,8.76,上昇,2026-12-29,202.6,-0.85,191.1,183.47,178.88,True,True,205.38,205.38,-11.71,False,False,True,2026-12-24,204.29,,False
+sp,AWK,American Water Works,公益,強い,10.28,上昇,2026-12-29,151.79,-1.26,154.13,143.88,136.57,False,True,160.49,160.49,-10.03,False,False,True,2026-11-04,149.63,,False
+sp,AMP,Ameriprise Financial,金融,中くらい,2.06,下落,2026-12-29,479.55,-0.6,484.51,498.42,493.62,False,True,539.78,539.78,2.93,False,False,False,,,,False
+sp,AME,Ametek,資本財,中くらい,5.61,下落,2026-12-29,240.59,-0.72,235.52,240.4,235.83,False,True,255.41,255.41,-1.98,False,False,False,,,,False
+sp,AMGN,Amgen,ヘルスケア,強い,9.04,上昇,2026-12-29,475.9,0.23,472.98,444.62,395.59,True,True,488.53,488.53,-16.88,False,False,True,2026-07-02,374.15,,False
+sp,APH,Amphenol,情報技術,弱い,-6.1,上昇,2026-12-29,78.6,-0.51,77.1,79.33,76.43,False,True,89.93,89.93,-2.76,False,False,False,,,,False
+sp,ADI,Analog Devices,情報技術,弱い,-6.1,下落,2026-12-29,359.71,-0.75,349.45,380.24,379.85,False,True,433.72,433.72,5.6,False,False,False,,,,False
+sp,AON,Aon plc,金融,中くらい,2.06,上昇,2026-12-29,329.87,-0.12,329.92,312.1,325.88,False,False,351.34,351.34,-1.21,False,False,False,,,,False
+sp,APA,APA Corporation,エネルギー,弱い,1.56,上昇,2026-12-29,42.94,1.26,43.09,45.27,40.87,False,True,52.96,52.96,-4.82,False,False,False,,,,False
+sp,APO,Apollo Global Management,金融,中くらい,2.06,上昇,2026-12-29,116.55,-1.24,116.71,117.68,122.29,False,True,127.49,127.49,4.92,False,False,False,,,,False
+sp,AAPL,Apple Inc.,情報技術,弱い,-6.1,上昇,2026-12-29,343.68,-0.02,344.58,342.73,313.22,False,True,360.83,360.83,-8.86,False,False,True,2026-05-06,287.51,,False
+sp,AMAT,Applied Materials,情報技術,弱い,-6.1,上昇,2026-12-29,300.85,-1.03,316.34,389.21,442.49,False,False,547.25,546.0,47.08,False,False,False,,,,False
+sp,APP,AppLovin,通信サービス,強い,10.49,下落,2026-12-29,495.58,-0.7,438.88,352.46,404.56,False,True,509.68,509.68,-18.37,False,False,False,,,,False
+sp,APTV,Aptiv,一般消費財,中くらい,5.91,下落,2026-12-29,37.27,-1.22,36.96,40.77,51.76,False,False,46.08,46.08,38.89,False,False,False,,,,False
+sp,ACGL,Arch Capital Group,金融,中くらい,2.06,上昇,2026-12-29,103.55,-0.15,103.98,102.09,98.62,False,True,113.63,113.63,-4.76,False,False,True,2026-11-02,109.31,,False
+sp,ADM,Archer Daniels Midland,生活必需品,中くらい,8.21,上昇,2026-12-29,62.46,-0.45,63.92,73.36,76.17,False,False,84.28,84.28,21.94,False,False,False,,,,False
+sp,ARES,Ares Management,金融,中くらい,2.06,上昇,2026-12-29,130.28,-0.64,131.61,126.45,124.79,False,True,141.91,141.91,-4.22,False,False,False,,,,False
+sp,ANET,Arista Networks,情報技術,弱い,-6.1,上昇,2026-12-29,235.38,0.29,201.6,195.21,176.83,True,True,236.23,237.46,-24.87,False,False,True,2026-12-24,234.54,,False
+sp,AJG,Arthur J. Gallagher & Co.,金融,中くらい,2.06,上昇,2026-12-29,287.35,-0.14,283.58,264.51,242.68,True,True,297.22,297.22,-15.55,False,False,True,2026-11-04,288.38,,False
+sp,AIZ,Assurant,金融,中くらい,2.06,上昇,2026-12-29,305.07,-0.2,309.67,295.16,270.94,False,True,330.0,330.0,-11.19,False,False,True,2026-05-11,244.14,,False
+sp,T,AT&T,通信サービス,強い,10.49,上昇,2026-12-29,24.43,-0.18,23.12,23.18,24.16,False,False,24.97,24.97,-1.12,False,False,False,,,,False
+sp,ATO,Atmos Energy,公益,強い,10.28,上昇,2026-12-29,165.65,-0.69,168.07,166.79,173.01,False,False,181.51,181.51,4.45,False,False,False,,,,False
+sp,ADSK,Autodesk,情報技術,弱い,-6.1,上昇,2026-12-29,215.92,-0.45,232.19,236.21,232.9,False,False,279.24,279.24,7.86,False,False,False,,,,False
+sp,ADP,Automatic Data Processing,資本財,中くらい,5.61,上昇,2026-12-29,319.53,0.09,313.66,294.59,256.6,True,True,327.22,327.22,-19.69,False,False,True,2026-08-24,283.01,,False
+sp,AZO,AutoZone,一般消費財,中くらい,5.91,下落,2026-12-29,3066.73,0.38,3121.42,3077.31,3155.92,False,False,3426.13,3426.13,2.91,False,False,False,,,,False
+sp,AVY,Avery Dennison,素材,弱い,0.37,上昇,2026-12-29,174.93,-0.46,180.69,178.63,170.97,False,False,195.34,195.34,-2.26,False,False,True,2026-11-02,187.01,,False
+sp,AXON,Axon Enterprise,資本財,中くらい,5.61,下落,2026-12-29,432.45,0.1,389.54,395.5,450.06,False,False,458.67,458.67,4.07,False,False,False,,,,False
+sp,BKR,Baker Hughes,エネルギー,弱い,1.56,下落,2026-12-29,48.68,-0.02,47.37,51.75,58.02,False,False,59.09,59.09,19.18,False,False,False,,,,False
+sp,BALL,Ball Corporation,素材,弱い,0.37,上昇,2026-12-29,65.23,-0.11,64.89,62.98,61.41,True,False,69.58,69.58,-5.85,False,False,False,,,,True
+sp,BAC,Bank of America,金融,中くらい,2.06,下落,2026-12-29,47.16,-0.14,46.91,50.76,54.17,False,False,54.93,54.93,14.85,False,False,False,,,,False
+sp,BAX,Baxter International,ヘルスケア,強い,9.04,上昇,2026-12-29,25.93,-1.43,26.13,25.14,22.54,False,True,27.59,27.59,-13.04,False,False,True,2026-07-28,24.37,,False
+sp,BDX,Becton Dickinson,ヘルスケア,強い,9.04,上昇,2026-12-29,213.02,-0.01,212.63,200.51,174.73,True,True,222.78,222.78,-17.97,False,False,True,2026-10-15,193.76,,False
+sp,BRK.B,Berkshire Hathaway,金融,中くらい,2.06,上昇,2026-12-29,587.89,-0.22,574.73,549.48,512.37,True,True,596.92,596.92,-12.85,False,False,True,2026-10-20,539.82,,False
+sp,BBY,Best Buy,一般消費財,中くらい,5.91,上昇,2026-12-29,94.56,-0.44,98.11,95.84,81.94,False,True,107.54,107.54,-13.35,False,False,True,2026-07-28,89.47,,False
+sp,BIIB,Biogen,ヘルスケア,強い,9.04,上昇,2026-12-29,300.85,-0.91,289.27,254.31,219.17,True,True,310.84,310.84,-27.15,False,False,True,2025-11-12,161.48,,False
+sp,BLK,BlackRock,金融,中くらい,2.06,上昇,2026-12-29,1137.44,-0.36,1127.58,1122.8,1079.54,True,True,1242.12,1242.12,-5.09,False,False,False,,,,True
+sp,BX,Blackstone Inc.,金融,中くらい,2.06,下落,2026-12-29,114.34,-0.79,116.54,116.87,121.7,False,False,127.67,127.67,6.44,False,False,False,,,,False
+sp,XYZ,"Block, Inc.",金融,中くらい,2.06,上昇,2026-12-29,73.77,-1.36,75.38,77.09,74.76,False,True,89.39,89.39,1.35,False,False,False,,,,False
+sp,BE,Bloom Energy,資本財,中くらい,5.61,下落,2026-12-29,216.89,1.28,196.52,221.52,229.1,False,True,300.8,300.8,5.63,False,False,False,,,,False
+sp,BNY,BNY Mellon,金融,中くらい,2.06,下落,2026-12-29,141.58,-0.33,142.99,146.12,144.58,False,True,155.05,155.05,2.12,False,False,False,,,,False
+sp,BA,Boeing,資本財,中くらい,5.61,下落,2026-12-29,161.87,0.08,162.29,176.82,203.02,False,False,196.93,195.23,25.42,False,False,False,,,,False
+sp,BKNG,Booking Holdings,一般消費財,中くらい,5.91,下落,2026-12-29,149.49,-1.38,150.37,156.73,171.27,False,False,174.3,174.3,14.57,False,False,False,,,,False
+sp,BSX,Boston Scientific,ヘルスケア,強い,9.04,下落,2026-12-29,46.31,-1.54,44.93,44.2,49.48,False,False,47.21,47.21,6.83,False,False,False,,,,False
+sp,BMY,Bristol Myers Squibb,ヘルスケア,強い,9.04,下落,2026-12-29,56.36,-1.0,59.12,60.67,60.22,False,False,65.54,65.54,6.85,False,False,False,,,,False
+sp,AVGO,Broadcom,情報技術,弱い,-6.1,下落,2026-12-29,404.88,0.19,349.69,345.04,370.13,False,True,404.65,405.65,-8.58,False,False,False,,,,False
+sp,BR,Broadridge Financial Solutions,資本財,中くらい,5.61,上昇,2026-12-29,197.39,-0.02,190.21,180.09,166.03,True,True,199.9,199.9,-15.89,False,False,True,2026-11-04,189.29,,False
+sp,BRO,Brown & Brown,金融,中くらい,2.06,上昇,2026-12-29,74.13,-0.27,74.33,69.7,66.9,False,True,78.88,78.88,-9.75,False,False,False,,,,False
+sp,BF.B,Brown–Forman,生活必需品,中くらい,8.21,上昇,2026-12-29,27.22,-1.05,28.5,28.23,27.31,False,True,31.64,31.64,0.35,False,False,False,,,,False
+sp,BG,Bunge Global,生活必需品,中くらい,8.21,下落,2026-12-29,88.53,-0.62,88.82,99.19,112.01,False,False,110.0,110.0,26.52,False,False,False,,,,False
+sp,BXP,"BXP, Inc.",不動産,強い,8.76,下落,2026-12-29,63.62,-1.03,62.96,62.33,62.53,False,True,67.02,67.02,-1.71,False,False,False,,,,False
+sp,CHRW,C.H. Robinson,資本財,中くらい,5.61,下落,2026-12-29,147.16,-0.19,144.17,141.82,160.66,False,False,158.35,149.49,9.17,False,False,False,,,,False
+sp,CDNS,Cadence Design Systems,情報技術,弱い,-6.1,下落,2026-12-29,277.7,-0.26,300.3,314.96,329.28,False,True,361.91,361.91,18.57,False,False,False,,,,False
+sp,CPT,Camden Property Trust,不動産,強い,8.76,下落,2026-12-29,101.13,-0.82,98.37,98.94,104.2,False,False,106.61,106.61,3.04,False,False,False,,,,False
+sp,COF,Capital One,金融,中くらい,2.06,下落,2026-12-29,170.4,-0.54,174.5,190.81,195.86,False,False,215.15,215.15,14.94,False,False,False,,,,False
+sp,CAH,Cardinal Health,ヘルスケア,強い,9.04,上昇,2026-12-29,280.14,0.13,271.95,255.95,232.76,True,True,286.29,286.29,-16.91,False,False,True,2026-06-24,233.01,,False
+sp,CCL,Carnival Corporation,一般消費財,中くらい,5.91,上昇,2026-12-29,29.67,-0.84,29.3,27.39,26.96,True,True,31.77,31.77,-9.12,False,False,False,,,,True
+sp,CARR,Carrier Global,資本財,中くらい,5.61,下落,2026-12-29,50.41,-0.45,52.01,53.86,60.11,False,False,57.99,57.99,19.24,False,False,False,,,,False
+sp,CVNA,Carvana,一般消費財,中くらい,5.91,下落,2026-12-29,79.72,-0.25,75.39,68.76,68.99,False,True,82.1,82.1,-13.46,False,False,False,,,,False
+sp,CASY,Casey's,生活必需品,中くらい,8.21,上昇,2026-12-29,776.58,0.1,736.51,682.86,755.27,False,True,797.55,797.55,-2.74,False,False,False,,,,False
+sp,CAT,Caterpillar Inc.,資本財,中くらい,5.61,上昇,2026-12-29,586.18,-0.02,565.43,664.62,782.45,False,False,876.95,876.95,33.48,False,False,False,,,,False
+sp,CBOE,Cboe Global Markets,金融,中くらい,2.06,上昇,2026-12-29,377.21,0.46,369.42,331.44,309.39,True,True,391.37,391.37,-17.98,False,False,True,2026-11-02,349.22,,False
+sp,CBRE,CBRE Group,不動産,強い,8.76,下落,2026-12-29,139.43,-0.4,135.89,133.76,137.87,False,False,144.5,144.5,-1.11,False,False,False,,,,False
+sp,CDW,CDW Corporation,情報技術,弱い,-6.1,上昇,2026-12-29,187.2,-0.78,178.16,161.09,142.35,True,True,191.35,191.35,-23.96,False,False,True,2026-10-21,158.28,,False
+sp,COR,Cencora,ヘルスケア,強い,9.04,上昇,2026-12-29,365.38,0.0,355.06,337.99,315.8,True,False,367.04,367.04,-13.57,False,False,True,2026-11-04,354.0,,False
+sp,CNC,Centene Corporation,ヘルスケア,強い,9.04,上昇,2026-12-29,64.7,0.55,63.32,66.05,60.08,False,True,78.08,78.08,-7.16,False,False,False,,,,False
+sp,CNP,CenterPoint Energy,公益,強い,10.28,下落,2026-12-29,40.48,-0.77,40.47,39.84,41.38,False,False,42.76,42.76,2.21,False,False,False,,,,False
+sp,CF,CF Industries,素材,弱い,0.37,上昇,2026-12-29,112.77,1.08,113.85,117.66,119.73,False,True,126.29,126.29,6.17,False,False,False,,,,False
+sp,CRL,Charles River Laboratories,ヘルスケア,強い,9.04,上昇,2026-12-29,360.51,-0.24,344.15,325.35,252.62,True,True,379.63,379.63,-29.93,False,False,True,2026-07-28,240.43,,False
+sp,SCHW,Charles Schwab Corporation,金融,中くらい,2.06,上昇,2026-12-29,95.25,0.05,92.8,94.44,96.37,False,False,98.78,98.78,1.18,False,False,False,,,,False
+sp,CHTR,Charter Communications,通信サービス,強い,10.49,上昇,2026-12-29,185.42,-0.05,165.96,134.08,151.56,False,False,186.62,186.93,-18.26,False,False,False,,,,False
+sp,LNG,Cheniere Energy,エネルギー,弱い,1.56,上昇,2026-12-29,316.33,0.69,312.66,295.11,273.11,True,True,330.73,330.73,-13.66,False,False,True,2026-08-20,279.17,,False
+sp,CVX,Chevron Corporation,エネルギー,弱い,1.56,上昇,2026-12-29,215.25,0.96,207.49,212.75,199.25,False,True,236.48,236.48,-7.44,False,False,False,,,,False
+sp,CMG,Chipotle Mexican Grill,一般消費財,中くらい,5.91,上昇,2026-12-29,37.09,0.67,37.49,34.17,33.84,False,True,41.03,41.03,-8.74,False,False,True,2026-12-01,38.34,,False
+sp,CB,Chubb Limited,金融,中くらい,2.06,上昇,2026-12-29,363.66,-0.04,366.47,357.13,343.17,False,True,384.26,384.26,-5.63,False,False,True,2026-11-04,374.17,,False
+sp,CHD,Church & Dwight,生活必需品,中くらい,8.21,上昇,2026-12-29,108.34,-0.08,111.25,105.77,100.22,False,True,115.5,115.5,-7.49,False,False,True,2026-11-04,112.03,,False
+sp,CIEN,Ciena,情報技術,弱い,-6.1,下落,2026-12-29,262.75,-1.34,268.65,313.07,399.91,False,False,454.73,454.73,52.2,False,False,False,,,,False
+sp,CI,Cigna,ヘルスケア,強い,9.04,下落,2026-12-29,265.15,-0.11,264.45,280.18,280.81,False,False,318.05,318.05,5.9,False,False,False,,,,False
+sp,CINF,Cincinnati Financial,金融,中くらい,2.06,上昇,2026-12-29,180.98,-0.11,182.96,177.32,172.37,False,True,195.72,195.72,-4.76,False,False,True,2026-11-04,190.48,,False
+sp,CTAS,Cintas,資本財,中くらい,5.61,上昇,2026-12-29,228.73,-0.34,223.72,215.28,195.8,True,True,233.46,233.46,-14.4,False,False,True,2026-10-21,220.15,,False
+sp,CSCO,Cisco,情報技術,弱い,-6.1,上昇,2026-12-29,134.46,1.71,115.62,109.38,107.2,True,True,133.97,134.55,-20.27,False,True,True,2026-12-24,133.23,,False
+sp,C,Citigroup,金融,中くらい,2.06,下落,2026-12-29,111.83,-0.2,112.32,121.27,126.91,False,True,133.5,133.5,13.48,False,False,False,,,,False
+sp,CFG,Citizens Financial Group,金融,中くらい,2.06,下落,2026-12-29,55.65,-0.29,57.49,62.23,65.01,False,False,67.6,67.6,16.82,False,False,False,,,,False
+sp,CLX,Clorox,生活必需品,中くらい,8.21,上昇,2026-12-29,103.09,-0.76,109.22,96.71,97.67,False,False,115.67,115.67,-5.27,False,False,False,,,,False
+sp,CME,CME Group,金融,中くらい,2.06,上昇,2026-12-29,322.78,0.29,316.29,298.38,282.68,True,True,324.49,324.49,-12.42,False,False,True,2026-12-02,323.63,,False
+sp,CMS,CMS Energy,公益,強い,10.28,下落,2026-12-29,70.34,-0.92,70.26,68.28,71.72,False,False,72.35,72.35,1.96,False,False,False,,,,False
+sp,KO,Coca-Cola Company (The),生活必需品,中くらい,8.21,上昇,2026-12-29,94.15,-0.75,94.85,92.82,85.88,False,True,100.56,100.56,-8.78,False,False,True,2026-01-27,73.55,,False
+sp,CTSH,Cognizant,情報技術,弱い,-6.1,下落,2026-12-29,61.1,0.07,61.64,62.13,56.99,False,False,73.92,73.92,-6.73,False,False,False,,,,False
+sp,COHR,Coherent Corp.,情報技術,弱い,-6.1,下落,2026-12-29,251.81,-0.08,248.79,253.69,296.87,False,True,341.76,341.76,17.9,False,False,False,,,,False
+sp,COIN,Coinbase,金融,中くらい,2.06,下落,2026-12-29,97.03,-1.07,99.28,142.29,162.62,False,False,200.35,192.8,67.59,False,False,False,,,,False
+sp,CL,Colgate-Palmolive,生活必需品,中くらい,8.21,上昇,2026-12-29,95.01,-0.74,97.1,93.74,90.77,False,True,101.81,101.81,-4.46,False,False,True,2026-11-04,98.76,,False
+sp,CMCSA,Comcast,通信サービス,強い,10.49,上昇,2026-12-29,27.5,-0.13,26.08,23.97,25.09,False,False,27.69,27.69,-8.74,False,False,False,,,,False
+sp,FIX,Comfort Systems USA,資本財,中くらい,5.61,上昇,2026-12-29,1174.52,-0.97,1163.03,1330.94,1577.05,False,False,1835.04,1835.04,34.27,False,False,False,,,,False
+sp,COP,ConocoPhillips,エネルギー,弱い,1.56,上昇,2026-12-29,139.33,1.24,134.0,136.26,126.73,False,True,154.28,154.28,-9.04,False,False,False,,,,False
+sp,ED,Consolidated Edison,公益,強い,10.28,上昇,2026-12-29,116.97,-0.69,117.8,113.48,110.88,False,True,122.75,122.75,-5.2,False,False,False,,,,False
+sp,STZ,Constellation Brands,生活必需品,中くらい,8.21,下落,2026-12-29,130.38,-0.41,139.41,132.91,138.6,False,False,149.47,149.47,6.3,False,False,False,,,,False
+sp,CEG,Constellation Energy,公益,強い,10.28,下落,2026-12-29,279.55,1.63,254.79,262.41,272.23,False,False,309.8,309.8,-2.62,False,False,False,,,,False
+sp,COO,Cooper Companies (The),ヘルスケア,強い,9.04,下落,2026-12-29,58.05,-0.85,59.71,58.81,64.85,False,False,65.53,65.53,11.72,False,False,False,,,,False
+sp,CPRT,Copart,資本財,中くらい,5.61,下落,2026-12-29,33.95,-0.01,31.89,30.19,31.03,False,False,34.22,34.22,-8.62,False,False,False,,,,False
+sp,GLW,Corning Inc.,情報技術,弱い,-6.1,上昇,2026-12-29,105.6,-1.37,107.65,126.26,152.74,False,False,170.63,170.63,44.64,False,False,False,,,,False
+sp,CPAY,Corpay,金融,中くらい,2.06,上昇,2026-12-29,467.74,-0.51,456.59,427.91,380.2,True,True,479.53,479.53,-18.72,False,False,True,2026-05-29,361.8,,False
+sp,CSGP,CoStar Group,不動産,強い,8.76,上昇,2026-12-29,31.73,-0.33,32.25,30.84,32.48,False,False,35.63,35.63,2.36,False,False,False,,,,False
+sp,COST,Costco,生活必需品,中くらい,8.21,上昇,2026-12-29,1051.49,-0.15,1064.18,1012.55,987.38,False,True,1123.67,1123.67,-6.1,False,False,False,,,,False
+sp,CRH,CRH plc,素材,弱い,0.37,下落,2026-12-29,88.4,-0.39,91.08,88.68,98.64,False,False,100.17,100.17,11.58,False,False,False,,,,False
+sp,CRWD,CrowdStrike,情報技術,弱い,-6.1,上昇,2026-12-29,262.14,1.1,241.84,245.31,193.71,False,True,286.99,286.99,-26.1,False,False,True,2026-07-14,210.73,,False
+sp,CCI,Crown Castle,不動産,強い,8.76,下落,2026-12-29,91.65,-0.2,86.68,81.8,82.24,False,False,93.5,93.5,-10.27,False,False,False,,,,False
+sp,CSX,CSX Corporation,資本財,中くらい,5.61,上昇,2026-12-29,49.91,0.19,49.76,49.36,47.67,True,True,53.31,53.31,-4.49,False,False,False,,,,True
+sp,CMI,Cummins,資本財,中くらい,5.61,下落,2026-12-29,451.73,-0.31,437.19,481.52,576.0,False,False,548.42,548.42,27.51,False,False,False,,,,False
+sp,CVS,CVS Health,ヘルスケア,強い,9.04,上昇,2026-12-29,80.04,0.06,81.03,85.96,89.79,False,True,95.26,95.26,12.18,False,False,False,,,,False
+sp,DHR,Danaher Corporation,ヘルスケア,強い,9.04,上昇,2026-12-29,238.26,-0.35,230.88,226.82,204.24,True,True,240.42,240.42,-14.28,False,False,True,2026-10-15,231.5,,False
+sp,DRI,Darden Restaurants,一般消費財,中くらい,5.91,上昇,2026-12-29,245.41,-0.23,239.31,222.72,211.11,True,True,250.53,250.53,-13.98,False,False,True,2026-12-02,244.79,,False
+sp,DDOG,Datadog,情報技術,弱い,-6.1,下落,2026-12-29,195.86,0.68,184.16,220.24,210.62,False,True,300.68,300.68,7.54,False,False,False,,,,False
+sp,DVA,DaVita,ヘルスケア,強い,9.04,上昇,2026-12-29,164.93,-0.32,161.88,174.61,183.33,False,True,196.97,196.97,11.16,False,False,False,,,,False
+sp,DECK,Deckers Brands,一般消費財,中くらい,5.91,下落,2026-12-29,74.4,-0.69,78.06,81.02,93.43,False,False,91.7,91.7,25.58,False,False,False,,,,False
+sp,DE,Deere & Company,資本財,中くらい,5.61,上昇,2026-12-29,636.66,-0.41,638.75,655.54,618.48,False,True,698.91,698.91,-2.86,False,False,False,,,,False
+sp,DELL,Dell Technologies,情報技術,弱い,-6.1,上昇,2026-12-29,360.89,0.91,338.08,426.76,373.92,False,True,595.06,595.06,3.61,False,False,False,,,,False
+sp,DAL,Delta Air Lines,資本財,中くらい,5.61,上昇,2026-12-29,83.0,-0.69,82.55,82.44,80.04,True,True,92.52,92.52,-3.57,False,False,False,,,,True
+sp,DVN,Devon Energy,エネルギー,弱い,1.56,下落,2026-12-29,44.02,1.41,42.43,45.89,46.11,False,False,52.28,52.28,4.75,False,False,False,,,,False
+sp,DXCM,Dexcom,ヘルスケア,強い,9.04,下落,2026-12-29,81.58,-0.22,79.85,82.58,76.51,False,True,90.25,90.25,-6.22,False,False,False,,,,False
+sp,FANG,Diamondback Energy,エネルギー,弱い,1.56,下落,2026-12-29,177.3,1.31,175.93,186.0,191.7,False,False,212.54,212.54,8.12,False,False,False,,,,False
+sp,DLR,Digital Realty,不動産,強い,8.76,上昇,2026-12-29,174.43,-0.71,168.83,175.13,183.31,False,False,186.13,186.13,5.09,False,False,False,,,,False
+sp,DG,Dollar General,生活必需品,中くらい,8.21,上昇,2026-12-29,142.56,-1.29,138.19,132.06,123.58,True,False,145.08,145.08,-13.31,False,False,True,2026-11-04,141.64,,False
+sp,DLTR,Dollar Tree,生活必需品,中くらい,8.21,上昇,2026-12-29,152.12,-0.95,147.96,132.73,120.86,True,True,156.99,156.99,-20.55,False,False,False,,,,True
+sp,D,Dominion Energy,公益,強い,10.28,上昇,2026-12-29,66.94,-0.36,66.73,65.11,65.7,False,True,71.09,71.09,-1.85,False,False,False,,,,False
+sp,DPZ,Domino's,一般消費財,中くらい,5.91,上昇,2026-12-29,383.39,0.79,363.73,330.97,333.65,False,False,383.97,384.27,-12.98,False,False,False,,,,False
+sp,DASH,DoorDash,一般消費財,中くらい,5.91,上昇,2026-12-29,175.04,-0.1,171.24,179.84,180.24,False,True,199.09,199.09,2.97,False,False,False,,,,False
+sp,DOV,Dover Corporation,資本財,中くらい,5.61,下落,2026-12-29,196.52,-0.33,201.09,198.76,206.97,False,False,217.74,217.74,5.32,False,False,False,,,,False
+sp,DOW,Dow Inc.,素材,弱い,0.37,下落,2026-12-29,27.14,1.88,27.5,29.41,32.26,False,False,34.85,34.85,18.86,False,False,False,,,,False
+sp,DHI,D. R. Horton,一般消費財,中くらい,5.91,下落,2026-12-29,129.93,-0.98,141.51,142.01,145.37,False,False,161.66,161.66,11.89,False,False,False,,,,False
+sp,DTE,DTE Energy,公益,強い,10.28,下落,2026-12-29,136.34,-0.79,136.16,132.51,139.98,False,False,141.3,141.3,2.67,False,False,False,,,,False
+sp,DUK,Duke Energy,公益,強い,10.28,上昇,2026-12-29,128.19,-0.7,128.89,124.04,125.08,False,False,133.12,133.12,-2.42,False,False,False,,,,False
+sp,DD,DuPont,資本財,中くらい,5.61,上昇,2026-12-29,153.51,0.02,153.94,142.9,140.77,False,True,162.6,162.6,-8.3,False,False,False,,,,False
+sp,ETN,Eaton Corporation,資本財,中くらい,5.61,下落,2026-12-29,334.75,-0.39,331.23,372.25,392.25,False,False,452.0,446.73,17.18,False,False,False,,,,False
+sp,EBAY,eBay Inc.,一般消費財,中くらい,5.91,下落,2026-12-29,98.05,0.6,105.31,112.15,108.33,False,True,127.74,127.74,10.48,False,False,False,,,,False
+sp,ECHO,EchoStar,通信サービス,強い,10.49,下落,2026-12-29,101.34,1.43,95.2,94.17,103.04,False,False,105.03,105.03,1.68,False,False,False,,,,False
+sp,ECL,Ecolab,素材,弱い,0.37,上昇,2026-12-29,305.27,-0.34,305.67,294.55,278.95,False,True,318.93,318.93,-8.62,False,False,True,2026-10-29,300.86,,False
+sp,EIX,Edison International,公益,強い,10.28,上昇,2026-12-29,64.73,-0.38,63.42,59.19,66.76,False,False,65.29,65.29,3.14,False,False,False,,,,False
+sp,EW,Edwards Lifesciences,ヘルスケア,強い,9.04,上昇,2026-12-29,105.2,-0.18,105.82,96.75,89.93,False,True,108.94,108.94,-14.52,False,False,True,2026-11-04,99.37,,False
+sp,ELV,Elevance Health,ヘルスケア,強い,9.04,上昇,2026-12-29,393.07,0.75,380.57,404.11,385.4,False,True,450.69,450.69,-1.95,False,False,False,,,,False
+sp,EME,Emcor,資本財,中くらい,5.61,下落,2026-12-29,687.98,-0.62,663.54,694.91,764.9,False,False,834.23,834.23,11.18,False,False,False,,,,False
+sp,EMR,Emerson Electric,資本財,中くらい,5.61,上昇,2026-12-29,164.75,-0.01,161.28,160.59,149.84,True,True,172.29,172.29,-9.05,False,False,True,2026-08-03,154.85,,False
+sp,ETR,Entergy,公益,強い,10.28,下落,2026-12-29,106.09,-0.38,105.67,105.45,108.78,False,True,112.99,112.99,2.54,False,False,False,,,,False
+sp,EOG,EOG Resources,エネルギー,弱い,1.56,上昇,2026-12-29,150.11,1.16,146.18,149.09,143.0,False,True,165.93,165.93,-4.74,False,False,False,,,,False
+sp,EQT,EQT Corporation,エネルギー,弱い,1.56,下落,2026-12-29,46.85,-0.3,49.23,51.22,53.99,False,False,57.3,57.3,15.23,False,False,False,,,,False
+sp,EFX,Equifax,資本財,中くらい,5.61,下落,2026-12-29,173.06,-0.72,175.57,169.98,172.84,False,False,197.0,197.0,-0.13,False,False,False,,,,False
+sp,EQIX,Equinix,不動産,強い,8.76,下落,2026-12-29,1078.34,0.06,1019.93,1018.31,1037.95,False,True,1079.13,1082.95,-3.75,False,False,False,,,,False
+sp,ERIE,Erie Indemnity,金融,中くらい,2.06,上昇,2026-12-29,254.08,-0.25,265.6,253.4,243.63,False,False,294.07,294.07,-4.11,False,False,False,,,,False
+sp,ESS,Essex Property Trust,不動産,強い,8.76,上昇,2026-12-29,279.8,-0.79,274.57,272.49,273.55,False,True,286.47,286.47,-2.23,False,False,False,,,,False
+sp,EL,Estée Lauder Companies (The),生活必需品,中くらい,8.21,上昇,2026-12-29,101.54,-0.74,108.94,104.45,91.79,False,True,118.58,118.58,-9.6,False,False,True,2026-12-01,116.46,,False
+sp,EG,Everest Group,金融,中くらい,2.06,上昇,2026-12-29,407.07,0.34,408.22,397.39,369.85,False,True,437.77,437.77,-9.14,False,False,True,2026-07-17,382.57,,False
+sp,EVRG,Evergy,公益,強い,10.28,上昇,2026-12-29,83.94,-0.66,84.84,83.65,83.26,False,True,89.7,89.7,-0.81,False,False,False,,,,False
+sp,P,Everpure,情報技術,弱い,-6.1,上昇,2026-12-29,137.07,-0.5,116.97,119.95,94.24,False,True,157.57,157.57,-31.25,False,False,True,2026-08-10,97.98,,False
+sp,ES,Eversource Energy,公益,強い,10.28,上昇,2026-12-29,70.06,-0.5,70.66,68.54,69.82,False,False,73.39,73.39,-0.35,False,False,False,,,,False
+sp,EXC,Exelon,公益,強い,10.28,下落,2026-12-29,43.73,-0.97,44.73,43.88,45.31,False,False,47.09,47.09,3.61,False,False,False,,,,False
+sp,EXE,Expand Energy,エネルギー,弱い,1.56,下落,2026-12-29,83.12,0.93,84.0,87.08,92.46,False,False,94.92,94.92,11.24,False,False,False,,,,False
+sp,EXPE,Expedia Group,一般消費財,中くらい,5.91,上昇,2026-12-29,230.91,-1.05,243.09,262.8,261.53,False,True,326.4,326.4,13.26,False,False,False,,,,False
+sp,EXPD,Expeditors International,資本財,中くらい,5.61,上昇,2026-12-29,204.0,0.14,201.4,195.88,175.91,True,True,209.38,209.38,-13.77,False,False,True,2025-11-04,135.73,,False
+sp,EXR,Extra Space Storage,不動産,強い,8.76,上昇,2026-12-29,158.28,-0.46,158.21,148.46,145.08,True,True,163.74,163.74,-8.34,False,False,False,,,,True
+sp,XOM,ExxonMobil,エネルギー,弱い,1.56,上昇,2026-12-29,163.02,1.0,158.12,165.6,157.76,False,True,188.5,188.5,-3.22,False,False,False,,,,False
+sp,FFIV,"F5, Inc.",情報技術,弱い,-6.1,上昇,2026-12-29,451.42,0.6,395.59,401.77,381.14,False,True,483.3,483.3,-15.57,False,False,False,,,,False
+sp,FDS,FactSet,金融,中くらい,2.06,上昇,2026-12-29,309.56,-1.03,314.71,306.34,268.53,False,True,348.0,348.0,-13.25,False,False,True,2026-08-24,305.31,,False
+sp,FICO,Fair Isaac,情報技術,弱い,-6.1,下落,2026-12-29,631.42,-1.4,653.82,725.03,977.94,False,False,828.95,828.95,54.88,False,False,False,,,,False
+sp,FAST,Fastenal,資本財,中くらい,5.61,上昇,2026-12-29,52.26,-0.5,52.48,51.95,48.7,False,True,56.27,56.27,-6.82,False,False,True,2026-08-04,49.71,,False
+sp,FRT,Federal Realty Investment Trust,不動産,強い,8.76,上昇,2026-12-29,110.25,-0.61,110.93,110.14,114.31,False,True,115.99,115.99,3.69,False,False,False,,,,False
+sp,FDX,FedEx,資本財,中くらい,5.61,下落,2026-12-29,314.41,-0.49,308.4,304.67,310.08,False,True,332.0,332.0,-1.38,False,False,False,,,,False
+sp,FERG,Ferguson Enterprises,資本財,中くらい,5.61,上昇,2026-12-29,241.16,-0.77,248.74,237.16,236.97,False,False,267.17,267.17,-1.74,False,False,False,,,,False
+sp,FIS,Fidelity National Information Services,金融,中くらい,2.06,下落,2026-12-29,24.93,-0.91,25.25,30.92,38.6,False,False,40.79,40.79,54.81,False,False,False,,,,False
+sp,FITB,Fifth Third Bancorp,金融,中くらい,2.06,下落,2026-12-29,47.06,-0.31,48.33,51.02,51.93,False,False,56.39,56.39,10.33,False,False,False,,,,False
+sp,FSLR,First Solar,情報技術,弱い,-6.1,下落,2026-12-29,149.4,-0.38,147.98,168.62,202.92,False,False,214.87,214.87,35.82,False,False,False,,,,False
+sp,FE,FirstEnergy,公益,強い,10.28,下落,2026-12-29,45.55,-0.85,46.0,45.75,47.02,False,False,48.01,48.01,3.23,False,False,False,,,,False
+sp,FISV,Fiserv,金融,中くらい,2.06,上昇,2026-12-29,50.5,-1.04,52.65,51.76,53.43,False,False,65.27,65.27,5.8,False,False,False,,,,False
+sp,FLEX,Flex Ltd.,情報技術,弱い,-6.1,上昇,2026-12-29,85.11,-0.28,77.29,89.31,105.66,False,True,121.84,121.84,24.14,False,False,False,,,,False
+sp,F,Ford Motor Company,一般消費財,中くらい,5.91,下落,2026-12-29,12.52,-0.28,11.97,12.19,13.04,False,False,12.86,12.86,4.23,False,False,False,,,,False
+sp,FTNT,Fortinet,情報技術,弱い,-6.1,上昇,2026-12-29,206.37,1.77,171.11,164.69,143.01,True,True,204.5,207.69,-30.7,False,True,True,2026-12-24,202.14,,False
+sp,FTV,Fortive,資本財,中くらい,5.61,上昇,2026-12-29,64.72,-0.49,65.38,62.09,60.53,False,True,68.94,68.94,-6.47,False,False,True,2026-11-04,68.34,,False
+sp,FOXA,Fox Corporation (Class A),通信サービス,強い,10.49,上昇,2026-12-29,73.78,-0.09,69.41,66.4,63.26,True,True,74.41,74.41,-14.25,False,False,True,2026-12-24,74.13,,False
+sp,FOX,Fox Corporation (Class B),通信サービス,強い,10.49,上昇,2026-12-29,65.8,-0.09,62.1,59.34,56.67,True,True,66.4,66.4,-13.88,False,False,True,2026-12-24,66.17,,False
+sp,BEN,Franklin Resources,金融,中くらい,2.06,下落,2026-12-29,31.29,-0.51,32.56,32.71,31.58,False,True,36.79,36.79,0.93,False,False,False,,,,False
+sp,FCX,Freeport-McMoRan,素材,弱い,0.37,下落,2026-12-29,51.39,-0.16,51.06,61.21,63.39,False,False,74.0,74.0,23.35,False,False,False,,,,False
+sp,GRMN,Garmin,一般消費財,中くらい,5.91,上昇,2026-12-29,282.26,-1.46,281.88,282.27,265.45,False,True,297.79,297.79,-5.95,False,False,True,2026-07-29,294.83,,False
+sp,IT,Gartner,情報技術,弱い,-6.1,下落,2026-12-29,174.83,0.11,178.92,191.24,170.33,False,True,237.54,237.54,-2.57,False,False,False,,,,False
+sp,GE,GE Aerospace,資本財,中くらい,5.61,上昇,2026-12-29,355.9,-0.93,337.82,321.97,325.5,False,True,361.61,361.61,-8.54,False,False,False,,,,False
+sp,GEHC,GE HealthCare,ヘルスケア,強い,9.04,上昇,2026-12-29,79.6,-1.0,80.48,74.95,70.13,False,True,87.56,87.56,-11.89,False,False,False,,,,False
+sp,GEV,GE Vernova,資本財,中くらい,5.61,下落,2026-12-29,814.7,-0.17,768.88,852.09,944.15,False,False,1052.78,1052.78,15.89,False,False,False,,,,False
+sp,GEN,Gen Digital,情報技術,弱い,-6.1,上昇,2026-12-29,32.85,0.89,31.45,28.14,25.83,True,True,33.07,33.07,-21.37,False,False,False,,,,True
+sp,GNRC,Generac,資本財,中くらい,5.61,上昇,2026-12-29,241.37,-0.35,220.52,206.37,220.61,False,True,244.25,244.25,-8.6,False,False,False,,,,False
+sp,GD,General Dynamics,資本財,中くらい,5.61,上昇,2026-12-29,381.17,0.15,370.12,355.83,356.91,False,True,386.6,386.6,-6.37,False,False,False,,,,False
+sp,GIS,General Mills,生活必需品,中くらい,8.21,下落,2026-12-29,31.02,-1.07,32.39,33.51,35.15,False,False,37.02,37.02,13.3,False,False,False,,,,False
+sp,GM,General Motors,一般消費財,中くらい,5.91,上昇,2026-12-29,90.96,0.14,85.12,83.82,81.62,True,True,93.7,93.7,-10.27,False,False,False,,,,True
+sp,GPC,Genuine Parts Company,一般消費財,中くらい,5.91,下落,2026-12-29,118.86,0.14,120.46,124.32,118.39,False,True,135.5,135.5,-0.39,False,False,False,,,,False
+sp,GILD,Gilead Sciences,ヘルスケア,強い,9.04,上昇,2026-12-29,164.99,-0.37,167.15,160.56,144.55,False,True,179.68,179.68,-12.39,False,False,True,2026-10-15,157.37,,False
+sp,GPN,Global Payments,金融,中くらい,2.06,上昇,2026-12-29,89.34,-0.7,90.85,88.23,80.43,False,True,102.91,102.91,-9.97,False,False,False,,,,False
+sp,GL,Globe Life,金融,中くらい,2.06,上昇,2026-12-29,142.31,-0.43,148.18,158.78,161.69,False,True,171.03,171.03,13.62,False,False,False,,,,False
+sp,GDDY,GoDaddy,情報技術,弱い,-6.1,上昇,2026-12-29,104.5,0.12,102.1,104.29,94.22,False,True,123.29,123.29,-9.84,False,False,True,2026-10-22,114.73,,False
+sp,GS,Goldman Sachs,金融,中くらい,2.06,下落,2026-12-29,816.62,-0.09,812.91,873.93,945.29,False,False,939.38,939.38,15.76,False,False,False,,,,False
+sp,HAL,Halliburton,エネルギー,弱い,1.56,下落,2026-12-29,31.39,0.71,30.51,32.28,35.22,False,False,36.54,36.54,12.19,False,False,False,,,,False
+sp,HIG,Hartford (The),金融,中くらい,2.06,下落,2026-12-29,129.34,-0.42,131.19,132.11,134.54,False,False,141.33,141.33,4.02,False,False,False,,,,False
+sp,HAS,Hasbro,一般消費財,中くらい,5.91,上昇,2026-12-29,106.87,-1.35,112.61,107.02,96.38,False,True,124.62,124.62,-9.81,False,False,True,2026-10-22,117.23,,False
+sp,HCA,HCA Healthcare,ヘルスケア,強い,9.04,上昇,2026-12-29,513.12,-0.14,485.17,468.22,439.29,True,False,521.48,521.48,-14.39,False,False,False,,,,True
+sp,DOC,Healthpeak Properties,不動産,強い,8.76,上昇,2026-12-29,20.8,-0.65,20.37,19.84,19.72,True,True,21.11,21.11,-5.19,False,False,False,,,,True
+sp,HSIC,Henry Schein,ヘルスケア,強い,9.04,上昇,2026-12-29,85.09,-1.06,85.63,85.54,82.55,False,True,89.83,89.83,-2.99,False,False,True,2026-06-24,82.82,,False
+sp,HSY,Hershey Company (The),生活必需品,中くらい,8.21,下落,2026-12-29,179.09,-0.64,176.18,170.97,180.9,False,False,184.5,184.5,1.01,False,False,False,,,,False
+sp,HPE,Hewlett Packard Enterprise,情報技術,弱い,-6.1,上昇,2026-12-29,49.58,-0.68,45.96,53.76,45.73,False,True,73.56,73.56,-7.76,False,False,False,,,,False
+sp,HLT,Hilton Worldwide,一般消費財,中くらい,5.91,上昇,2026-12-29,356.4,-0.54,362.33,348.14,332.71,False,True,381.34,381.34,-6.65,False,False,True,2026-10-20,359.29,,False
+sp,HD,Home Depot (The),一般消費財,中くらい,5.91,上昇,2026-12-29,329.44,-0.64,343.51,324.48,328.04,False,False,363.65,363.65,-0.42,False,False,False,,,,False
+sp,HON,Honeywell Technologies,資本財,中くらい,5.61,下落,2026-12-29,235.3,0.17,228.91,219.57,226.84,False,False,238.45,238.45,-3.59,False,False,False,,,,False
+sp,HRL,Hormel Foods,生活必需品,中くらい,8.21,下落,2026-12-29,18.79,-0.77,19.96,20.59,22.11,False,False,23.94,23.94,17.73,False,False,False,,,,False
+sp,HST,Host Hotels & Resorts,不動産,強い,8.76,上昇,2026-12-29,24.09,-0.5,24.78,24.17,23.07,False,True,26.21,26.21,-4.22,False,False,True,2025-12-12,18.36,,False
+sp,HWM,Howmet Aerospace,資本財,中くらい,5.61,上昇,2026-12-29,248.92,-0.2,232.48,222.73,246.63,False,False,250.37,250.37,-0.92,False,False,False,,,,False
+sp,HPQ,HP Inc.,情報技術,弱い,-6.1,上昇,2026-12-29,32.65,-0.17,30.51,30.8,26.66,False,True,34.27,34.27,-18.32,False,False,True,2026-08-07,30.05,,False
+sp,HUBB,Hubbell Incorporated,資本財,中くらい,5.61,下落,2026-12-29,444.96,-0.56,435.48,445.45,475.33,False,False,492.63,492.63,6.82,False,False,False,,,,False
+sp,HUM,Humana,ヘルスケア,強い,9.04,上昇,2026-12-29,440.54,0.14,422.16,413.77,352.97,True,True,462.87,462.87,-19.88,False,False,True,2026-06-26,383.84,,False
+sp,HBAN,Huntington Bancshares,金融,中くらい,2.06,下落,2026-12-29,13.44,-0.3,13.83,14.98,16.1,False,False,16.48,16.48,19.79,False,False,False,,,,False
+sp,HII,Huntington Ingalls Industries,資本財,中くらい,5.61,上昇,2026-12-29,320.08,0.07,307.18,289.92,312.14,False,False,327.75,327.75,-2.48,False,False,False,,,,False
+sp,IBM,IBM,情報技術,弱い,-6.1,上昇,2026-12-29,283.13,0.48,267.39,247.36,246.48,True,True,290.34,290.34,-12.94,False,False,False,,,,True
+sp,IEX,IDEX Corporation,資本財,中くらい,5.61,下落,2026-12-29,230.25,-0.31,230.24,231.16,221.86,False,True,242.05,242.05,-3.64,False,False,True,2026-01-16,196.93,,False
+sp,IDXX,Idexx Laboratories,ヘルスケア,強い,9.04,上昇,2026-12-29,726.15,-0.54,713.44,624.4,584.14,True,True,735.0,735.0,-19.56,False,False,False,,,,True
+sp,ITW,Illinois Tool Works,資本財,中くらい,5.61,上昇,2026-12-29,281.07,-0.52,279.61,276.21,271.1,True,False,297.17,297.17,-3.55,False,False,False,,,,True
+sp,ILMN,"Illumina, Inc.",ヘルスケア,強い,9.04,上昇,2026-12-29,235.35,0.5,217.07,237.87,192.96,False,True,309.35,309.35,-18.01,False,False,True,2025-11-25,129.64,,False
+sp,INCY,Incyte,ヘルスケア,強い,9.04,上昇,2026-12-29,113.11,-0.83,117.87,118.28,111.59,False,True,125.41,125.41,-1.35,False,False,True,2026-06-26,113.75,,False
+sp,IR,Ingersoll Rand,資本財,中くらい,5.61,下落,2026-12-29,84.92,-0.46,85.03,80.55,79.76,False,False,89.66,89.66,-6.07,False,False,False,,,,False
+sp,PODD,Insulet Corporation,ヘルスケア,強い,9.04,下落,2026-12-29,141.15,-1.88,138.36,140.97,156.75,False,False,168.47,168.47,11.06,False,False,False,,,,False
+sp,INTC,Intel,情報技術,弱い,-6.1,下落,2026-12-29,58.02,-0.72,57.14,79.2,88.93,False,True,126.0,118.2,53.28,False,False,False,,,,False
+sp,IBKR,Interactive Brokers,金融,中くらい,2.06,上昇,2026-12-29,82.23,0.5,78.44,81.86,84.0,False,True,91.85,91.85,2.15,False,False,False,,,,False
+sp,ICE,Intercontinental Exchange,金融,中くらい,2.06,上昇,2026-12-29,182.35,0.17,178.29,167.3,156.97,True,True,184.95,184.95,-13.92,False,False,True,2026-10-30,168.85,,False
+sp,IFF,International Flavors & Fragrances,素材,弱い,0.37,上昇,2026-12-29,78.79,0.19,81.79,84.68,79.91,False,True,95.27,95.27,1.43,False,False,False,,,,False
+sp,IP,International Paper,素材,弱い,0.37,下落,2026-12-29,30.78,0.75,30.73,32.76,35.04,False,False,37.18,37.18,13.85,False,False,False,,,,False
+sp,INTU,Intuit,情報技術,弱い,-6.1,下落,2026-12-29,276.93,-1.07,276.48,303.42,329.53,False,False,366.47,366.47,18.99,False,False,False,,,,False
+sp,ISRG,Intuitive Surgical,ヘルスケア,強い,9.04,上昇,2026-12-29,435.06,-0.31,420.89,422.64,418.58,False,False,485.85,485.85,-3.79,False,False,False,,,,False
+sp,IVZ,Invesco,金融,中くらい,2.06,上昇,2026-12-29,27.89,-0.77,28.21,28.91,28.34,False,True,31.29,30.86,1.61,False,False,False,,,,False
+sp,INVH,Invitation Homes,不動産,強い,8.76,下落,2026-12-29,27.59,-1.94,27.47,27.04,27.97,False,True,28.37,28.37,1.41,False,False,False,,,,False
+sp,IQV,IQVIA,ヘルスケア,強い,9.04,上昇,2026-12-29,274.57,-0.3,262.43,265.4,223.41,False,True,284.5,284.5,-18.63,False,False,True,2026-08-20,256.05,,False
+sp,IRM,Iron Mountain,不動産,強い,8.76,上昇,2026-12-29,115.62,-0.22,108.11,111.33,116.86,False,True,119.64,119.64,1.07,False,False,False,,,,False
+sp,JBHT,J.B. Hunt,資本財,中くらい,5.61,上昇,2026-12-29,227.15,0.36,226.3,228.57,247.75,False,True,242.06,242.06,9.07,False,False,False,,,,False
+sp,JBL,Jabil,情報技術,弱い,-6.1,上昇,2026-12-29,295.17,-0.92,262.39,275.71,308.7,False,True,319.6,319.6,4.58,False,False,False,,,,False
+sp,JKHY,Jack Henry & Associates,金融,中くらい,2.06,上昇,2026-12-29,157.88,-1.04,163.79,160.56,153.82,False,False,185.02,185.02,-2.57,False,False,False,,,,False
+sp,J,Jacobs Solutions,資本財,中くらい,5.61,上昇,2026-12-29,145.83,-0.66,148.53,147.1,136.57,False,True,162.0,162.0,-6.35,False,False,True,2026-11-02,160.24,,False
+sp,JNJ,Johnson & Johnson,ヘルスケア,強い,9.04,上昇,2026-12-29,258.27,-0.33,262.67,265.84,253.23,False,True,290.25,290.25,-1.95,False,False,True,2025-08-04,171.04,,False
+sp,JCI,Johnson Controls,資本財,中くらい,5.61,下落,2026-12-29,141.46,-0.4,139.43,144.1,142.67,False,True,160.41,160.41,0.86,False,False,False,,,,False
+sp,JPM,JPMorgan Chase,金融,中くらい,2.06,上昇,2026-12-29,311.29,-0.04,310.68,328.46,326.38,False,True,359.8,359.8,4.85,False,False,False,,,,False
+sp,KDP,Keurig Dr Pepper,生活必需品,中くらい,8.21,上昇,2026-12-29,33.2,-0.46,33.92,33.72,31.24,False,True,38.29,38.29,-5.89,False,False,True,2026-06-03,30.55,,False
+sp,KEY,KeyCorp,金融,中くらい,2.06,下落,2026-12-29,18.09,-0.33,18.77,20.05,21.21,False,False,22.12,22.12,17.25,False,False,False,,,,False
+sp,KEYS,Keysight Technologies,情報技術,弱い,-6.1,下落,2026-12-29,304.23,-1.01,300.8,320.19,325.96,False,True,389.93,389.93,7.14,False,False,False,,,,False
+sp,KMB,Kimberly-Clark,生活必需品,中くらい,8.21,下落,2026-12-29,101.2,-1.64,105.61,104.15,103.48,False,False,112.91,112.91,2.25,False,False,False,,,,False
+sp,KIM,Kimco Realty,不動産,強い,8.76,上昇,2026-12-29,24.98,-0.68,25.11,24.08,24.14,False,True,26.37,26.37,-3.37,False,False,False,,,,False
+sp,KMI,Kinder Morgan,エネルギー,弱い,1.56,上昇,2026-12-29,33.77,0.03,32.44,32.15,32.19,False,False,34.75,34.75,-4.68,False,False,False,,,,False
+sp,KKR,KKR & Co.,金融,中くらい,2.06,下落,2026-12-29,93.45,-0.52,92.55,93.5,96.87,False,False,103.84,103.84,3.66,False,False,False,,,,False
+sp,KLAC,KLA Corporation,情報技術,弱い,-6.1,上昇,2026-12-29,139.94,-1.28,142.45,159.97,181.36,False,False,208.68,207.66,29.6,False,False,False,,,,False
+sp,KHC,Kraft Heinz,生活必需品,中くらい,8.21,上昇,2026-12-29,24.5,-0.43,24.75,24.2,24.04,False,True,26.69,26.69,-1.89,False,False,False,,,,False
+sp,KR,Kroger,生活必需品,中くらい,8.21,上昇,2026-12-29,68.49,-1.45,68.26,65.4,63.85,True,False,72.31,72.31,-6.78,False,False,False,,,,True
+sp,LHX,L3Harris,資本財,中くらい,5.61,下落,2026-12-29,274.17,0.31,266.15,256.57,287.26,False,False,283.71,283.71,4.77,False,False,False,,,,False
+sp,LH,Labcorp,ヘルスケア,強い,9.04,上昇,2026-12-29,381.02,-0.42,378.23,349.25,307.21,True,True,388.81,388.81,-19.37,False,False,True,2026-08-06,316.53,,False
+sp,LRCX,Lam Research,情報技術,弱い,-6.1,下落,2026-12-29,182.49,-1.85,190.16,241.56,278.58,False,False,352.56,351.37,52.66,False,False,False,,,,False
+sp,LVS,Las Vegas Sands,一般消費財,中くらい,5.91,下落,2026-12-29,36.39,-0.93,37.0,37.97,45.21,False,False,41.73,41.73,24.24,False,False,False,,,,False
+sp,LDOS,Leidos,資本財,中くらい,5.61,下落,2026-12-29,139.44,0.68,136.55,131.13,131.82,False,False,145.99,145.99,-5.46,False,False,False,,,,False
+sp,LEN,Lennar,一般消費財,中くらい,5.91,下落,2026-12-29,63.16,-1.26,73.99,79.15,84.56,False,False,95.22,95.22,33.9,False,False,False,,,,False
+sp,LII,Lennox International,資本財,中くらい,5.61,下落,2026-12-29,350.61,-1.53,352.7,355.17,436.27,False,False,382.99,382.99,24.43,False,False,False,,,,False
+sp,LLY,Lilly (Eli),ヘルスケア,強い,9.04,上昇,2026-12-29,1341.88,-0.32,1369.76,1301.2,1161.68,False,True,1475.25,1475.25,-13.43,False,False,True,2026-05-27,1082.92,,False
+sp,LIN,Linde plc,素材,弱い,0.37,上昇,2026-12-29,510.69,0.08,511.89,500.41,501.06,False,True,533.94,533.94,-1.89,False,False,False,,,,False
+sp,LYV,Live Nation Entertainment,通信サービス,強い,10.49,上昇,2026-12-29,194.07,-0.65,190.63,179.19,173.4,True,True,198.03,198.03,-10.65,False,False,True,2026-06-15,175.85,,False
+sp,LMT,Lockheed Martin,資本財,中くらい,5.61,上昇,2026-12-29,626.25,0.42,607.9,575.01,562.36,True,False,657.0,657.0,-10.2,False,False,False,,,,True
+sp,L,Loews Corporation,金融,中くらい,2.06,下落,2026-12-29,106.17,-0.09,107.02,108.34,109.52,False,False,114.52,114.52,3.15,False,False,False,,,,False
+sp,LOW,Lowe's,一般消費財,中くらい,5.91,下落,2026-12-29,219.14,-0.27,226.9,210.36,217.31,False,False,243.48,243.48,-0.84,False,False,False,,,,False
+sp,LULU,Lululemon Athletica,一般消費財,中くらい,5.91,下落,2026-12-29,98.42,-0.67,98.06,100.38,118.38,False,False,114.73,114.73,20.28,False,False,False,,,,False
+sp,LITE,Lumentum,情報技術,弱い,-6.1,下落,2026-12-29,629.47,-0.64,591.74,747.95,810.19,False,False,1143.0,1143.0,28.71,False,False,False,,,,False
+sp,LYB,LyondellBasell,素材,弱い,0.37,下落,2026-12-29,48.78,2.74,51.16,58.31,63.45,False,False,68.79,68.79,30.08,False,False,False,,,,False
+sp,MTB,M&T Bank,金融,中くらい,2.06,下落,2026-12-29,191.54,-0.16,199.22,213.31,222.26,False,False,229.97,229.97,16.04,False,False,False,,,,False
+sp,MPC,Marathon Petroleum,エネルギー,弱い,1.56,上昇,2026-12-29,369.05,1.0,361.33,402.17,325.87,False,True,493.98,493.98,-11.7,False,False,True,2026-03-03,211.98,,False
+sp,MAR,Marriott International,一般消費財,中くらい,5.91,上昇,2026-12-29,405.22,-0.22,413.38,393.46,372.77,False,True,435.5,435.5,-8.01,False,False,True,2026-10-20,397.31,,False
+sp,MRSH,Marsh McLennan,金融,中くらい,2.06,上昇,2026-12-29,214.94,0.09,211.77,196.04,183.0,True,True,219.9,219.9,-14.86,False,False,True,2026-11-04,210.38,,False
+sp,MLM,Martin Marietta Materials,素材,弱い,0.37,下落,2026-12-29,565.74,-0.13,547.59,518.13,552.14,False,False,571.63,571.63,-2.4,False,False,False,,,,False
+sp,MRVL,Marvell Technology,情報技術,弱い,-6.1,下落,2026-12-29,160.57,-0.83,153.88,198.14,197.57,False,True,301.27,301.27,23.04,False,False,False,,,,False
+sp,MAS,Masco,資本財,中くらい,5.61,上昇,2026-12-29,76.5,-0.78,82.1,77.36,73.45,False,True,88.6,88.6,-3.99,False,False,True,2026-11-04,86.82,,False
+sp,MA,Mastercard,金融,中くらい,2.06,上昇,2026-12-29,681.8,-0.03,663.47,625.87,562.31,True,True,686.0,686.0,-17.53,False,False,True,2026-10-13,604.8,,False
+sp,MKC,McCormick & Company,生活必需品,中くらい,8.21,下落,2026-12-29,47.37,-1.68,48.13,47.54,49.73,False,False,51.41,51.41,4.98,False,False,False,,,,False
+sp,MCD,McDonald's,一般消費財,中くらい,5.91,下落,2026-12-29,289.04,0.43,282.41,262.3,274.4,False,False,289.63,289.72,-5.06,False,False,False,,,,False
+sp,MCK,McKesson,ヘルスケア,強い,9.04,上昇,2026-12-29,1097.09,-0.13,1068.56,1005.74,894.52,True,True,1121.5,1121.5,-18.46,False,False,True,2026-10-09,938.84,,False
+sp,MDT,Medtronic,ヘルスケア,強い,9.04,上昇,2026-12-29,93.05,-0.55,93.94,94.4,87.95,False,False,106.2,106.2,-5.48,False,False,True,2026-10-15,95.45,,False
+sp,MRK,Merck & Co.,ヘルスケア,強い,9.04,上昇,2026-12-29,137.68,-0.39,139.5,143.35,131.69,False,True,154.02,154.02,-4.35,False,False,True,2025-11-12,91.45,,False
+sp,META,Meta Platforms,通信サービス,強い,10.49,上昇,2026-12-29,727.9,-0.17,667.84,673.72,630.69,False,True,771.27,771.27,-13.35,False,False,False,,,,False
+sp,MET,MetLife,金融,中くらい,2.06,上昇,2026-12-29,92.86,0.1,94.63,97.55,89.96,False,True,106.72,106.72,-3.12,False,False,False,,,,False
+sp,MTD,Mettler Toledo,ヘルスケア,強い,9.04,上昇,2026-12-29,1680.88,-0.35,1683.04,1628.28,1405.33,False,True,1806.58,1806.58,-16.39,False,False,True,2026-09-22,1490.76,,False
+sp,MGM,MGM Resorts,一般消費財,中くらい,5.91,下落,2026-12-29,33.17,-0.48,33.47,32.55,38.6,False,False,35.5,35.5,16.38,False,False,False,,,,False
+sp,MCHP,Microchip Technology,情報技術,弱い,-6.1,下落,2026-12-29,67.73,-0.46,62.07,68.85,77.38,False,False,83.4,82.56,14.24,False,False,False,,,,False
+sp,MU,Micron Technology,情報技術,弱い,-6.1,下落,2026-12-29,729.61,-2.23,731.85,852.13,813.26,False,True,1108.0,1089.22,11.47,False,False,False,,,,False
+sp,MSFT,Microsoft,情報技術,弱い,-6.1,下落,2026-12-29,462.5,-0.27,461.5,500.39,451.11,False,True,559.15,559.15,-2.46,False,False,False,,,,False
+sp,MAA,Mid-America Apartment Communities,不動産,強い,8.76,下落,2026-12-29,122.17,-0.78,117.72,117.9,125.93,False,False,124.51,124.51,3.08,False,False,False,,,,False
+sp,MRNA,Moderna,ヘルスケア,強い,9.04,上昇,2026-12-29,242.7,3.36,239.5,218.42,124.18,True,True,282.5,282.5,-48.83,False,False,True,2026-01-13,39.6,,False
+sp,MDLZ,Mondelez International,生活必需品,中くらい,8.21,上昇,2026-12-29,63.99,-0.51,65.1,63.7,61.74,False,True,68.92,68.92,-3.52,False,False,True,2026-11-04,67.38,,False
+sp,MPWR,Monolithic Power Systems,情報技術,弱い,-6.1,上昇,2026-12-29,1426.96,-1.23,1369.84,1317.45,1360.2,False,True,1545.93,1545.93,-4.68,False,False,False,,,,False
+sp,MNST,Monster Beverage,生活必需品,中くらい,8.21,上昇,2026-12-29,43.7,-1.47,43.58,44.45,43.89,False,True,49.5,49.5,0.43,False,False,False,,,,False
+sp,MCO,Moody's Corporation,金融,中くらい,2.06,上昇,2026-12-29,483.37,-0.56,481.52,479.65,470.14,True,True,533.0,533.0,-2.74,False,False,False,,,,True
+sp,MS,Morgan Stanley,金融,中くらい,2.06,上昇,2026-12-29,167.65,-0.18,167.91,181.98,194.32,False,True,196.97,196.97,15.91,False,False,False,,,,False
+sp,MSI,Motorola Solutions,情報技術,弱い,-6.1,上昇,2026-12-29,571.15,0.24,553.39,503.69,460.06,True,True,574.52,574.52,-19.45,False,False,True,2026-08-04,442.85,,False
+sp,MSCI,MSCI,金融,中くらい,2.06,上昇,2026-12-29,651.35,-0.14,644.6,609.46,589.36,True,True,681.04,681.04,-9.52,False,False,False,,,,True
+sp,NDAQ,"Nasdaq, Inc.",金融,中くらい,2.06,上昇,2026-12-29,114.92,0.35,111.48,103.06,94.81,True,True,117.92,117.92,-17.49,False,False,True,2026-10-28,105.55,,False
+sp,NTAP,NetApp,情報技術,弱い,-6.1,上昇,2026-12-29,200.3,-0.21,180.5,194.83,165.88,False,True,240.87,240.87,-17.18,False,False,True,2026-08-10,198.72,,False
+sp,NFLX,Netflix,通信サービス,強い,10.49,下落,2026-12-29,64.11,-0.76,60.92,65.24,76.66,False,False,73.07,73.07,19.58,False,False,False,,,,False
+sp,NEM,Newmont,素材,弱い,0.37,上昇,2026-12-29,106.98,-0.93,106.92,112.78,110.14,False,False,127.28,127.28,2.96,False,False,False,,,,False
+sp,NWSA,News Corp (Class A),通信サービス,強い,10.49,下落,2026-12-29,26.73,-0.28,26.21,27.92,27.29,False,True,31.13,31.13,2.11,False,False,False,,,,False
+sp,NWS,News Corp (Class B),通信サービス,強い,10.49,下落,2026-12-29,30.23,-0.38,29.41,30.94,30.77,False,True,34.18,34.18,1.75,False,False,False,,,,False
+sp,NEE,NextEra Energy,公益,強い,10.28,下落,2026-12-29,83.97,-0.2,83.83,81.91,86.22,False,False,90.04,90.04,2.68,False,False,False,,,,False
+sp,NKE,"Nike, Inc.",一般消費財,中くらい,5.91,下落,2026-12-29,33.77,0.24,34.4,35.93,40.79,False,False,41.1,41.1,20.8,False,False,False,,,,False
+sp,NI,NiSource,公益,強い,10.28,上昇,2026-12-29,43.25,-1.1,43.82,42.85,44.67,False,False,46.34,46.34,3.27,False,False,False,,,,False
+sp,NDSN,Nordson Corporation,資本財,中くらい,5.61,上昇,2026-12-29,321.55,-0.63,326.17,324.32,303.48,False,True,340.68,340.68,-5.62,False,False,True,2025-10-21,237.73,,False
+sp,NSC,Norfolk Southern,資本財,中くらい,5.61,上昇,2026-12-29,334.81,0.05,325.83,324.37,319.83,True,True,347.67,347.67,-4.47,False,False,False,,,,True
+sp,NTRS,Northern Trust,金融,中くらい,2.06,下落,2026-12-29,155.84,-0.42,160.84,168.14,169.42,False,True,183.35,183.35,8.71,False,False,False,,,,False
+sp,NOC,Northrop Grumman,資本財,中くらい,5.61,上昇,2026-12-29,583.23,0.51,567.14,537.84,561.2,False,False,596.03,596.03,-3.78,False,False,False,,,,False
+sp,NCLH,Norwegian Cruise Line Holdings,一般消費財,中くらい,5.91,下落,2026-12-29,17.46,-2.46,18.25,16.72,17.89,False,False,19.65,19.65,2.44,False,False,False,,,,False
+sp,NRG,NRG Energy,公益,強い,10.28,下落,2026-12-29,108.36,0.59,101.49,99.4,122.9,False,False,110.5,110.5,13.42,False,False,False,,,,False
+sp,NUE,Nucor,素材,弱い,0.37,上昇,2026-12-29,279.47,0.29,260.74,256.4,239.93,True,True,287.7,287.7,-14.15,False,False,True,2025-11-25,156.25,,False
+sp,NVDA,Nvidia,情報技術,弱い,-6.1,下落,2026-12-29,142.19,0.24,140.21,184.74,197.67,False,False,243.37,243.37,39.02,False,False,False,,,,False
+sp,NVR,"NVR, Inc.",一般消費財,中くらい,5.91,下落,2026-12-29,4782.02,-1.31,5330.44,5785.44,6153.91,False,False,6554.36,6554.36,28.69,False,False,False,,,,False
+sp,NXPI,NXP Semiconductors,情報技術,弱い,-6.1,上昇,2026-12-29,270.05,-0.7,260.6,248.31,253.1,False,True,287.14,287.14,-6.28,False,False,False,,,,False
+sp,ORLY,O'Reilly Automotive,一般消費財,中くらい,5.91,上昇,2026-12-29,90.77,0.15,90.76,89.1,89.69,False,False,97.37,97.37,-1.19,False,False,False,,,,False
+sp,OXY,Occidental Petroleum,エネルギー,弱い,1.56,下落,2026-12-29,53.5,0.83,52.64,57.0,57.18,False,False,64.96,64.96,6.88,False,False,False,,,,False
+sp,OKTA,"Okta, Inc.",情報技術,弱い,-6.1,上昇,2026-12-29,238.38,3.21,214.79,204.97,148.61,True,True,244.99,244.99,-37.66,False,False,True,2026-07-06,148.6,,False
+sp,ODFL,Old Dominion,資本財,中くらい,5.61,下落,2026-12-29,172.09,-0.3,172.97,176.13,198.2,False,False,194.01,194.01,15.17,False,False,False,,,,False
+sp,OMC,Omnicom Group,通信サービス,強い,10.49,上昇,2026-12-29,90.44,-0.18,90.36,83.8,80.48,True,True,96.6,96.6,-11.01,False,False,True,2026-12-02,93.04,,False
+sp,ON,ON Semiconductor,情報技術,弱い,-6.1,下落,2026-12-29,68.33,-1.24,66.61,71.13,83.02,False,True,86.92,86.92,21.5,False,False,False,,,,False
+sp,OKE,Oneok,エネルギー,弱い,1.56,下落,2026-12-29,94.99,0.44,90.08,90.48,90.16,False,True,97.65,97.65,-5.09,False,False,False,,,,False
+sp,ORCL,Oracle Corporation,情報技術,弱い,-6.1,下落,2026-12-29,116.73,-0.83,108.91,124.39,147.64,False,False,148.48,148.48,26.48,False,False,False,,,,False
+sp,OTIS,Otis Worldwide,資本財,中くらい,5.61,上昇,2026-12-29,70.98,-0.53,73.79,72.42,73.44,False,False,81.18,81.18,3.46,False,False,False,,,,False
+sp,PCAR,Paccar,資本財,中くらい,5.61,下落,2026-12-29,107.24,-0.2,107.46,108.25,116.64,False,False,115.7,115.7,8.76,False,False,False,,,,False
+sp,PKG,Packaging Corporation of America,素材,弱い,0.37,上昇,2026-12-29,232.85,0.05,239.07,240.19,232.3,False,True,262.59,262.59,-0.24,False,False,False,,,,False
+sp,PLTR,Palantir Technologies,情報技術,弱い,-6.1,上昇,2026-12-29,209.39,1.24,185.63,184.05,159.48,True,True,212.94,212.94,-23.84,False,False,False,,,,True
+sp,PANW,Palo Alto Networks,情報技術,弱い,-6.1,上昇,2026-12-29,506.53,1.28,443.75,392.87,317.08,True,True,506.91,509.97,-37.4,False,False,True,2026-06-26,304.2,,False
+sp,PH,Parker Hannifin,資本財,中くらい,5.61,上昇,2026-12-29,956.17,-0.21,937.92,940.37,942.79,False,False,992.0,992.0,-1.4,False,False,False,,,,False
+sp,PAYX,Paychex,資本財,中くらい,5.61,上昇,2026-12-29,113.59,-0.29,112.82,111.38,106.56,True,True,122.72,122.72,-6.19,False,False,False,,,,True
+sp,PYPL,PayPal,金融,中くらい,2.06,上昇,2026-12-29,56.62,-0.34,56.49,56.13,52.0,True,True,60.87,60.87,-8.16,False,False,False,,,,True
+sp,PNR,Pentair,資本財,中くらい,5.61,下落,2026-12-29,65.9,-1.02,68.5,62.39,69.92,False,False,74.14,74.14,6.09,False,False,False,,,,False
+sp,PEP,PepsiCo,生活必需品,中くらい,8.21,下落,2026-12-29,141.27,-0.05,139.27,135.84,142.07,False,False,148.25,148.25,0.56,False,False,False,,,,False
+sp,PFE,Pfizer,ヘルスケア,強い,9.04,上昇,2026-12-29,26.62,-0.36,27.52,28.39,27.08,False,True,31.44,31.44,1.7,False,False,False,,,,False
+sp,PCG,PG&E Corporation,公益,強い,10.28,下落,2026-12-29,14.91,-0.47,14.5,13.51,15.64,False,False,15.03,15.03,4.91,False,False,False,,,,False
+sp,PM,Philip Morris International,生活必需品,中くらい,8.21,下落,2026-12-29,185.65,-0.03,183.76,192.38,183.87,False,True,214.35,214.35,-0.96,False,False,False,,,,False
+sp,PSX,Phillips 66,エネルギー,弱い,1.56,上昇,2026-12-29,257.3,1.32,245.49,260.45,217.99,False,True,299.39,299.39,-15.28,False,False,True,2025-09-24,136.59,,False
+sp,PNW,Pinnacle West Capital,公益,強い,10.28,上昇,2026-12-29,99.23,-0.77,100.86,100.66,101.49,False,False,109.0,109.0,2.27,False,False,False,,,,False
+sp,PNC,PNC Financial Services,金融,中くらい,2.06,下落,2026-12-29,202.88,-0.12,206.86,219.25,227.38,False,False,239.59,239.59,12.08,False,False,False,,,,False
+sp,PPG,PPG Industries,素材,弱い,0.37,上昇,2026-12-29,116.69,-0.46,119.76,114.75,112.99,False,True,128.87,128.87,-3.17,False,False,False,,,,False
+sp,PPL,PPL Corporation,公益,強い,10.28,上昇,2026-12-29,33.22,-0.85,34.12,34.28,35.59,False,False,36.51,36.51,7.15,False,False,False,,,,False
+sp,PFG,Principal Financial Group,金融,中くらい,2.06,上昇,2026-12-29,99.15,-0.23,102.21,108.69,106.21,False,True,119.12,119.12,7.12,False,False,False,,,,False
+sp,PG,Procter & Gamble,生活必需品,中くらい,8.21,上昇,2026-12-29,174.56,-0.45,173.91,162.53,152.14,True,True,178.24,178.24,-12.84,False,False,True,2026-11-04,167.32,,False
+sp,PGR,Progressive Corporation,金融,中くらい,2.06,上昇,2026-12-29,231.06,-0.02,228.75,223.96,214.02,True,True,241.02,241.02,-7.38,False,False,True,2026-10-30,231.28,,False
+sp,PLD,Prologis,不動産,強い,8.76,下落,2026-12-29,132.41,-0.6,128.21,129.07,136.37,False,False,136.31,136.31,2.99,False,False,False,,,,False
+sp,PRU,Prudential Financial,金融,中くらい,2.06,下落,2026-12-29,112.08,0.11,113.69,116.22,111.28,False,True,128.78,128.78,-0.72,False,False,False,,,,False
+sp,PTC,PTC Inc.,情報技術,弱い,-6.1,上昇,2026-12-29,196.96,0.01,196.48,183.9,154.64,True,True,197.15,197.15,-21.49,False,False,True,2026-11-10,196.55,,False
+sp,PEG,Public Service Enterprise Group,公益,強い,10.28,下落,2026-12-29,74.8,-0.93,74.57,72.53,76.4,False,False,77.34,77.34,2.14,False,False,False,,,,False
+sp,PSA,Public Storage,不動産,強い,8.76,上昇,2026-12-29,324.28,-0.41,329.58,314.27,310.27,False,True,345.89,345.89,-4.32,False,False,False,,,,False
+sp,PHM,PulteGroup,一般消費財,中くらい,5.91,下落,2026-12-29,112.57,-1.09,122.02,121.06,122.6,False,False,139.87,139.87,8.91,False,False,False,,,,False
+sp,Q,Qnity Electronics,情報技術,弱い,-6.1,—,2026-12-29,108.31,-1.27,111.18,117.31,130.44,False,False,133.87,133.87,20.43,False,False,False,,,,False
+sp,QCOM,Qualcomm,情報技術,弱い,-6.1,上昇,2026-12-29,163.66,-0.45,162.84,172.49,173.48,False,True,188.95,185.59,6.0,False,False,False,,,,False
+sp,PWR,Quanta Services,資本財,中くらい,5.61,上昇,2026-12-29,669.5,0.05,630.61,625.73,645.4,False,True,722.21,722.21,-3.6,False,False,False,,,,False
+sp,DGX,Quest Diagnostics,ヘルスケア,強い,9.04,上昇,2026-12-29,271.11,-0.11,267.62,251.69,225.41,True,True,274.88,274.88,-16.86,False,False,True,2026-06-26,209.88,,False
+sp,RL,Ralph Lauren Corporation,一般消費財,中くらい,5.91,上昇,2026-12-29,376.64,-1.91,389.63,378.29,373.03,False,True,413.6,413.6,-0.96,False,False,False,,,,False
+sp,RJF,Raymond James Financial,金融,中くらい,2.06,下落,2026-12-29,153.1,-0.73,156.49,159.54,159.83,False,True,172.87,172.87,4.4,False,False,False,,,,False
+sp,RDDT,Reddit,通信サービス,強い,10.49,下落,2026-12-29,108.98,-2.77,100.19,122.14,146.57,False,False,164.94,164.94,34.49,False,False,False,,,,False
+sp,O,Realty Income,不動産,強い,8.76,下落,2026-12-29,59.77,-0.55,59.23,57.52,60.67,False,False,60.83,60.83,1.5,False,False,False,,,,False
+sp,REG,Regency Centers,不動産,強い,8.76,上昇,2026-12-29,73.42,-0.58,74.13,73.83,76.54,False,False,77.99,77.99,4.26,False,False,False,,,,False
+sp,REGN,Regeneron Pharmaceuticals,ヘルスケア,強い,9.04,上昇,2026-12-29,1040.84,0.08,1018.03,892.52,781.56,True,True,1068.0,1068.0,-24.91,False,False,True,2026-10-30,927.89,,False
+sp,RF,Regions Financial Corporation,金融,中くらい,2.06,下落,2026-12-29,24.47,-0.37,25.52,27.15,28.28,False,False,29.76,29.76,15.57,False,False,False,,,,False
+sp,RSG,Republic Services,資本財,中くらい,5.61,上昇,2026-12-29,250.66,-0.06,247.62,236.16,222.14,True,True,256.79,256.79,-11.38,False,False,True,2026-10-22,241.9,,False
+sp,RMD,ResMed,ヘルスケア,強い,9.04,上昇,2026-12-29,239.2,-0.85,239.18,235.62,221.43,True,False,255.57,255.57,-7.43,False,False,False,,,,True
+sp,RVTY,Revvity,ヘルスケア,強い,9.04,上昇,2026-12-29,157.75,-0.21,154.18,153.25,122.41,True,True,171.74,171.74,-22.4,False,False,True,2026-08-12,117.88,,False
+sp,HOOD,Robinhood Markets,金融,中くらい,2.06,下落,2026-12-29,73.49,-0.46,70.71,89.22,90.1,False,False,119.38,116.25,22.6,False,False,False,,,,False
+sp,RKT,Rocket Companies,金融,中くらい,2.06,下落,2026-12-29,15.49,-0.86,15.24,13.4,13.92,False,False,16.09,16.09,-10.16,False,False,False,,,,False
+sp,ROK,Rockwell Automation,資本財,中くらい,5.61,下落,2026-12-29,403.55,-0.34,393.78,412.87,425.8,False,True,460.2,460.2,5.51,False,False,False,,,,False
+sp,ROIV,Roivant Sciences,ヘルスケア,強い,9.04,上昇,2026-12-29,42.97,-2.01,43.82,39.39,34.71,False,True,47.64,47.64,-19.23,False,False,True,2025-08-13,11.96,,False
+sp,ROL,"Rollins, Inc.",資本財,中くらい,5.61,下落,2026-12-29,38.76,0.13,37.64,35.35,42.25,False,False,39.51,39.51,9.01,False,False,False,,,,False
+sp,ROP,Roper Technologies,情報技術,弱い,-6.1,上昇,2026-12-29,453.93,-0.18,467.77,430.68,387.05,False,True,507.24,507.24,-14.73,False,False,True,2026-11-02,479.54,,False
+sp,ROST,Ross Stores,一般消費財,中くらい,5.91,上昇,2026-12-29,198.23,0.74,202.52,221.44,225.51,False,False,249.3,249.3,13.76,False,False,False,,,,False
+sp,RCL,Royal Caribbean Group,一般消費財,中くらい,5.91,上昇,2026-12-29,301.87,-0.15,318.51,296.91,289.11,False,True,345.81,345.81,-4.23,False,False,False,,,,False
+sp,RTX,RTX Corporation,資本財,中くらい,5.61,上昇,2026-12-29,209.21,-0.49,202.99,195.94,195.18,True,True,213.3,213.3,-6.71,False,False,True,2026-12-24,211.38,,False
+sp,SPGI,S&P Global,金融,中くらい,2.06,上昇,2026-12-29,470.14,-0.1,462.43,441.72,422.53,True,True,485.99,485.99,-10.13,False,False,True,2026-11-02,475.17,,False
+sp,CRM,Salesforce,情報技術,弱い,-6.1,下落,2026-12-29,156.19,0.11,172.88,210.75,195.39,False,False,252.42,252.42,25.09,False,False,False,,,,False
+sp,SNDK,Sandisk,情報技術,弱い,-6.1,下落,2026-12-29,86.69,-1.15,88.94,141.77,162.29,False,True,221.78,217.91,87.2,False,False,False,,,,False
+sp,SBAC,SBA Communications,不動産,強い,8.76,下落,2026-12-29,191.64,-0.64,181.99,179.81,188.62,False,False,200.73,200.73,-1.58,False,False,False,,,,False
+sp,SLB,Schlumberger,エネルギー,弱い,1.56,下落,2026-12-29,47.28,-0.24,46.69,49.31,51.19,False,False,54.6,54.6,8.26,False,False,False,,,,False
+sp,STX,Seagate Technology,情報技術,弱い,-6.1,下落,2026-12-29,608.82,0.38,555.63,654.49,722.67,False,True,903.0,903.0,18.7,False,False,False,,,,False
+sp,SRE,Sempra,公益,強い,10.28,下落,2026-12-29,78.44,-0.93,79.19,80.28,87.13,False,False,87.08,87.08,11.08,False,False,False,,,,False
+sp,NOW,ServiceNow,情報技術,弱い,-6.1,下落,2026-12-29,80.11,0.62,83.46,113.07,110.01,False,False,159.5,159.5,37.32,False,False,False,,,,False
+sp,SN,SharkNinja,一般消費財,中くらい,5.91,上昇,2026-12-29,248.29,-0.09,245.44,212.23,165.75,True,True,269.33,269.33,-33.24,False,False,True,2026-06-09,128.48,,False
+sp,SHW,Sherwin-Williams,素材,弱い,0.37,上昇,2026-12-29,342.65,-0.61,349.77,338.89,332.09,False,False,371.22,371.22,-3.08,False,False,False,,,,False
+sp,SPG,Simon Property Group,不動産,強い,8.76,上昇,2026-12-29,223.49,-0.27,227.05,217.22,212.72,False,True,237.27,237.27,-4.82,False,False,False,,,,False
+sp,SKYD,Skydance,通信サービス,強い,10.49,下落,2026-12-29,8.86,-0.67,7.35,8.18,9.33,False,False,9.87,9.87,5.28,False,False,False,,,,False
+sp,SWKS,Skyworks Solutions,情報技術,弱い,-6.1,上昇,2026-12-29,78.78,-0.3,79.52,82.58,72.15,False,True,93.24,93.24,-8.42,False,False,True,2026-09-10,84.03,,False
+sp,SJM,J.M. Smucker Company (The),生活必需品,中くらい,8.21,上昇,2026-12-29,130.07,-0.5,129.66,127.09,115.74,True,True,138.68,138.68,-11.01,False,False,True,2026-07-22,118.05,,False
+sp,SW,Smurfit Westrock,素材,弱い,0.37,上昇,2026-12-29,39.47,0.38,39.89,41.86,42.68,False,False,46.2,46.2,8.13,False,False,False,,,,False
+sp,SNA,Snap-on,資本財,中くらい,5.61,下落,2026-12-29,351.33,-0.65,351.06,360.65,376.39,False,False,378.04,378.04,7.13,False,False,False,,,,False
+sp,SOLV,Solventum,ヘルスケア,強い,9.04,上昇,2026-12-29,88.62,-0.68,86.92,87.11,80.81,False,True,93.1,93.1,-8.82,False,False,True,2026-07-28,86.17,,False
+sp,SO,Southern Company,公益,強い,10.28,上昇,2026-12-29,93.73,-0.74,93.78,90.76,92.63,False,False,97.02,97.02,-1.17,False,False,False,,,,False
+sp,LUV,Southwest Airlines,資本財,中くらい,5.61,上昇,2026-12-29,42.7,-1.32,44.01,43.04,42.88,False,False,47.7,47.7,0.42,False,False,False,,,,False
+sp,SWK,Stanley Black & Decker,資本財,中くらい,5.61,上昇,2026-12-29,101.7,-0.77,104.55,100.38,90.35,False,True,122.68,122.68,-11.16,False,False,True,2026-06-11,83.13,,False
+sp,SBUX,Starbucks,一般消費財,中くらい,5.91,上昇,2026-12-29,108.1,0.19,106.46,102.1,101.86,True,True,112.12,112.12,-5.77,False,False,False,,,,True
+sp,STT,State Street Corporation,金融,中くらい,2.06,上昇,2026-12-29,158.01,-0.47,158.93,168.42,165.78,False,True,177.14,177.14,4.92,False,False,False,,,,False
+sp,STLD,Steel Dynamics,素材,弱い,0.37,下落,2026-12-29,226.25,0.41,218.46,230.02,230.87,False,True,259.24,259.24,2.04,False,False,False,,,,False
+sp,STE,Steris,ヘルスケア,強い,9.04,上昇,2026-12-29,248.28,-1.16,253.84,236.24,225.68,False,True,267.38,267.38,-9.1,False,False,True,2026-11-13,264.32,,False
+sp,SYK,Stryker Corporation,ヘルスケア,強い,9.04,下落,2026-12-29,296.13,-1.04,305.95,299.07,312.78,False,False,349.48,349.48,5.62,False,False,False,,,,False
+sp,SMCI,Supermicro,情報技術,弱い,-6.1,下落,2026-12-29,26.77,0.15,24.43,31.47,31.45,False,False,45.77,45.77,17.49,False,False,False,,,,False
+sp,SYF,Synchrony Financial,金融,中くらい,2.06,下落,2026-12-29,63.28,-0.78,64.75,70.36,72.7,False,False,77.76,77.76,14.89,False,False,False,,,,False
+sp,SNPS,Synopsys,情報技術,弱い,-6.1,下落,2026-12-29,420.25,-0.04,433.4,443.43,441.13,False,True,512.49,512.49,4.97,False,False,False,,,,False
+sp,SYY,Sysco,生活必需品,中くらい,8.21,上昇,2026-12-29,78.78,-0.82,79.68,79.3,79.2,False,False,84.69,84.69,0.53,False,False,False,,,,False
+sp,TMUS,T-Mobile US,通信サービス,強い,10.49,下落,2026-12-29,171.29,0.02,165.95,163.44,178.95,False,False,175.0,175.0,4.47,False,False,False,,,,False
+sp,TROW,T. Rowe Price,金融,中くらい,2.06,下落,2026-12-29,93.86,-1.09,98.89,102.97,104.71,False,True,114.38,114.38,11.56,False,False,False,,,,False
+sp,TTWO,Take-Two Interactive,通信サービス,強い,10.49,上昇,2026-12-29,208.61,-0.76,221.34,212.09,220.37,False,True,244.81,244.81,5.64,False,False,False,,,,False
+sp,TPR,"Tapestry, Inc.",一般消費財,中くらい,5.91,下落,2026-12-29,132.05,0.92,125.7,121.52,133.82,False,False,144.23,144.23,1.34,False,False,False,,,,False
+sp,TRGP,Targa Resources,エネルギー,弱い,1.56,上昇,2026-12-29,317.17,0.49,301.46,292.79,275.29,True,True,318.63,318.63,-13.21,False,False,True,2026-01-21,190.06,,False
+sp,TGT,Target Corporation,生活必需品,中くらい,8.21,上昇,2026-12-29,160.77,-0.86,167.53,160.39,144.43,False,True,180.86,180.86,-10.16,False,False,True,2026-02-04,114.13,,False
+sp,TEL,TE Connectivity,情報技術,弱い,-6.1,上昇,2026-12-29,219.51,-0.8,212.65,213.33,210.73,False,False,230.0,230.0,-4.0,False,False,False,,,,False
+sp,TDY,Teledyne Technologies,情報技術,弱い,-6.1,下落,2026-12-29,664.22,-0.37,656.68,634.68,634.52,True,False,687.45,687.45,-4.47,False,False,False,,,,True
+sp,TER,Teradyne,情報技術,弱い,-6.1,上昇,2026-12-29,221.29,-2.97,229.94,295.33,339.3,False,False,451.86,448.0,53.33,False,False,False,,,,False
+sp,TSLA,"Tesla, Inc.",一般消費財,中くらい,5.91,上昇,2026-12-29,386.62,0.2,385.31,378.86,378.85,True,False,430.5,430.5,-2.01,False,False,False,,,,True
+sp,TXN,Texas Instruments,情報技術,弱い,-6.1,下落,2026-12-29,293.86,-0.45,283.03,285.26,275.37,False,True,317.2,317.2,-6.29,False,False,False,,,,False
+sp,TPL,Texas Pacific Land Corporation,エネルギー,弱い,1.56,下落,2026-12-29,279.86,-0.8,269.67,308.74,370.67,False,False,370.0,370.0,32.45,False,False,False,,,,False
+sp,TXT,Textron,資本財,中くらい,5.61,下落,2026-12-29,81.73,-0.76,81.28,80.17,85.78,False,False,89.9,89.9,4.95,False,False,False,,,,False
+sp,TMO,Thermo Fisher Scientific,ヘルスケア,強い,9.04,上昇,2026-12-29,725.05,-0.3,699.32,685.44,581.77,True,True,729.68,729.68,-19.76,False,False,True,2026-09-16,648.43,,False
+sp,TJX,TJX Companies,一般消費財,中くらい,5.91,上昇,2026-12-29,141.07,0.23,138.74,137.53,147.73,False,False,148.57,148.57,4.72,False,False,False,,,,False
+sp,TKO,TKO Group Holdings,通信サービス,強い,10.49,上昇,2026-12-29,221.55,-1.69,210.43,192.36,192.43,False,True,227.64,227.64,-13.14,False,False,False,,,,False
+sp,TSCO,Tractor Supply,一般消費財,中くらい,5.91,上昇,2026-12-29,36.7,-0.75,36.52,34.86,34.95,False,False,40.53,40.53,-4.78,False,False,False,,,,False
+sp,TT,Trane Technologies,資本財,中くらい,5.61,下落,2026-12-29,390.97,-0.72,403.53,427.36,449.13,False,False,484.13,484.13,14.88,False,False,False,,,,False
+sp,TDG,TransDigm Group,資本財,中くらい,5.61,下落,2026-12-29,1299.69,-0.35,1234.11,1170.48,1203.39,False,False,1307.31,1307.31,-7.41,False,False,False,,,,False
+sp,TRV,Travelers Companies (The),金融,中くらい,2.06,上昇,2026-12-29,387.25,0.15,392.34,386.5,349.82,False,True,418.0,418.0,-9.67,False,False,True,2026-02-20,304.93,,False
+sp,TRMB,Trimble Inc.,情報技術,弱い,-6.1,下落,2026-12-29,57.21,-0.97,55.19,57.55,58.24,False,False,67.27,67.27,1.8,False,False,False,,,,False
+sp,TFC,Truist Financial,金融,中くらい,2.06,下落,2026-12-29,42.69,-0.25,44.28,46.77,48.61,False,False,52.26,52.26,13.87,False,False,False,,,,False
+sp,TWLO,Twilio,情報技術,弱い,-6.1,上昇,2026-12-29,175.26,0.59,179.71,225.47,202.47,False,True,308.4,308.4,15.52,False,False,False,,,,False
+sp,TYL,Tyler Technologies,情報技術,弱い,-6.1,下落,2026-12-29,411.38,-0.19,413.09,383.72,346.24,False,True,437.36,437.36,-15.84,False,False,True,2026-11-02,403.94,,False
+sp,TSN,Tyson Foods,生活必需品,中くらい,8.21,上昇,2026-12-29,64.14,0.09,63.08,58.08,59.46,False,True,65.75,65.75,-7.3,False,False,False,,,,False
+sp,USB,U.S. Bancorp,金融,中くらい,2.06,下落,2026-12-29,53.41,-0.12,54.86,57.65,58.18,False,False,62.56,62.56,8.94,False,False,False,,,,False
+sp,UBER,Uber,資本財,中くらい,5.61,下落,2026-12-29,60.21,-1.07,62.34,66.76,71.01,False,False,72.5,72.5,17.94,False,False,False,,,,False
+sp,UDR,"UDR, Inc.",不動産,強い,8.76,下落,2026-12-29,38.31,-0.79,37.03,35.63,36.68,False,False,38.83,38.83,-4.28,False,False,False,,,,False
+sp,ULTA,Ulta Beauty,一般消費財,中くらい,5.91,上昇,2026-12-29,600.78,-0.54,632.45,608.53,547.11,False,False,687.52,687.52,-8.93,False,False,True,2026-11-04,660.7,,False
+sp,UNP,Union Pacific Corporation,資本財,中くらい,5.61,上昇,2026-12-29,292.73,-0.06,291.01,289.14,279.22,True,True,309.86,309.86,-4.61,False,False,False,,,,True
+sp,UAL,United Airlines Holdings,資本財,中くらい,5.61,上昇,2026-12-29,107.12,-0.9,106.67,107.48,108.43,False,True,122.08,122.08,1.22,False,False,False,,,,False
+sp,UPS,United Parcel Service,資本財,中くらい,5.61,上昇,2026-12-29,115.96,0.49,112.8,105.28,104.84,True,True,121.3,121.3,-9.59,False,False,False,,,,True
+sp,URI,United Rentals,資本財,中くらい,5.61,下落,2026-12-29,1132.2,-0.42,1092.56,1078.54,1018.47,True,True,1202.12,1202.12,-10.04,False,False,False,,,,True
+sp,UNH,UnitedHealth Group,ヘルスケア,強い,9.04,下落,2026-12-29,354.21,-0.28,349.8,375.73,376.65,False,True,426.55,426.55,6.34,False,False,False,,,,False
+sp,UHS,Universal Health Services,ヘルスケア,強い,9.04,下落,2026-12-29,198.34,-0.04,184.55,183.18,172.37,True,False,204.75,204.75,-13.09,False,False,False,,,,True
+sp,VLO,Valero Energy,エネルギー,弱い,1.56,上昇,2026-12-29,367.62,0.42,347.18,380.13,315.95,False,True,461.52,461.52,-14.06,False,False,True,2025-09-03,155.38,,False
+sp,VEEV,Veeva Systems,ヘルスケア,強い,9.04,上昇,2026-12-29,276.58,-0.39,271.03,285.56,226.68,False,True,325.99,325.99,-18.04,False,False,True,2026-10-13,301.63,,False
+sp,VTR,Ventas,不動産,強い,8.76,上昇,2026-12-29,92.07,-0.37,89.33,87.23,87.84,False,True,93.48,93.48,-4.6,False,False,False,,,,False
+sp,VLTO,Veralto,資本財,中くらい,5.61,上昇,2026-12-29,117.47,-0.35,117.48,108.7,97.32,False,True,122.0,122.0,-17.15,False,False,True,2026-10-22,104.9,,False
+sp,VRSN,Verisign,情報技術,弱い,-6.1,上昇,2026-12-29,345.33,0.57,329.05,311.05,289.15,True,True,343.88,345.82,-16.27,False,True,True,2026-09-21,308.18,,False
+sp,VRSK,Verisk Analytics,資本財,中くらい,5.61,下落,2026-12-29,214.53,-0.22,207.14,193.63,187.38,True,True,216.42,216.42,-12.65,False,False,False,,,,True
+sp,VZ,Verizon,通信サービス,強い,10.49,上昇,2026-12-29,51.45,0.22,48.66,46.77,47.04,False,False,51.68,51.68,-8.55,False,False,False,,,,False
+sp,VRTX,Vertex Pharmaceuticals,ヘルスケア,強い,9.04,上昇,2026-12-29,520.83,-0.32,531.36,525.6,491.76,False,True,571.75,571.75,-5.58,False,False,True,2026-06-24,475.2,,False
+sp,VRT,Vertiv,資本財,中くらい,5.61,上昇,2026-12-29,185.18,-1.28,184.33,210.12,263.92,False,False,258.1,258.1,42.52,False,False,False,,,,False
+sp,VTRS,Viatris,ヘルスケア,強い,9.04,上昇,2026-12-29,18.91,-2.43,19.7,18.88,16.97,False,True,21.2,21.2,-10.27,False,False,True,2025-11-11,11.2,,False
+sp,VICI,Vici Properties,不動産,強い,8.76,下落,2026-12-29,24.09,-0.66,24.18,23.98,26.02,False,False,25.73,25.73,8.01,False,False,False,,,,False
+sp,V,Visa Inc.,金融,中くらい,2.06,上昇,2026-12-29,446.14,-0.21,430.73,406.67,363.26,True,True,448.63,448.63,-18.58,False,False,True,2026-07-28,366.59,,False
+sp,VST,Vistra Corp.,公益,強い,10.28,下落,2026-12-29,148.03,0.03,134.01,138.48,147.36,False,False,168.75,168.75,-0.45,False,False,False,,,,False
+sp,VMRK,Vivmark Residential,不動産,強い,8.76,下落,2026-12-29,68.17,-0.43,66.03,63.6,64.56,False,True,68.79,68.79,-5.3,False,False,False,,,,False
+sp,VMC,Vulcan Materials Company,素材,弱い,0.37,下落,2026-12-29,287.16,-0.34,284.5,268.79,276.63,False,False,303.11,303.11,-3.67,False,False,False,,,,False
+sp,WRB,W. R. Berkley Corporation,金融,中くらい,2.06,上昇,2026-12-29,74.91,0.01,75.47,73.72,70.49,False,True,79.78,79.78,-5.89,False,False,True,2026-11-04,76.71,,False
+sp,GWW,W. W. Grainger,資本財,中くらい,5.61,上昇,2026-12-29,1425.69,0.18,1428.19,1372.48,1300.43,False,True,1521.41,1521.41,-8.79,False,False,True,2026-05-07,1234.1,,False
+sp,WAB,Wabtec,資本財,中くらい,5.61,上昇,2026-12-29,288.67,-0.48,288.67,287.17,276.61,False,True,307.96,307.96,-4.18,False,False,False,,,,False
+sp,WMT,Walmart,生活必需品,中くらい,8.21,上昇,2026-12-29,124.19,-0.11,125.45,119.58,118.81,False,False,133.19,133.19,-4.33,False,False,False,,,,False
+sp,DIS,Walt Disney Company (The),通信サービス,強い,10.49,上昇,2026-12-29,135.35,0.04,130.33,117.17,107.31,True,True,136.64,136.64,-20.72,False,False,True,2026-10-22,113.13,,False
+sp,WM,Waste Management,資本財,中くらい,5.61,上昇,2026-12-29,242.53,-0.18,241.31,229.73,226.93,True,True,249.92,249.92,-6.43,False,False,False,,,,True
+sp,WAT,Waters Corporation,ヘルスケア,強い,9.04,上昇,2026-12-29,484.88,-0.04,474.09,454.69,394.52,True,True,492.17,492.17,-18.64,False,False,True,2026-08-04,396.08,,False
+sp,WEC,WEC Energy Group,公益,強い,10.28,上昇,2026-12-29,116.78,-0.95,117.02,111.7,112.3,False,True,121.5,121.5,-3.84,False,False,False,,,,False
+sp,WFC,Wells Fargo,金融,中くらい,2.06,下落,2026-12-29,79.75,0.18,78.95,81.93,82.5,False,False,89.58,89.58,3.45,False,False,False,,,,False
+sp,WELL,Welltower,不動産,強い,8.76,上昇,2026-12-29,264.31,-0.37,252.9,241.2,228.61,True,True,267.67,267.67,-13.51,False,False,True,2023-04-28,79.22,,False
+sp,WST,West Pharmaceutical Services,ヘルスケア,強い,9.04,上昇,2026-12-29,379.59,-0.2,373.42,382.16,341.7,False,True,438.27,438.27,-9.98,False,False,True,2026-06-09,334.66,,False
+sp,WDC,Western Digital,情報技術,弱い,-6.1,上昇,2026-12-29,357.1,-0.38,326.15,357.53,428.89,False,True,447.71,447.71,20.1,False,False,False,,,,False
+sp,WY,Weyerhaeuser,不動産,強い,8.76,下落,2026-12-29,19.34,-0.8,19.92,20.02,22.56,False,False,22.25,22.25,16.69,False,False,False,,,,False
+sp,WSM,"Williams-Sonoma, Inc.",一般消費財,中くらい,5.91,下落,2026-12-29,173.24,-1.23,189.14,225.09,215.86,False,False,274.45,274.45,24.6,False,False,False,,,,False
+sp,WMB,Williams Companies,エネルギー,弱い,1.56,下落,2026-12-29,73.74,-0.63,70.98,70.57,72.37,False,False,76.0,76.0,-1.85,False,False,False,,,,False
+sp,WTW,Willis Towers Watson,金融,中くらい,2.06,上昇,2026-12-29,356.58,0.08,350.16,326.11,303.99,True,True,361.84,361.84,-14.75,False,False,False,,,,True
+sp,WDAY,"Workday, Inc.",情報技術,弱い,-6.1,下落,2026-12-29,166.62,0.17,169.74,184.96,159.82,False,True,212.91,212.91,-4.09,False,False,False,,,,False
+sp,WYNN,Wynn Resorts,一般消費財,中くらい,5.91,下落,2026-12-29,81.21,0.1,82.92,80.45,92.99,False,False,89.63,89.63,14.51,False,False,False,,,,False
+sp,XEL,Xcel Energy,公益,強い,10.28,上昇,2026-12-29,79.23,-0.51,79.49,77.07,78.37,False,False,82.96,82.96,-1.09,False,False,False,,,,False
+sp,XYL,Xylem Inc.,資本財,中くらい,5.61,下落,2026-12-29,97.73,-0.64,96.73,99.63,110.11,False,False,110.29,110.29,12.67,False,False,False,,,,False
+sp,YUM,Yum! Brands,一般消費財,中くらい,5.91,上昇,2026-12-29,165.44,-0.17,166.4,154.89,154.4,False,True,171.65,171.65,-6.67,False,False,False,,,,False
+sp,ZBRA,Zebra Technologies,情報技術,弱い,-6.1,上昇,2026-12-29,332.88,-0.49,322.45,346.11,296.85,False,True,392.78,392.78,-10.82,False,False,True,2026-07-31,293.82,,False
+sp,ZBH,Zimmer Biomet,ヘルスケア,強い,9.04,上昇,2026-12-29,105.05,-0.92,106.35,99.78,94.21,False,True,112.55,112.55,-10.32,False,False,False,,,,False
+sp,ZTS,Zoetis,ヘルスケア,強い,9.04,下落,2026-12-29,82.95,-1.64,81.25,78.54,84.89,False,False,89.29,89.29,2.34,False,False,False,,,,False
