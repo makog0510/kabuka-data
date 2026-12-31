@@ -13,10 +13,10 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -q pandas numpy yfinance openpyxl requests
-      - run: cd scripts && python rut_nwave.py check ../out/rut_check.json
+      - run: cd scripts && python sell_check.py rut
       - run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git add out/rut_check.json
+          git add out/sell_check_rut.json
           git commit -m "記事の検証 $(date -u +%FT%H:%M)" || exit 0
           git pull --rebase && git push

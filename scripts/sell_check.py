@@ -103,13 +103,16 @@ def summ(rows):
 
 
 import sys
-if __name__ == '__main__' and len(sys.argv) > 1:
+IDX = (('日経平均', '^N225'), ('S&P500', '^GSPC'), ('ナスダック100', '^NDX'), ('SOX指数', '^SOX'))
+if __name__ == '__main__' and len(sys.argv) > 1 and sys.argv[1] == 'rut':
+    IDX = (('ラッセル2000', '^RUT'),)
+if __name__ == '__main__' and len(sys.argv) > 1 and sys.argv[1] != 'rut':
     pass
 elif __name__ == '__main__':
     res = {'週足': {}, '日足': {}, '指数別': {}, '月足×週足': {}, '今': {}}
     allw = {s: [] for s in ORDER}; alld = {s: [] for s in ORDER}
     mw = {}
-    for name, t in (('日経平均', '^N225'), ('S&P500', '^GSPC'), ('ナスダック100', '^NDX'), ('SOX指数', '^SOX')):
+    for name, t in IDX:
         df = get(t)
         mb = bars(df, 'ME'); wb = bars(df, 'W-FRI')
         mcache = {}
@@ -135,12 +138,12 @@ elif __name__ == '__main__':
                         if st == '上昇トレンドの調整中':
                             mw.setdefault('月足調整中・' + ('週足N' if wv else '週足それ以外'), []).append(ret)
         res['指数別'][name] = {tf: {s: summ(per[tf][s]) for s in ORDER} for tf in per}
-        res['今'][name] = {'11月末の月足': classify(mb, pd.Timestamp('2026-11-30')), '期間': f'{df.index[0].date()}〜{df.index[-1].date()}'}
+        res['今'][name] = {'11月末の月足': classify(mb, pd.Timestamp('2026-11-30')), '12月末の月足': classify(mb, pd.Timestamp('2026-12-31')), '期間': f'{df.index[0].date()}〜{df.index[-1].date()}'}
         print(name, 'done')
     res['週足'] = {s: summ(allw[s]) for s in ORDER}
     res['日足'] = {s: summ(alld[s]) for s in ORDER}
     res['月足×週足'] = {k: summ(v) for k, v in mw.items()}
-    json.dump(res, open('../out/sell_check.json', 'w'), ensure_ascii=False, indent=1)
+    json.dump(res, open('../out/sell_check_rut.json' if len(sys.argv) > 1 else '../out/sell_check.json', 'w'), ensure_ascii=False, indent=1)
     print(json.dumps({k: res[k] for k in ('週足', '日足', '月足×週足', '今')}, ensure_ascii=False, indent=1))
 
 
@@ -161,5 +164,5 @@ def lehman():
     print(json.dumps(out, ensure_ascii=False, indent=1))
 
 
-if __name__ == '__main__' and len(sys.argv) > 1:
+if __name__ == '__main__' and len(sys.argv) > 1 and sys.argv[1] == 'lehman':
     lehman()
