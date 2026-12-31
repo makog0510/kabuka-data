@@ -1,0 +1,1370 @@
+{
+ "データ": {
+  "RUT": {
+   "最初": "1987-12-03",
+   "最後": "2026-12-31",
+   "日数": 9843,
+   "最後の終値": 2620.71
+  },
+  "IWM": {
+   "最初": "2000-08-21",
+   "最後": "2026-12-31",
+   "日数": 6630
+  },
+  "IWMとの照合": {
+   "重なる日数": 6630,
+   "日々の騰落率の相関": 0.9891,
+   "騰落率の差が1%を超えた日": 31,
+   "比率（RUT÷IWM）の最初と最後": [
+    9.983,
+    10.089
+   ]
+  },
+  "高値<安値の足": 0,
+  "前日比±15%超の日": []
+ },
+ "今": [
+  {
+   "id": "rut_m",
+   "market": "ラッセル2000",
+   "mkey": "rut",
+   "tf": "月足",
+   "tfk": "m",
+   "trend": "上昇",
+   "date": "2026-12-31",
+   "close": 2620.71,
+   "turn_line": 1993.27,
+   "turn_close": true,
+   "close_line": 1993.27,
+   "turn_date": "2025-05-30",
+   "line": 2404.99,
+   "line_date": "2026-03-30",
+   "line_kind": "A",
+   "gap": -8.2,
+   "n_start": 1732.99,
+   "n_start_date": "2025-04-09",
+   "waves": 4,
+   "n_done": "完成"
+  },
+  {
+   "id": "rut_w",
+   "market": "ラッセル2000",
+   "mkey": "rut",
+   "tf": "週足",
+   "tfk": "w",
+   "trend": "下落",
+   "date": "2026-12-31",
+   "close": 2620.71,
+   "turn_line": 2902.47,
+   "turn_close": false,
+   "turn_date": "2026-09-10",
+   "line": 2709.38,
+   "line_date": "2026-12-24",
+   "line_kind": "A",
+   "gap": 3.4,
+   "n_start": 3069.71,
+   "n_start_date": "2026-08-14",
+   "waves": 7,
+   "n_done": "完成"
+  },
+  {
+   "id": "rut_d",
+   "market": "ラッセル2000",
+   "mkey": "rut",
+   "tf": "日足",
+   "tfk": "d",
+   "trend": "下落",
+   "date": "2026-12-31",
+   "close": 2620.71,
+   "turn_line": 2668.72,
+   "turn_close": false,
+   "turn_date": "2026-12-30",
+   "line": 2709.38,
+   "line_date": "2026-12-24",
+   "line_kind": "A",
+   "gap": 3.4,
+   "n_start": 2709.38,
+   "n_start_date": "2026-12-24",
+   "waves": 1,
+   "n_done": "まだ",
+   "n_line": 2619.52,
+   "n_line_date": "2026-12-31",
+   "n_gap": -0.0
+  }
+ ],
+ "今_IWM": [
+  {
+   "id": "iwm_m",
+   "trend": "上昇",
+   "turn_date": "2025-05-30",
+   "line": 238.69,
+   "n_done": "完成"
+  },
+  {
+   "id": "iwm_w",
+   "trend": "下落",
+   "turn_date": "2026-09-10",
+   "line": 268.88,
+   "n_done": "完成"
+  },
+  {
+   "id": "iwm_d",
+   "trend": "下落",
+   "turn_date": "2026-12-30",
+   "line": 268.88,
+   "n_done": "まだ"
+  }
+ ],
+ "2016年7月〜": {
+  "週足": {
+   "回数": 22,
+   "本物の底": "15/22",
+   "本物の底%": 68.2,
+   "持ち続けた回数": 22,
+   "平均%": 2.71,
+   "勝率%": 63.6,
+   "利益÷損失": 2.38,
+   "最大の負け%": -14.01
+  },
+  "週足_一覧": [
+   {
+    "date": "2016-07-11",
+    "close_back": false,
+    "px": 1190.17,
+    "bottom": 1085.88,
+    "real": true,
+    "hold%": 1.34
+   },
+   {
+    "date": "2016-11-11",
+    "close_back": false,
+    "px": 1263.46,
+    "bottom": 1156.08,
+    "real": true,
+    "hold%": 7.16
+   },
+   {
+    "date": "2017-02-10",
+    "close_back": false,
+    "px": 1388.6,
+    "bottom": 1341.46,
+    "real": false,
+    "hold%": -3.39
+   },
+   {
+    "date": "2017-04-25",
+    "close_back": false,
+    "px": 1414.82,
+    "bottom": 1335.04,
+    "real": true,
+    "hold%": -1.27
+   },
+   {
+    "date": "2017-09-25",
+    "close_back": false,
+    "px": 1452.09,
+    "bottom": 1349.35,
+    "real": true,
+    "hold%": 3.64
+   },
+   {
+    "date": "2018-05-09",
+    "close_back": false,
+    "px": 1592.04,
+    "bottom": 1436.43,
+    "real": true,
+    "hold%": 3.81
+   },
+   {
+    "date": "2019-02-15",
+    "close_back": false,
+    "px": 1553.34,
+    "bottom": 1266.92,
+    "real": true,
+    "hold%": 0.07
+   },
+   {
+    "date": "2019-07-31",
+    "close_back": false,
+    "px": 1586.77,
+    "bottom": 1460.49,
+    "real": false,
+    "hold%": -7.96
+   },
+   {
+    "date": "2019-09-13",
+    "close_back": false,
+    "px": 1586.77,
+    "bottom": 1450.32,
+    "real": false,
+    "hold%": 3.7
+   },
+   {
+    "date": "2020-05-26",
+    "close_back": false,
+    "px": 1373.39,
+    "bottom": 966.22,
+    "real": true,
+    "hold%": 8.12
+   },
+   {
+    "date": "2020-10-05",
+    "close_back": false,
+    "px": 1572.06,
+    "bottom": 1432.57,
+    "real": true,
+    "hold%": 38.14
+   },
+   {
+    "date": "2021-06-08",
+    "close_back": false,
+    "px": 2322.91,
+    "bottom": 2132.25,
+    "real": false,
+    "hold%": -4.02
+   },
+   {
+    "date": "2021-08-27",
+    "close_back": false,
+    "px": 2258.32,
+    "bottom": 2107.07,
+    "real": false,
+    "hold%": -3.08
+   },
+   {
+    "date": "2022-03-18",
+    "close_back": false,
+    "px": 2067.28,
+    "bottom": 1894.45,
+    "real": false,
+    "hold%": -6.51
+   },
+   {
+    "date": "2022-08-05",
+    "close_back": false,
+    "px": 1919.73,
+    "bottom": 1641.47,
+    "real": true,
+    "hold%": -14.01
+   },
+   {
+    "date": "2022-10-18",
+    "close_back": false,
+    "px": 1775.77,
+    "bottom": 1641.94,
+    "real": true,
+    "hold%": -3.03
+   },
+   {
+    "date": "2023-05-23",
+    "close_back": false,
+    "px": 1812.37,
+    "bottom": 1695.23,
+    "real": false,
+    "hold%": 1.02
+   },
+   {
+    "date": "2023-12-13",
+    "close_back": false,
+    "px": 1926.81,
+    "bottom": 1633.67,
+    "real": true,
+    "hold%": 4.31
+   },
+   {
+    "date": "2024-07-11",
+    "close_back": false,
+    "px": 2112.32,
+    "bottom": 1931.54,
+    "real": true,
+    "hold%": 8.14
+   },
+   {
+    "date": "2025-05-16",
+    "close_back": false,
+    "px": 2110.54,
+    "bottom": 1732.99,
+    "real": true,
+    "hold%": 3.73
+   },
+   {
+    "date": "2025-08-12",
+    "close_back": false,
+    "px": 2283.2,
+    "bottom": 2143.43,
+    "real": true,
+    "hold%": 12.53
+   },
+   {
+    "date": "2026-04-14",
+    "close_back": false,
+    "px": 2706.36,
+    "bottom": 2404.99,
+    "real": true,
+    "hold%": 7.25
+   }
+  ],
+  "月足": {
+   "回数": 10,
+   "本物の底": "7/10",
+   "本物の底%": 70.0,
+   "持ち続けた回数": 9,
+   "平均%": 2.97,
+   "勝率%": 22.2,
+   "利益÷損失": 2.1,
+   "最大の負け%": -7.21
+  },
+  "月足（騙しの戻しを除く）": {
+   "回数": 2,
+   "本物の底": "1/2",
+   "本物の底%": 50.0,
+   "持ち続けた回数": 2,
+   "平均%": -3.83,
+   "勝率%": 0.0,
+   "利益÷損失": 0.0,
+   "最大の負け%": -7.21
+  },
+  "月足（月末の終値で戻した騙しだけ）": {
+   "回数": 8,
+   "本物の底": "6/8",
+   "本物の底%": 75.0,
+   "持ち続けた回数": 7,
+   "平均%": 4.91,
+   "勝率%": 28.6,
+   "利益÷損失": 3.07,
+   "最大の負け%": -5.17
+  },
+  "月足_一覧": [
+   {
+    "date": "2016-07-29",
+    "close_back": true,
+    "px": 1219.94,
+    "bottom": 943.1,
+    "real": true,
+    "hold%": -2.34
+   },
+   {
+    "date": "2016-11-30",
+    "close_back": true,
+    "px": 1322.34,
+    "bottom": 1156.08,
+    "real": true,
+    "hold%": 8.63
+   },
+   {
+    "date": "2019-01-31",
+    "close_back": true,
+    "px": 1499.42,
+    "bottom": 1266.92,
+    "real": true,
+    "hold%": -2.6
+   },
+   {
+    "date": "2019-09-30",
+    "close_back": true,
+    "px": 1523.37,
+    "bottom": 1450.32,
+    "real": false,
+    "hold%": -4.8
+   },
+   {
+    "date": "2020-07-31",
+    "close_back": true,
+    "px": 1480.43,
+    "bottom": 966.22,
+    "real": true,
+    "hold%": 42.33
+   },
+   {
+    "date": "2023-01-26",
+    "close_back": false,
+    "px": 1905.84,
+    "bottom": 1641.47,
+    "real": true,
+    "hold%": -0.46
+   },
+   {
+    "date": "2023-03-03",
+    "close_back": false,
+    "px": 1906.46,
+    "bottom": 1875.81,
+    "real": false,
+    "hold%": -7.21
+   },
+   {
+    "date": "2023-07-31",
+    "close_back": true,
+    "px": 2003.18,
+    "bottom": 1704.82,
+    "real": false,
+    "hold%": -5.17
+   },
+   {
+    "date": "2023-12-29",
+    "close_back": true,
+    "px": 2027.07,
+    "bottom": 1633.67,
+    "real": true,
+    "hold%": -1.67
+   },
+   {
+    "date": "2025-05-30",
+    "close_back": true,
+    "px": 2066.29,
+    "bottom": 1732.99,
+    "real": true,
+    "hold%": null
+   }
+  ]
+ },
+ "データの最初から": {
+  "週足": {
+   "回数": 79,
+   "本物の底": "50/79",
+   "本物の底%": 63.3,
+   "持ち続けた回数": 79,
+   "平均%": 3.7,
+   "勝率%": 60.8,
+   "利益÷損失": 3.22,
+   "最大の負け%": -14.01
+  },
+  "週足_一覧": [
+   {
+    "date": "1988-06-08",
+    "close_back": false,
+    "px": 145.53,
+    "bottom": 136.29,
+    "real": true,
+    "hold%": 1.98
+   },
+   {
+    "date": "1989-01-06",
+    "close_back": false,
+    "px": 149.16,
+    "bottom": 139.49,
+    "real": true,
+    "hold%": 17.79
+   },
+   {
+    "date": "1990-01-02",
+    "close_back": false,
+    "px": 169.06,
+    "bottom": 162.5,
+    "real": false,
+    "hold%": -3.88
+   },
+   {
+    "date": "1990-03-06",
+    "close_back": false,
+    "px": 160.35,
+    "bottom": 152.44,
+    "real": false,
+    "hold%": 3.85
+   },
+   {
+    "date": "1990-11-12",
+    "close_back": false,
+    "px": 122.8,
+    "bottom": 118.45,
+    "real": true,
+    "hold%": 4.85
+   },
+   {
+    "date": "1991-01-23",
+    "close_back": false,
+    "px": 132.2,
+    "bottom": 124.52,
+    "real": true,
+    "hold%": 28.37
+   },
+   {
+    "date": "1991-05-30",
+    "close_back": false,
+    "px": 176.16,
+    "bottom": 169.19,
+    "real": false,
+    "hold%": -3.96
+   },
+   {
+    "date": "1991-08-30",
+    "close_back": false,
+    "px": 178.94,
+    "bottom": 166.18,
+    "real": true,
+    "hold%": -1.86
+   },
+   {
+    "date": "1991-12-31",
+    "close_back": false,
+    "px": 188.34,
+    "bottom": 174.43,
+    "real": true,
+    "hold%": 9.05
+   },
+   {
+    "date": "1992-07-28",
+    "close_back": false,
+    "px": 191.26,
+    "bottom": 185.32,
+    "real": false,
+    "hold%": -1.6
+   },
+   {
+    "date": "1992-10-20",
+    "close_back": false,
+    "px": 194.73,
+    "bottom": 183.4,
+    "real": true,
+    "hold%": 14.15
+   },
+   {
+    "date": "1993-05-04",
+    "close_back": false,
+    "px": 225.45,
+    "bottom": 218.4,
+    "real": true,
+    "hold%": 10.87
+   },
+   {
+    "date": "1993-12-29",
+    "close_back": false,
+    "px": 254.37,
+    "bottom": 246.66,
+    "real": false,
+    "hold%": 2.01
+   },
+   {
+    "date": "1994-08-10",
+    "close_back": false,
+    "px": 245.98,
+    "bottom": 238.22,
+    "real": false,
+    "hold%": 1.59
+   },
+   {
+    "date": "1995-02-08",
+    "close_back": false,
+    "px": 253.13,
+    "bottom": 233.89,
+    "real": true,
+    "hold%": 19.85
+   },
+   {
+    "date": "1996-02-01",
+    "close_back": false,
+    "px": 316.89,
+    "bottom": 299.45,
+    "real": true,
+    "hold%": 7.07
+   },
+   {
+    "date": "1996-09-09",
+    "close_back": false,
+    "px": 335.62,
+    "bottom": 303.04,
+    "real": true,
+    "hold%": 7.89
+   },
+   {
+    "date": "1997-05-20",
+    "close_back": false,
+    "px": 367.87,
+    "bottom": 335.18,
+    "real": true,
+    "hold%": 10.41
+   },
+   {
+    "date": "1998-02-04",
+    "close_back": false,
+    "px": 438.62,
+    "bottom": 404.86,
+    "real": false,
+    "hold%": 7.83
+   },
+   {
+    "date": "1998-10-30",
+    "close_back": false,
+    "px": 376.97,
+    "bottom": 303.87,
+    "real": true,
+    "hold%": 3.08
+   },
+   {
+    "date": "1999-04-06",
+    "close_back": false,
+    "px": 403.52,
+    "bottom": 381.96,
+    "real": true,
+    "hold%": 6.9
+   },
+   {
+    "date": "1999-09-10",
+    "close_back": false,
+    "px": 438.26,
+    "bottom": 417.07,
+    "real": false,
+    "hold%": -3.2
+   },
+   {
+    "date": "1999-11-01",
+    "close_back": false,
+    "px": 430.72,
+    "bottom": 406.33,
+    "real": true,
+    "hold%": 13.42
+   },
+   {
+    "date": "2000-06-06",
+    "close_back": false,
+    "px": 520.32,
+    "bottom": 441.56,
+    "real": false,
+    "hold%": -2.39
+   },
+   {
+    "date": "2000-12-28",
+    "close_back": false,
+    "px": 487.23,
+    "bottom": 440.76,
+    "real": false,
+    "hold%": 1.5
+   },
+   {
+    "date": "2001-05-21",
+    "close_back": false,
+    "px": 510.94,
+    "bottom": 419.7,
+    "real": false,
+    "hold%": -3.32
+   },
+   {
+    "date": "2001-11-06",
+    "close_back": false,
+    "px": 439.81,
+    "bottom": 373.62,
+    "real": true,
+    "hold%": 6.42
+   },
+   {
+    "date": "2002-03-04",
+    "close_back": false,
+    "px": 484.0,
+    "bottom": 457.05,
+    "real": false,
+    "hold%": 2.02
+   },
+   {
+    "date": "2002-11-21",
+    "close_back": false,
+    "px": 392.73,
+    "bottom": 324.9,
+    "real": true,
+    "hold%": -3.33
+   },
+   {
+    "date": "2003-03-17",
+    "close_back": false,
+    "px": 364.93,
+    "bottom": 343.06,
+    "real": true,
+    "hold%": 25.1
+   },
+   {
+    "date": "2003-08-18",
+    "close_back": false,
+    "px": 478.8,
+    "bottom": 449.97,
+    "real": true,
+    "hold%": 18.26
+   },
+   {
+    "date": "2004-04-02",
+    "close_back": false,
+    "px": 603.16,
+    "bottom": 556.13,
+    "real": false,
+    "hold%": -7.8
+   },
+   {
+    "date": "2004-10-04",
+    "close_back": false,
+    "px": 591.53,
+    "bottom": 515.9,
+    "real": true,
+    "hold%": 5.11
+   },
+   {
+    "date": "2005-02-01",
+    "close_back": false,
+    "px": 625.81,
+    "bottom": 604.17,
+    "real": false,
+    "hold%": -1.42
+   },
+   {
+    "date": "2005-06-17",
+    "close_back": false,
+    "px": 647.64,
+    "bottom": 570.03,
+    "real": true,
+    "hold%": -0.35
+   },
+   {
+    "date": "2005-11-22",
+    "close_back": false,
+    "px": 682.49,
+    "bottom": 614.76,
+    "real": true,
+    "hold%": -1.97
+   },
+   {
+    "date": "2006-01-09",
+    "close_back": false,
+    "px": 699.39,
+    "bottom": 666.58,
+    "real": true,
+    "hold%": 5.84
+   },
+   {
+    "date": "2006-08-30",
+    "close_back": false,
+    "px": 716.05,
+    "bottom": 668.58,
+    "real": true,
+    "hold%": 8.28
+   },
+   {
+    "date": "2007-01-16",
+    "close_back": false,
+    "px": 798.53,
+    "bottom": 768.69,
+    "real": false,
+    "hold%": -3.74
+   },
+   {
+    "date": "2007-04-16",
+    "close_back": false,
+    "px": 830.01,
+    "bottom": 760.06,
+    "real": false,
+    "hold%": -1.24
+   },
+   {
+    "date": "2007-09-04",
+    "close_back": false,
+    "px": 802.57,
+    "bottom": 736.0,
+    "real": false,
+    "hold%": -5.38
+   },
+   {
+    "date": "2007-12-26",
+    "close_back": false,
+    "px": 796.34,
+    "bottom": 734.45,
+    "real": false,
+    "hold%": -7.6
+   },
+   {
+    "date": "2008-05-02",
+    "close_back": false,
+    "px": 731.24,
+    "bottom": 643.28,
+    "real": false,
+    "hold%": -11.47
+   },
+   {
+    "date": "2009-06-01",
+    "close_back": false,
+    "px": 511.82,
+    "bottom": 342.59,
+    "real": true,
+    "hold%": -4.49
+   },
+   {
+    "date": "2009-07-16",
+    "close_back": false,
+    "px": 520.06,
+    "bottom": 473.54,
+    "real": true,
+    "hold%": 10.83
+   },
+   {
+    "date": "2009-12-04",
+    "close_back": false,
+    "px": 605.44,
+    "bottom": 553.31,
+    "real": true,
+    "hold%": 0.31
+   },
+   {
+    "date": "2010-09-21",
+    "close_back": false,
+    "px": 672.16,
+    "bottom": 587.67,
+    "real": true,
+    "hold%": 21.41
+   },
+   {
+    "date": "2011-10-24",
+    "close_back": false,
+    "px": 718.63,
+    "bottom": 601.71,
+    "real": true,
+    "hold%": 9.29
+   },
+   {
+    "date": "2012-08-21",
+    "close_back": false,
+    "px": 820.44,
+    "bottom": 729.75,
+    "real": true,
+    "hold%": -1.61
+   },
+   {
+    "date": "2012-12-11",
+    "close_back": false,
+    "px": 830.55,
+    "bottom": 763.55,
+    "real": true,
+    "hold%": 12.78
+   },
+   {
+    "date": "2013-05-03",
+    "close_back": false,
+    "px": 953.53,
+    "bottom": 898.4,
+    "real": true,
+    "hold%": 15.33
+   },
+   {
+    "date": "2014-02-21",
+    "close_back": false,
+    "px": 1167.96,
+    "bottom": 1082.72,
+    "real": false,
+    "hold%": -6.18
+   },
+   {
+    "date": "2014-06-06",
+    "close_back": false,
+    "px": 1158.69,
+    "bottom": 1082.53,
+    "real": false,
+    "hold%": -4.43
+   },
+   {
+    "date": "2014-11-12",
+    "close_back": false,
+    "px": 1183.85,
+    "bottom": 1040.47,
+    "real": true,
+    "hold%": -2.69
+   },
+   {
+    "date": "2014-12-22",
+    "close_back": false,
+    "px": 1196.01,
+    "bottom": 1134.51,
+    "real": true,
+    "hold%": 3.15
+   },
+   {
+    "date": "2015-11-03",
+    "close_back": false,
+    "px": 1193.99,
+    "bottom": 1078.63,
+    "real": false,
+    "hold%": -4.46
+   },
+   {
+    "date": "2016-02-26",
+    "close_back": false,
+    "px": 1037.27,
+    "bottom": 943.1,
+    "real": true,
+    "hold%": 4.69
+   },
+   {
+    "date": "2016-07-11",
+    "close_back": false,
+    "px": 1190.17,
+    "bottom": 1085.88,
+    "real": true,
+    "hold%": 1.34
+   },
+   {
+    "date": "2016-11-11",
+    "close_back": false,
+    "px": 1263.46,
+    "bottom": 1156.08,
+    "real": true,
+    "hold%": 7.16
+   },
+   {
+    "date": "2017-02-10",
+    "close_back": false,
+    "px": 1388.6,
+    "bottom": 1341.46,
+    "real": false,
+    "hold%": -3.39
+   },
+   {
+    "date": "2017-04-25",
+    "close_back": false,
+    "px": 1414.82,
+    "bottom": 1335.04,
+    "real": true,
+    "hold%": -1.27
+   },
+   {
+    "date": "2017-09-25",
+    "close_back": false,
+    "px": 1452.09,
+    "bottom": 1349.35,
+    "real": true,
+    "hold%": 3.64
+   },
+   {
+    "date": "2018-05-09",
+    "close_back": false,
+    "px": 1592.04,
+    "bottom": 1436.43,
+    "real": true,
+    "hold%": 3.81
+   },
+   {
+    "date": "2019-02-15",
+    "close_back": false,
+    "px": 1553.34,
+    "bottom": 1266.92,
+    "real": true,
+    "hold%": 0.07
+   },
+   {
+    "date": "2019-07-31",
+    "close_back": false,
+    "px": 1586.77,
+    "bottom": 1460.49,
+    "real": false,
+    "hold%": -7.96
+   },
+   {
+    "date": "2019-09-13",
+    "close_back": false,
+    "px": 1586.77,
+    "bottom": 1450.32,
+    "real": false,
+    "hold%": 3.7
+   },
+   {
+    "date": "2020-05-26",
+    "close_back": false,
+    "px": 1373.39,
+    "bottom": 966.22,
+    "real": true,
+    "hold%": 8.12
+   },
+   {
+    "date": "2020-10-05",
+    "close_back": false,
+    "px": 1572.06,
+    "bottom": 1432.57,
+    "real": true,
+    "hold%": 38.14
+   },
+   {
+    "date": "2021-06-08",
+    "close_back": false,
+    "px": 2322.91,
+    "bottom": 2132.25,
+    "real": false,
+    "hold%": -4.02
+   },
+   {
+    "date": "2021-08-27",
+    "close_back": false,
+    "px": 2258.32,
+    "bottom": 2107.07,
+    "real": false,
+    "hold%": -3.08
+   },
+   {
+    "date": "2022-03-18",
+    "close_back": false,
+    "px": 2067.28,
+    "bottom": 1894.45,
+    "real": false,
+    "hold%": -6.51
+   },
+   {
+    "date": "2022-08-05",
+    "close_back": false,
+    "px": 1919.73,
+    "bottom": 1641.47,
+    "real": true,
+    "hold%": -14.01
+   },
+   {
+    "date": "2022-10-18",
+    "close_back": false,
+    "px": 1775.77,
+    "bottom": 1641.94,
+    "real": true,
+    "hold%": -3.03
+   },
+   {
+    "date": "2023-05-23",
+    "close_back": false,
+    "px": 1812.37,
+    "bottom": 1695.23,
+    "real": false,
+    "hold%": 1.02
+   },
+   {
+    "date": "2023-12-13",
+    "close_back": false,
+    "px": 1926.81,
+    "bottom": 1633.67,
+    "real": true,
+    "hold%": 4.31
+   },
+   {
+    "date": "2024-07-11",
+    "close_back": false,
+    "px": 2112.32,
+    "bottom": 1931.54,
+    "real": true,
+    "hold%": 8.14
+   },
+   {
+    "date": "2025-05-16",
+    "close_back": false,
+    "px": 2110.54,
+    "bottom": 1732.99,
+    "real": true,
+    "hold%": 3.73
+   },
+   {
+    "date": "2025-08-12",
+    "close_back": false,
+    "px": 2283.2,
+    "bottom": 2143.43,
+    "real": true,
+    "hold%": 12.53
+   },
+   {
+    "date": "2026-04-14",
+    "close_back": false,
+    "px": 2706.36,
+    "bottom": 2404.99,
+    "real": true,
+    "hold%": 7.25
+   }
+  ],
+  "月足": {
+   "回数": 29,
+   "本物の底": "18/29",
+   "本物の底%": 62.1,
+   "持ち続けた回数": 28,
+   "平均%": 8.16,
+   "勝率%": 35.7,
+   "利益÷損失": 3.22,
+   "最大の負け%": -16.58
+  },
+  "月足（騙しの戻しを除く）": {
+   "回数": 4,
+   "本物の底": "3/4",
+   "本物の底%": 75.0,
+   "持ち続けた回数": 4,
+   "平均%": 32.3,
+   "勝率%": 50.0,
+   "利益÷損失": 17.85,
+   "最大の負け%": -7.21
+  },
+  "月足（月末の終値で戻した騙しだけ）": {
+   "回数": 25,
+   "本物の底": "15/25",
+   "本物の底%": 60.0,
+   "持ち続けた回数": 24,
+   "平均%": 4.13,
+   "勝率%": 33.3,
+   "利益÷損失": 2.04,
+   "最大の負け%": -16.58
+  },
+  "月足_一覧": [
+   {
+    "date": "1988-12-30",
+    "close_back": true,
+    "px": 147.37,
+    "bottom": 139.49,
+    "real": true,
+    "hold%": -5.33
+   },
+   {
+    "date": "1991-01-31",
+    "close_back": true,
+    "px": 144.17,
+    "bottom": 118.45,
+    "real": true,
+    "hold%": 28.54
+   },
+   {
+    "date": "1992-11-30",
+    "close_back": true,
+    "px": 213.81,
+    "bottom": 183.4,
+    "real": true,
+    "hold%": 15.36
+   },
+   {
+    "date": "1994-05-31",
+    "close_back": true,
+    "px": 249.28,
+    "bottom": 241.95,
+    "real": false,
+    "hold%": -3.61
+   },
+   {
+    "date": "1994-08-31",
+    "close_back": true,
+    "px": 257.32,
+    "bottom": 238.22,
+    "real": false,
+    "hold%": -5.08
+   },
+   {
+    "date": "1994-12-30",
+    "close_back": true,
+    "px": 250.36,
+    "bottom": 233.89,
+    "real": true,
+    "hold%": 61.71
+   },
+   {
+    "date": "1998-12-31",
+    "close_back": true,
+    "px": 421.96,
+    "bottom": 303.87,
+    "real": true,
+    "hold%": -7.04
+   },
+   {
+    "date": "1999-04-30",
+    "close_back": true,
+    "px": 432.81,
+    "bottom": 381.96,
+    "real": true,
+    "hold%": 2.02
+   },
+   {
+    "date": "2000-12-29",
+    "close_back": true,
+    "px": 483.53,
+    "bottom": 440.76,
+    "real": false,
+    "hold%": -8.85
+   },
+   {
+    "date": "2001-04-30",
+    "close_back": true,
+    "px": 485.32,
+    "bottom": 419.7,
+    "real": false,
+    "hold%": -16.58
+   },
+   {
+    "date": "2001-11-30",
+    "close_back": true,
+    "px": 460.78,
+    "bottom": 373.62,
+    "real": true,
+    "hold%": -0.81
+   },
+   {
+    "date": "2003-05-06",
+    "close_back": false,
+    "px": 413.64,
+    "bottom": 324.9,
+    "real": true,
+    "hold%": 28.3
+   },
+   {
+    "date": "2004-09-30",
+    "close_back": true,
+    "px": 572.94,
+    "bottom": 515.9,
+    "real": true,
+    "hold%": 32.66
+   },
+   {
+    "date": "2007-09-28",
+    "close_back": true,
+    "px": 805.45,
+    "bottom": 736.0,
+    "real": false,
+    "hold%": -8.62
+   },
+   {
+    "date": "2007-12-31",
+    "close_back": true,
+    "px": 766.03,
+    "bottom": 734.45,
+    "real": false,
+    "hold%": -6.88
+   },
+   {
+    "date": "2008-05-30",
+    "close_back": true,
+    "px": 748.28,
+    "bottom": 643.28,
+    "real": false,
+    "hold%": -7.83
+   },
+   {
+    "date": "2008-08-29",
+    "close_back": true,
+    "px": 739.5,
+    "bottom": 647.37,
+    "real": false,
+    "hold%": -8.1
+   },
+   {
+    "date": "2009-06-01",
+    "close_back": false,
+    "px": 519.0,
+    "bottom": 342.59,
+    "real": true,
+    "hold%": 108.58
+   },
+   {
+    "date": "2014-11-28",
+    "close_back": true,
+    "px": 1173.23,
+    "bottom": 1040.47,
+    "real": true,
+    "hold%": 3.23
+   },
+   {
+    "date": "2016-07-29",
+    "close_back": true,
+    "px": 1219.94,
+    "bottom": 943.1,
+    "real": true,
+    "hold%": -2.34
+   },
+   {
+    "date": "2016-11-30",
+    "close_back": true,
+    "px": 1322.34,
+    "bottom": 1156.08,
+    "real": true,
+    "hold%": 8.63
+   },
+   {
+    "date": "2019-01-31",
+    "close_back": true,
+    "px": 1499.42,
+    "bottom": 1266.92,
+    "real": true,
+    "hold%": -2.6
+   },
+   {
+    "date": "2019-09-30",
+    "close_back": true,
+    "px": 1523.37,
+    "bottom": 1450.32,
+    "real": false,
+    "hold%": -4.8
+   },
+   {
+    "date": "2020-07-31",
+    "close_back": true,
+    "px": 1480.43,
+    "bottom": 966.22,
+    "real": true,
+    "hold%": 42.33
+   },
+   {
+    "date": "2023-01-26",
+    "close_back": false,
+    "px": 1905.84,
+    "bottom": 1641.47,
+    "real": true,
+    "hold%": -0.46
+   },
+   {
+    "date": "2023-03-03",
+    "close_back": false,
+    "px": 1906.46,
+    "bottom": 1875.81,
+    "real": false,
+    "hold%": -7.21
+   },
+   {
+    "date": "2023-07-31",
+    "close_back": true,
+    "px": 2003.18,
+    "bottom": 1704.82,
+    "real": false,
+    "hold%": -5.17
+   },
+   {
+    "date": "2023-12-29",
+    "close_back": true,
+    "px": 2027.07,
+    "bottom": 1633.67,
+    "real": true,
+    "hold%": -1.67
+   },
+   {
+    "date": "2025-05-30",
+    "close_back": true,
+    "px": 2066.29,
+    "bottom": 1732.99,
+    "real": true,
+    "hold%": null
+   }
+  ]
+ },
+ "IWM_2016年7月〜": {
+  "週足": {
+   "回数": 21,
+   "本物の底": "13/21",
+   "本物の底%": 61.9,
+   "持ち続けた回数": 21,
+   "平均%": 2.92,
+   "勝率%": 57.1,
+   "利益÷損失": 2.52,
+   "最大の負け%": -8.04
+  },
+  "月足": {
+   "回数": 10,
+   "本物の底": "7/10",
+   "本物の底%": 70.0,
+   "持ち続けた回数": 9,
+   "平均%": 2.55,
+   "勝率%": 22.2,
+   "利益÷損失": 1.81,
+   "最大の負け%": -7.63
+  }
+ },
+ "週足の合図の日付": {
+  "RUTだけ": [
+   "2016-07-11",
+   "2017-02-10",
+   "2017-09-25",
+   "2022-08-05",
+   "2025-05-16",
+   "2025-08-12"
+  ],
+  "IWMだけ": [
+   "2017-07-19",
+   "2017-09-21",
+   "2022-07-19",
+   "2024-09-18",
+   "2025-05-12"
+  ],
+  "両方": 16
+ }
+}
