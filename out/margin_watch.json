@@ -6,12 +6,12 @@
  "margin_drop": 9.4,
  "margin_drop_ge10": false,
  "last_week": {
-  "week_end": "2026-12-25",
-  "ndx_pct": 0.64,
-  "sox_pct": -4.43,
-  "hit": true,
-  "margin_month": "2026-11",
-  "margin_drop": 9.4
+  "week_end": "2027-01-01",
+  "ndx_pct": -2.64,
+  "sox_pct": -4.14,
+  "hit": false,
+  "margin_month": "2026-12",
+  "margin_drop": null
  },
  "hits_26w": [
   {
@@ -48,5 +48,5 @@
   }
  ],
  "danger": false,
- "updated": "2027-01-01T15:27:58.436397+00:00"
+ "updated": "2027-01-02T02:15:29.942064+00:00"
 }
